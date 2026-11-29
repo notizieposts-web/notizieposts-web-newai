@@ -63,6 +63,7 @@ MAP = {
  '63':{'proteine':'OpenAI','rust':'Anthropic','agenti':'Amazon','fca':'FCA'},
  '64':{'svizzera':'Svizzera','artex':'Microsoft','canada':'Canada'},
  '65':{'workspace':'Google','deephealth':'DeepHealth','llamacpp':'llama.cpp'},
+ '66':{'social':'Google','cuga':'IBM','appsci':'AppSci'},
  '59':{'openrouter':'OpenRouter','inkling':'Inkling','pesi':'arXiv'},
  '58':{'factory':'OpenAI','everyday':'EverydayBench','daisyrose':'RadixArk','npu':'AMD'},
  '29':{'microsoft':'Microsoft','flint':'Flint','skills':'Anthropic','jolt':'Perplexity'},

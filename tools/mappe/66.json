@@ -1,0 +1,292 @@
+{
+ "social": {
+  "root": "Ragionamento sociale degli assistenti",
+  "nodes": [
+   {
+    "id": "campana",
+    "t": "Una sola campana",
+    "d": "L'assistente riceve il racconto dell'utente, non i fatti.",
+    "at": 0,
+    "i": "👂",
+    "p": "root",
+    "r": "parte da"
+   },
+   {
+    "id": "sim",
+    "t": "Storie simulate",
+    "d": "Un bersaglio ha un motivo nascosto, scritto nella simulazione con Concordia.",
+    "at": 1,
+    "i": "🎭",
+    "p": "root",
+    "r": "si misura con"
+   },
+   {
+    "id": "giudice",
+    "t": "Modello giudice",
+    "d": "Controlla se l'assistente ha indovinato il motivo vero.",
+    "at": 1,
+    "i": "⚖️",
+    "p": "sim",
+    "r": "valutate da un"
+   },
+   {
+    "id": "divario",
+    "t": "Divario spettatore-assistente",
+    "d": "Da spettatore il modello indovina molto più spesso.",
+    "at": 2,
+    "i": "🔭",
+    "p": "root",
+    "r": "trova il"
+   },
+   {
+    "id": "inquadra",
+    "t": "Segue chi parla",
+    "d": "Gli assistenti adottano spesso l'inquadratura dell'utente.",
+    "at": 2,
+    "i": "🧭",
+    "p": "divario",
+    "r": "insieme alla tendenza a"
+   },
+   {
+    "id": "dettagli",
+    "t": "Più dettagli aiutano",
+    "d": "Racconti più ricchi migliorano le risposte, anche se i dettagli non servono.",
+    "at": 3,
+    "i": "📝",
+    "p": "root",
+    "r": "nota che"
+   },
+   {
+    "id": "aperto",
+    "t": "Codice e dati aperti",
+    "d": "Oltre ventimila esempi su GitHub, dodici modelli valutati.",
+    "at": 4,
+    "i": "📂",
+    "p": "root",
+    "r": "pubblica"
+   }
+  ]
+ },
+ "cuga": {
+  "root": "Agente vocale IBM con CUGA",
+  "nodes": [
+   {
+    "id": "catena",
+    "t": "Quattro anelli",
+    "d": "Voce in testo, ricerca nel manuale, risposta breve, testo in voce.",
+    "at": 0,
+    "i": "🔗",
+    "p": "root",
+    "r": "è una catena di"
+   },
+   {
+    "id": "manuale",
+    "t": "Manuale di 154 pagine",
+    "d": "Le risposte vengono da un manuale agricolo in inglese.",
+    "at": 0,
+    "i": "📘",
+    "p": "catena",
+    "r": "cerca in un"
+   },
+   {
+    "id": "harness",
+    "t": "CUGA",
+    "d": "L'harness aperto di IBM, licenza Apache 2.0, che tiene insieme la catena.",
+    "at": 1,
+    "i": "🧰",
+    "p": "root",
+    "r": "gira dentro"
+   },
+   {
+    "id": "trappola",
+    "t": "Ricerca solo inglese",
+    "d": "Le domande in hindi e tamil trovavano passaggi sbagliati, senza errori.",
+    "at": 2,
+    "i": "🪤",
+    "p": "root",
+    "r": "cadeva in una"
+   },
+   {
+    "id": "fix",
+    "t": "Embedding multilingue",
+    "d": "multilingual-e5-large mette lingue diverse nello stesso spazio di significato.",
+    "at": 3,
+    "i": "🌍",
+    "p": "trappola",
+    "r": "si corregge con"
+   },
+   {
+    "id": "fuoritema",
+    "t": "OFF_TOPIC",
+    "d": "Le domande fuori tema vengono bloccate.",
+    "at": 4,
+    "i": "🚧",
+    "p": "root",
+    "r": "ha una barriera"
+   },
+   {
+    "id": "chiave",
+    "t": "Chiave nel browser",
+    "d": "Con Sarvam il server non vede la chiave dell'utente.",
+    "at": 4,
+    "i": "🔑",
+    "p": "root",
+    "r": "protegge la"
+   }
+  ]
+ },
+ "appsci": {
+  "root": "AppSci-Bench",
+  "nodes": [
+   {
+    "id": "fasi",
+    "t": "Tre fasi",
+    "d": "Requisiti, esplorazione, miglioramento con esperimenti.",
+    "at": 0,
+    "i": "🪜",
+    "p": "root",
+    "r": "chiede"
+   },
+   {
+    "id": "nascoste",
+    "t": "Prove nascoste",
+    "d": "Il giudizio finale usa prove che il modello non ha visto.",
+    "at": 0,
+    "i": "🙈",
+    "p": "fasi",
+    "r": "giudicate da"
+   },
+   {
+    "id": "settori",
+    "t": "Sette settori",
+    "d": "Cinque nuovi più compagnia aerea e banca da tau3-bench.",
+    "at": 1,
+    "i": "🏢",
+    "p": "root",
+    "r": "copre"
+   },
+   {
+    "id": "minimo",
+    "t": "Media dei minimi",
+    "d": "Conta il peggiore di tre tentativi.",
+    "at": 2,
+    "i": "📉",
+    "p": "root",
+    "r": "usa la"
+   },
+   {
+    "id": "best",
+    "t": "59,1 per cento",
+    "d": "Il miglior modello, Claude Opus 5.0.",
+    "at": 2,
+    "i": "🏅",
+    "p": "minimo",
+    "r": "il migliore arriva al"
+   },
+   {
+    "id": "req",
+    "t": "Requisiti al 65 per cento",
+    "d": "Anche il migliore capisce male un compito su tre.",
+    "at": 2,
+    "i": "❓",
+    "p": "best",
+    "r": "con"
+   },
+   {
+    "id": "test",
+    "t": "Test troppo facili",
+    "d": "Nel 65 per cento dei casi superano i propri test ma non il compito.",
+    "at": 3,
+    "i": "✅",
+    "p": "root",
+    "r": "scopre"
+   },
+   {
+    "id": "lezione",
+    "t": "Test scritti da persone",
+    "d": "Le prove di accettazione vanno scritte o controllate da chi conosce il lavoro.",
+    "at": 4,
+    "i": "👩‍💼",
+    "p": "test",
+    "r": "suggerisce"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Grafici e diagrammi in Content Understanding",
+  "nodes": [
+   {
+    "id": "chart",
+    "t": "Chart.js",
+    "d": "Sette tipi di grafico tornano come dati: barre, linee, torta e altri.",
+    "at": 0,
+    "i": "📊",
+    "p": "root",
+    "r": "restituisce"
+   },
+   {
+    "id": "mermaid",
+    "t": "Mermaid",
+    "d": "Grafici misti, flussi, sequenze e Gantt tornano come testo.",
+    "at": 0,
+    "i": "🔀",
+    "p": "root",
+    "r": "restituisce"
+   },
+   {
+    "id": "formato",
+    "t": "chartFormat",
+    "d": "Le pagine di Microsoft Learn non coincidono sui valori ammessi.",
+    "at": 1,
+    "i": "⚠️",
+    "p": "chart",
+    "r": "si regola con"
+   },
+   {
+    "id": "switch",
+    "t": "Due interruttori",
+    "d": "enableFigureDescription ed enableFigureAnalysis, spenti in partenza.",
+    "at": 2,
+    "i": "🎚️",
+    "p": "root",
+    "r": "si accende con"
+   },
+   {
+    "id": "pdf",
+    "t": "Solo PDF e immagini",
+    "d": "Non funziona sui file di Office.",
+    "at": 2,
+    "i": "📄",
+    "p": "switch",
+    "r": "vale per"
+   },
+   {
+    "id": "costo",
+    "t": "Token per figura",
+    "d": "Circa 1.000 in ingresso e 200 in uscita nell'esempio di Microsoft Learn.",
+    "at": 3,
+    "i": "💶",
+    "p": "root",
+    "r": "costa"
+   },
+   {
+    "id": "massivo",
+    "t": "Accendere solo dove serve",
+    "d": "Pagine con grafici utili, descrizione o analisi, intervallo di pagine.",
+    "at": 4,
+    "i": "🎯",
+    "p": "costo",
+    "r": "si riduce"
+   },
+   {
+    "id": "controllo",
+    "t": "Confronto con il testo",
+    "d": "Unità e assi sono il punto debole: si controlla nel codice.",
+    "at": 5,
+    "i": "🔍",
+    "p": "root",
+    "r": "richiede"
+   }
+  ]
+ }
+}

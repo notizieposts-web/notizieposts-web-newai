@@ -1410,5 +1410,45 @@
   "esteso": "Data Loss Prevention",
   "spiega": "Le regole che impediscono ai dati riservati di uscire dall'organizzazione, per esempio bloccando l'invio di un documento con numeri di carte di credito. Si applicano in automatico a email, file e condivisioni.",
   "esempio": "Un dipendente prova a inviare all'esterno un foglio con i codici fiscali dei clienti: la regola DLP blocca l'email e avvisa l'amministratore."
+ },
+ "stt": {
+  "t": "trascrizione vocale",
+  "esteso": "Speech-to-text",
+  "spiega": "Il programma che trasforma la voce in testo scritto. È il primo passo di ogni assistente che si comanda parlando.",
+  "esempio": "Detti un messaggio al telefono e compare scritto: lì lavora una trascrizione vocale.",
+  "approfondisci": "La trascrizione vocale ascolta l'audio e produce il testo parola per parola. La qualità dipende dalla lingua, dal rumore e dall'accento: per le lingue con meno dati di addestramento gli errori aumentano. Si misura spesso con il tasso di errore sulle parole. In un agente vocale un errore qui si propaga a tutta la catena.",
+  "vedi": [
+   "tts",
+   "wer"
+  ]
+ },
+ "tts": {
+  "t": "sintesi vocale",
+  "esteso": "Text-to-speech",
+  "spiega": "Il programma che legge ad alta voce un testo scritto, con una voce artificiale.",
+  "esempio": "Il navigatore che dice «tra cento metri gira a destra» usa la sintesi vocale.",
+  "approfondisci": "La sintesi vocale trasforma il testo in audio. Le voci moderne sono generate da reti neurali e suonano naturali, ma leggono anche simboli e formattazione se non vengono tolti prima: per questo gli agenti vocali puliscono il testo dal Markdown prima di passarlo alla voce.",
+  "vedi": [
+   "stt",
+   "markdown"
+  ]
+ },
+ "alfa": {
+  "t": "alfa",
+  "spiega": "In finanza, la parte del rendimento di un investimento che non si spiega con l'andamento del mercato: il guadagno dovuto alla bravura di chi sceglie.",
+  "esempio": "Se la borsa sale del 10 per cento e il tuo portafoglio dell'11, ma era più rischioso della borsa, l'alfa può essere zero o negativo.",
+  "approfondisci": "Il rendimento di un portafoglio si scompone in una parte legata al mercato e ad altri fattori noti, chiamata esposizione o beta, e in un resto, l'alfa. Un alfa positivo e statisticamente significativo indica un vero vantaggio. Molti gestori, e ora molti agenti AI, guadagnano solo perché il mercato sale.",
+  "vedi": [
+   "intervallo-di-confidenza"
+  ]
+ },
+ "mermaid": {
+  "t": "Mermaid",
+  "spiega": "Un linguaggio di testo per descrivere diagrammi, come diagrammi di flusso o Gantt, che un programma poi disegna.",
+  "esempio": "La riga «A --> B» in Mermaid diventa due caselle unite da una freccia.",
+  "approfondisci": "Mermaid è uno strumento aperto che trasforma un testo semplice in un diagramma. È supportato da molti editor e piattaforme, ed è comodo per i modelli linguistici, perché un diagramma diventa testo che si può cercare, confrontare e modificare. Content Understanding lo usa per restituire diagrammi di flusso, di sequenza e Gantt trovati nei documenti.",
+  "vedi": [
+   "markdown"
+  ]
  }
 }

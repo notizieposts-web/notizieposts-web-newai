@@ -1,39 +1,39 @@
 {
- "n": 65,
- "data": "2026-11-28",
- "titolo": "Google chiude la porta di servizio agli agenti, un'AI stima il rischio di tumore al seno a cinque anni e llama.cpp misura le Radeon",
- "descrizione": "Google obbliga gli agenti AI a entrare in Gmail, Drive e Calendar solo da ingressi dedicati, l'autorità americana autorizza un programma che dalla mammografia stima il rischio di tumore a cinque anni, un progetto aperto misura ogni settimana la velocità dei modelli sulle schede AMD e la rubrica Azure legge gli assegni.",
+ "n": 66,
+ "data": "2026-11-29",
+ "titolo": "Gli assistenti AI e i motivi nascosti, un agente vocale che parla hindi e gli agenti che costruiscono agenti",
+ "descrizione": "Google scopre che gli assistenti capiscono meno le intenzioni degli altri quando ascoltano solo chi chiede aiuto, IBM mostra un assistente vocale per agricoltori che rispondeva male in hindi senza accorgersene, un nuovo banco di prova fa costruire agenti ai modelli e la rubrica Azure trasforma i grafici dei documenti in dati.",
  "chips": [
-  "Regole",
-  "Salute",
-  "Hardware",
+  "Ricerca",
+  "Voce",
+  "Agenti",
   "Azure"
  ],
  "items": [
   [
-   "🚪",
+   "🎭",
    "Google",
-   "Gli agenti entreranno in Workspace solo da una porta dedicata",
-   "Dal 1° febbraio 2027 gli agenti AI che lavorano su Gmail, Drive, Calendar e le altre app di Google dovranno usare i nuovi ingressi ufficiali, con controlli per gli amministratori e una fascia gratuita."
+   "Gli assistenti si fanno convincere dal racconto di chi chiede aiuto",
+   "Con storie simulate in cui qualcuno ha un motivo nascosto, Google Research ha visto che dodici modelli lo indovinano meglio guardando la scena da fuori che ascoltando la versione dell'utente, di cui tendono a darsi ragione."
   ],
   [
-   "🩺",
-   "DeepHealth",
-   "Un'AI stima il rischio di tumore al seno nei prossimi cinque anni",
-   "L'autorità sanitaria americana ha autorizzato Mammo Risk, che legge una mammografia 3D già fatta e stima il rischio futuro di ammalarsi, ma l'azienda non ha pubblicato le misure di precisione."
+   "🗣️",
+   "IBM",
+   "Un assistente vocale per agricoltori che parla hindi e tamil",
+   "IBM Research ha spiegato come il suo assistente cercava le risposte nel posto sbagliato quando la domanda non era in inglese, senza nessun errore visibile, e come lo ha corretto con un motore di ricerca che capisce più lingue."
   ],
   [
-   "⏱️",
-   "llama.cpp",
-   "Un cronometro pubblico per i modelli aperti sulle schede AMD",
-   "Il progetto che fa girare i modelli sui computer di tutti i giorni misura ogni settimana quanto sono veloci a leggere e a scrivere su due schede grafiche Radeon, con i dati liberi da scaricare."
+   "🧪",
+   "AppSci-Bench",
+   "Quando i modelli devono costruire un agente per un'azienda",
+   "In un nuovo banco di prova il miglior modello completa poco più di metà del lavoro, e spesso i modelli superano le prove che si scrivono da soli senza risolvere davvero il compito."
   ],
   [
-   "🧾",
+   "📊",
    "Azure",
-   "Leggere gli assegni, americani e italiani",
-   "Nella rubrica su Azure Content Understanding: che cosa legge l'analizzatore per gli assegni americani, quanto costa e quali controlli fare, a partire dall'importo in cifre contro quello in lettere."
+   "Dai grafici dei documenti ai dati",
+   "Nella rubrica su Azure Content Understanding: come il servizio trasforma grafici e diagrammi in dati da usare, come si attiva e perché ogni figura ha un costo in più."
   ]
  ],
- "domanda": "Perché Google vuole che gli agenti entrino in Workspace da una porta dedicata, invece che dalle stesse interfacce delle app normali?"
+ "domanda": "Perché un assistente AI indovina meno bene le intenzioni di una persona quando le ascolta raccontate da chi chiede aiuto?"
 }

@@ -1,0 +1,55 @@
+Radar AI. Edizione del ventinove novembre 2026. Questa è la versione da ascoltare: dura circa otto minuti e mezzo e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: gli assistenti AI e i motivi nascosti, un agente vocale che parla hindi, e gli agenti che costruiscono agenti.
+
+Il periodo in breve. È domenica, dopo una settimana affollata. Le notizie davvero nuove e con una fonte primaria sono poche, e guardano tutte allo stesso punto debole degli agenti: capire quello che non viene detto. Il diciannove novembre esce un banco di prova in cui i modelli devono costruire agenti per un'azienda. Il venticinque novembre Google Research e IBM Research pubblicano due lavori su che cosa sfugge agli assistenti: le intenzioni degli altri, e le lingue diverse dall'inglese.
+
+Capitolo uno. Google Research e i motivi nascosti.
+
+Il venticinque novembre Google Research ha pubblicato un metodo per misurare il ragionamento sociale degli assistenti AI, cioè la capacità di capire che cosa vogliono o sanno le persone di cui parliamo. Quando chiediamo un consiglio su un collega o un amico, l'assistente sente una sola campana: il nostro racconto, con le nostre paure.
+
+Per misurare questo difetto, i ricercatori costruiscono storie simulate in cui un personaggio ha un motivo nascosto, per esempio un interesse romantico oppure solo amicizia. Un secondo personaggio vive le scene e poi le racconta all'assistente, chiedendo un parere. Un modello giudice controlla se l'assistente ha indovinato. Così la risposta giusta esiste per costruzione.
+
+I risultati, su dodici modelli. Primo: lo stesso modello indovina molto meglio quando guarda la scena da spettatore che quando ascolta il racconto dell'utente. Secondo: gli assistenti tendono ad adottare l'inquadratura di chi parla. Terzo: migliorano con racconti più dettagliati, anche quando i dettagli non servono. Quarto: conversazioni più lunghe non aiutano sempre. Google ha aperto codice e dati, oltre ventimila esempi. Il post non dice quali modelli siano andati meglio, e il paper collegato non sono riuscito ad aprirlo. Nella pagina trovi un esempio su un consiglio chiesto a proposito di un collega.
+
+Prova a chiederti: quando chiedi un consiglio a un assistente, gli racconti i fatti o le tue interpretazioni?
+
+Capitolo due. IBM e l'agente vocale per gli agricoltori.
+
+Lo stesso giorno, il venticinque novembre, IBM Research ha raccontato sul blog di Hugging Face come ha costruito un assistente vocale per agricoltori indiani con CUGA, il suo programma aperto per far lavorare i modelli come agenti. L'agricoltore fa una domanda a voce, in hindi o in tamil. La voce diventa testo, l'agente cerca la risposta in un manuale agricolo di centocinquantaquattro pagine scritto in inglese, scrive due o quattro frasi nella lingua della domanda e le legge ad alta voce, mostrando le pagine usate.
+
+La lezione più utile è un errore. Per trovare i passaggi giusti, l'agente trasforma domanda e manuale in embedding, cioè sequenze di numeri che rappresentano il significato. Il modello predefinito capiva solo l'inglese. Così le domande in hindi trovavano paragrafi a caso, e il modello rispondeva comunque in un hindi perfetto, con consigli sbagliati e nessun messaggio d'errore. La correzione è stata un modello di ricerca multilingue, che mette nello stesso spazio frasi di lingue diverse.
+
+Ci sono altri accorgimenti: una barriera per le domande fuori tema, la pulizia del testo prima della voce, e la chiave personale del servizio vocale che resta nel browser dell'utente. Il post è una dimostrazione, senza numeri sulla qualità delle risposte. Nella pagina trovi un esempio su uno sportello comunale con utenti che scrivono in più lingue.
+
+Prova a chiederti: se un sistema risponde in modo fluente nella tua lingua, come fai a sapere che ha letto il documento giusto?
+
+Capitolo tre. AppSci-Bench, gli agenti che costruiscono agenti.
+
+Il diciannove novembre dieci ricercatori, guidati da Sanjari Srivastava e Peng Qi, hanno pubblicato su arXiv AppSci-Bench. È un preprint, non ancora revisionato. Il banco di prova chiede ai modelli di fare il lavoro di uno scienziato applicato in azienda: capire che cosa vogliono i committenti, esplorare i sistemi, costruire un agente e migliorarlo con esperimenti. Alla fine l'agente viene giudicato su prove nascoste, in sette settori, dalle presentazioni alla compagnia aerea.
+
+Il punteggio è severo: su tre tentativi conta il peggiore. Il migliore dei sette modelli, Claude Opus 5.0 di Anthropic, arriva al cinquantanove virgola uno per cento. Nella sola fase dei requisiti si ferma al sessantacinque per cento. Gli altri modelli, scrivono gli autori, fanno molto peggio, ma il sommario non dà i loro numeri.
+
+Il dato più istruttivo: nel sessantacinque per cento dei casi i modelli superano tutti i test che si sono scritti da soli, ma l'agente fallisce sulle prove nascoste. Si costruiscono esami troppo facili, e poi li passano. La lezione per chi usa gli agenti: le prove di accettazione le deve scrivere, o almeno controllare, una persona che conosce il lavoro.
+
+Una nota di trasparenza: questo capitolo parla di un modello Claude di Anthropic, e questa edizione è preparata da Claude, un modello di Anthropic.
+
+Prova a chiederti: quando un agente ti dice che tutti i test passano, sai chi ha scritto quei test?
+
+Capitolo quattro. La rubrica su Azure Content Understanding, puntata sessantadue: i grafici nei documenti.
+
+Molte informazioni di un rapporto stanno nei grafici, non nel testo. Content Understanding può riconoscerli e restituirli come dati: sette tipi di grafico, come barre, linee e torta, tornano nel formato di Chart.js, una libreria per disegnare grafici. I grafici misti e i diagrammi di flusso, di sequenza e Gantt tornano come testo Mermaid, un linguaggio che descrive caselle e frecce.
+
+La funzione va accesa con due interruttori, spenti in partenza: uno per la descrizione a parole della figura, uno per l'analisi che ricostruisce i dati. Funziona solo su PDF e immagini, non sui file di Office. E costa in modo diverso dalla lettura del testo: ogni figura chiama il modello linguistico. Nell'esempio di Microsoft Learn, circa mille token in ingresso e duecento in uscita per figura, che in quel caso valgono più della metà del conto.
+
+Il consiglio della puntata: accendere l'analisi solo dove i grafici servono davvero, scegliere tra descrizione e analisi, limitare le pagine, e confrontare sempre i numeri ricostruiti con il testo, soprattutto le unità di misura degli assi.
+
+Prova a chiederti: nei documenti che tratti tu, quanti dati importanti stanno solo dentro un grafico?
+
+Nella pagina trovi poi cinque esperimenti da copiare e incollare, fra cui uno per far separare all'assistente i fatti dalle interpretazioni e uno per fare la stessa domanda in tre lingue. Ci sono anche cinque segnali da tenere d'occhio, fra cui un banco di prova per agenti di borsa, che non battono il mercato, e l'elenco di che cosa è cambiato e che cosa ho escluso.
+
+La domanda del giorno: perché un assistente AI indovina meno bene le intenzioni di una persona quando le ascolta raccontate da chi chiede aiuto?
+
+La risposta: perché il racconto dell'utente è parziale e colorato dalle sue paure, e gli assistenti tendono ad adottare quell'inquadratura invece di chiedersi come vede la situazione l'altra persona. Da spettatori, con tutti i fatti davanti, gli stessi modelli indovinano molto più spesso.
+
+Questa era l'edizione del ventinove novembre di Radar AI. Le fonti, gli esempi e il quiz sono nella pagina dell'edizione. A domani.
