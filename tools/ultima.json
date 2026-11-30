@@ -1,39 +1,39 @@
 {
- "n": 66,
- "data": "2026-11-29",
- "titolo": "Gli assistenti AI e i motivi nascosti, un agente vocale che parla hindi e gli agenti che costruiscono agenti",
- "descrizione": "Google scopre che gli assistenti capiscono meno le intenzioni degli altri quando ascoltano solo chi chiede aiuto, IBM mostra un assistente vocale per agricoltori che rispondeva male in hindi senza accorgersene, un nuovo banco di prova fa costruire agenti ai modelli e la rubrica Azure trasforma i grafici dei documenti in dati.",
+ "n": 67,
+ "data": "2026-11-30",
+ "titolo": "I controllori degli agenti messi alla prova, un lettore di documenti che sta sul processore e l'addestramento con 14 milioni di token",
+ "descrizione": "L'istituto britannico per la sicurezza dell'AI mostra che i sistemi che sorvegliano gli agenti sembrano molto più affidabili se provati con attacchi facili, LlamaIndex pubblica un lettore di documenti che non ha bisogno di scheda grafica, Google spiega come allenare modelli su testi lunghissimi e la rubrica Azure legge evidenziazioni e commenti nei PDF.",
  "chips": [
-  "Ricerca",
-  "Voce",
-  "Agenti",
+  "Sicurezza",
+  "Documenti",
+  "Addestramento",
   "Azure"
  ],
  "items": [
   [
-   "🎭",
+   "🛡️",
+   "AISI",
+   "I controllori degli agenti sembrano più bravi se li si prova con attacchi facili",
+   "L'istituto britannico ha messo alla prova lo stesso sistema di sorveglianza con quattro tipi di attacco: con quelli semplici ne lasciava passare 2 su mille, con quelli ritoccati per sembrare innocui quasi uno su quattro."
+  ],
+  [
+   "📄",
+   "LlamaIndex",
+   "Un lettore di documenti che gira sul processore del computer",
+   "LlamaIndex ha pubblicato un modello molto piccolo che trasforma le pagine scansionate in testo e tabelle senza scheda grafica, più preciso dei lettori gratuiti più usati ma con una licenza che limita l'uso alle organizzazioni piccole."
+  ],
+  [
+   "📏",
    "Google",
-   "Gli assistenti si fanno convincere dal racconto di chi chiede aiuto",
-   "Con storie simulate in cui qualcuno ha un motivo nascosto, Google Research ha visto che dodici modelli lo indovinano meglio guardando la scena da fuori che ascoltando la versione dell'utente, di cui tendono a darsi ragione."
+   "Allenare un modello su testi lunghissimi dividendoli fra molti chip",
+   "Google ha spiegato quattro modi per dividere tra i suoi chip un testo da allenare troppo lungo per uno solo, arrivando a circa 14 milioni di parole e pezzi di parola alla volta."
   ],
   [
-   "🗣️",
-   "IBM",
-   "Un assistente vocale per agricoltori che parla hindi e tamil",
-   "IBM Research ha spiegato come il suo assistente cercava le risposte nel posto sbagliato quando la domanda non era in inglese, senza nessun errore visibile, e come lo ha corretto con un motore di ricerca che capisce più lingue."
-  ],
-  [
-   "🧪",
-   "AppSci-Bench",
-   "Quando i modelli devono costruire un agente per un'azienda",
-   "In un nuovo banco di prova il miglior modello completa poco più di metà del lavoro, e spesso i modelli superano le prove che si scrivono da soli senza risolvere davvero il compito."
-  ],
-  [
-   "📊",
+   "🖍️",
    "Azure",
-   "Dai grafici dei documenti ai dati",
-   "Nella rubrica su Azure Content Understanding: come il servizio trasforma grafici e diagrammi in dati da usare, come si attiva e perché ogni figura ha un costo in più."
+   "Le note e le evidenziazioni nei PDF diventano dati",
+   "Nella rubrica su Azure Content Understanding: come il servizio legge commenti, sottolineature e parti evidenziate nei PDF, con autore e data, e perché con le scansioni non funziona."
   ]
  ],
- "domanda": "Perché un assistente AI indovina meno bene le intenzioni di una persona quando le ascolta raccontate da chi chiede aiuto?"
+ "domanda": "Perché lo stesso controllore automatico degli agenti può sembrare quasi perfetto oppure lasciar passare un attacco su quattro?"
 }

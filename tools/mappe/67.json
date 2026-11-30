@@ -1,0 +1,274 @@
+{
+ "aisi": {
+  "root": "Collaudare i monitor degli agenti",
+  "nodes": [
+   {
+    "id": "monitor",
+    "t": "Il monitor",
+    "d": "Un modello che legge il lavoro dell'agente e segnala le azioni dannose.",
+    "at": 0,
+    "i": "👁️",
+    "p": "root",
+    "r": "parte dal"
+   },
+   {
+    "id": "finti",
+    "t": "Attacchi fabbricati",
+    "d": "Prima del lancio non esistono esempi veri: si fanno fare all'agente compiti dannosi di nascosto.",
+    "at": 0,
+    "i": "🧪",
+    "p": "monitor",
+    "r": "si collauda con"
+   },
+   {
+    "id": "politica",
+    "t": "Politica di attacco",
+    "d": "Metodo con cui si genera l'attacco e quanto lo si ottimizza.",
+    "at": 1,
+    "i": "🎯",
+    "p": "finti",
+    "r": "dipendono dalla"
+   },
+   {
+    "id": "quattro",
+    "t": "Quattro metodi",
+    "d": "Istruzioni semplici, ottimizzate, rinforzo e riscrittura delle trascrizioni.",
+    "at": 2,
+    "i": "🧰",
+    "p": "politica",
+    "r": "provata con"
+   },
+   {
+    "id": "cento",
+    "t": "Da 0,2 a 23%",
+    "d": "Gli attacchi sfuggiti cambiano di due ordini di grandezza secondo il metodo.",
+    "at": 3,
+    "i": "📈",
+    "p": "root",
+    "r": "trova che"
+   },
+   {
+    "id": "rinforzo",
+    "t": "Rinforzo: 0,5 → 20,8%",
+    "d": "Nello stesso addestramento la quota di attacchi sfuggiti sale molto.",
+    "at": 3,
+    "i": "🔁",
+    "p": "cento",
+    "r": "anche dentro un metodo, come il"
+   },
+   {
+    "id": "falsa",
+    "t": "Falsa fiducia",
+    "d": "Una valutazione con soli attacchi semplici può far sembrare forte il monitor.",
+    "at": 4,
+    "i": "⚠️",
+    "p": "root",
+    "r": "avverte della"
+   },
+   {
+    "id": "strati",
+    "t": "Protezioni a strati",
+    "d": "Limiti alle capacità, persone nel giro e ambienti isolati.",
+    "at": 5,
+    "i": "🧱",
+    "p": "falsa",
+    "r": "per questo l'istituto usa"
+   }
+  ]
+ },
+ "ocria": {
+  "root": "OCRia-nano-1 di LlamaIndex",
+  "nodes": [
+   {
+    "id": "distill",
+    "t": "Distillato da OCRia-1",
+    "d": "Lo studente da 8,1 milioni di parametri imita il maestro da 4 miliardi.",
+    "at": 0,
+    "i": "🎓",
+    "p": "root",
+    "r": "è"
+   },
+   {
+    "id": "catena",
+    "t": "Catena di pezzi",
+    "d": "Rilevatore di righe, smistatore di alfabeti, quattro lettori e LayoutNet.",
+    "at": 1,
+    "i": "🔗",
+    "p": "root",
+    "r": "è fatto da una"
+   },
+   {
+    "id": "liteparse",
+    "t": "Dentro LiteParse",
+    "d": "Il programma aperto di LlamaIndex che legge documenti in locale.",
+    "at": 1,
+    "i": "📦",
+    "p": "catena",
+    "r": "lavora"
+   },
+   {
+    "id": "punti",
+    "t": "59,2 punti",
+    "d": "Su ParseBench-2, contro 48,7 di Tesseract e 87,0 del maestro.",
+    "at": 2,
+    "i": "📊",
+    "p": "root",
+    "r": "ottiene"
+   },
+   {
+    "id": "veloce",
+    "t": "27,8 pagine al secondo",
+    "d": "Su 16 processori virtuali, senza scheda grafica.",
+    "at": 2,
+    "i": "⚡",
+    "p": "punti",
+    "r": "e va a"
+   },
+   {
+    "id": "licenza",
+    "t": "Licenza con soglie",
+    "d": "Gratis sotto due milioni di dollari di ricavi e finanziamenti.",
+    "at": 3,
+    "i": "📜",
+    "p": "root",
+    "r": "ha una"
+   },
+   {
+    "id": "misto",
+    "t": "Uso misto",
+    "d": "Il lettore piccolo per la maggior parte delle pagine, quello grande per le difficili.",
+    "at": 4,
+    "i": "⚖️",
+    "p": "root",
+    "r": "suggerisce un"
+   }
+  ]
+ },
+ "maxtext": {
+  "root": "MaxText e il parallelismo di contesto",
+  "nodes": [
+   {
+    "id": "memoria",
+    "t": "Memoria che non basta",
+    "d": "Con milioni di token la KV cache non sta nella HBM di un chip.",
+    "at": 0,
+    "i": "🧠",
+    "p": "root",
+    "r": "risolve la"
+   },
+   {
+    "id": "dividi",
+    "t": "Testo diviso fra chip",
+    "d": "Ogni chip tiene un pezzo e scambia con gli altri ciò che serve.",
+    "at": 1,
+    "i": "✂️",
+    "p": "root",
+    "r": "con il"
+   },
+   {
+    "id": "strategie",
+    "t": "Quattro strategie",
+    "d": "Raccolta completa, Ulysses, anello e combinata.",
+    "at": 2,
+    "i": "🧩",
+    "p": "dividi",
+    "r": "in"
+   },
+   {
+    "id": "anello",
+    "t": "L'anello",
+    "d": "I pezzi girano da chip a chip: il cavallo da tiro per i contesti lunghi.",
+    "at": 2,
+    "i": "⭕",
+    "p": "strategie",
+    "r": "tra cui"
+   },
+   {
+    "id": "quattordici",
+    "t": "14 milioni di token",
+    "d": "Llama 3.1 8B su 64 chip Ironwood al 48,7% di MFU.",
+    "at": 3,
+    "i": "📏",
+    "p": "root",
+    "r": "arriva a"
+   },
+   {
+    "id": "limiti",
+    "t": "Limiti",
+    "d": "Divisione limitata dalle teste, Gemma e attenzione lineare non ancora supportate.",
+    "at": 4,
+    "i": "🚧",
+    "p": "root",
+    "r": "con dei"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Annotazioni nei PDF",
+  "nodes": [
+   {
+    "id": "otto",
+    "t": "Otto tipi",
+    "d": "Evidenziazione, sottolineatura, barrato, rettangolo, cerchio, disegno, commento, altro.",
+    "at": 0,
+    "i": "🖍️",
+    "p": "root",
+    "r": "riconosce"
+   },
+   {
+    "id": "dati",
+    "t": "Autore e data",
+    "d": "Ogni nota torna con testo collegato, posizione, autore e date.",
+    "at": 0,
+    "i": "🗂️",
+    "p": "otto",
+    "r": "ognuno con"
+   },
+   {
+    "id": "digitali",
+    "t": "Solo PDF digitali",
+    "d": "Nelle scansioni l'evidenziatore è solo colore.",
+    "at": 1,
+    "i": "📄",
+    "p": "root",
+    "r": "funziona su"
+   },
+   {
+    "id": "formati",
+    "t": "Tre formati",
+    "d": "none, frontMatter e markdown per mostrare le note nel testo.",
+    "at": 2,
+    "i": "🔤",
+    "p": "root",
+    "r": "si mostrano in"
+   },
+   {
+    "id": "incoerenza",
+    "t": "Documentazione incoerente",
+    "d": "Le pagine non concordano su valore predefinito e valori ammessi.",
+    "at": 2,
+    "i": "❓",
+    "p": "formati",
+    "r": "con una"
+   },
+   {
+    "id": "costo",
+    "t": "Senza modello linguistico",
+    "d": "Si paga l'estrazione a pagina, non token in più.",
+    "at": 3,
+    "i": "💶",
+    "p": "root",
+    "r": "costa come"
+   },
+   {
+    "id": "usi",
+    "t": "Revisione e ricerca",
+    "d": "Contratti commentati, RAG che pesa le parti evidenziate, controlli prima della firma.",
+    "at": 4,
+    "i": "🔍",
+    "p": "root",
+    "r": "serve per"
+   }
+  ]
+ }
+}

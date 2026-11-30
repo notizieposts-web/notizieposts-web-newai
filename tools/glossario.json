@@ -1450,5 +1450,37 @@
   "vedi": [
    "markdown"
   ]
+ },
+ "falso-negativo": {
+  "approfondisci": "Nei sistemi di sicurezza la quota di falsi negativi dice quanti attacchi sfuggono. Va sempre letta insieme ai falsi positivi, i falsi allarmi: abbassare una quota di solito alza l'altra. E dipende da quali casi si usano per misurarla: con esempi facili sembra più bassa di quanto sarà nella realtà.",
+  "esempio": "Un rilevatore di fumo che resta muto durante un incendio dà un falso negativo; se suona per il pane tostato, è un falso positivo.",
+  "spiega": "Un caso in cui un controllo dice «tutto a posto» mentre il problema c'è. È l'errore che lascia passare ciò che doveva fermare.",
+  "t": "falso negativo",
+  "vedi": [
+   "red-team",
+   "guardrail"
+  ]
+ },
+ "hbm": {
+  "approfondisci": "La HBM è fatta di strati di memoria impilati e collegati al chip con moltissimi fili, per questo trasferisce dati molto più in fretta della memoria normale. Ogni generazione di chip ne aumenta la quantità: i TPU 7 di Google ne hanno il doppio per chip rispetto ai TPU 5p. La sua capacità decide quanto grande può essere un modello o un contesto su un solo chip.",
+  "esempio": "Se un testo da allenare occupa più memoria di quella HBM di un chip, va diviso fra più chip o spostato in parte nella memoria più lenta del computer.",
+  "esteso": "High Bandwidth Memory",
+  "spiega": "La memoria velocissima montata accanto ai chip per l'AI, da cui il chip legge pesi e dati mentre calcola. È veloce ma limitata, e spesso è il primo collo di bottiglia.",
+  "t": "HBM",
+  "vedi": [
+   "tpu",
+   "kv-cache"
+  ]
+ },
+ "parallelismo-di-contesto": {
+  "approfondisci": "Si usa quando la finestra di contesto è così lunga che la memoria di un solo chip non basta. Le varianti differiscono per come i chip si scambiano i dati: tutti con tutti, in anello, o raccogliendo tutto. La scelta dipende dalla lunghezza del testo, dal numero di chip e dal numero di teste dell'attenzione del modello.",
+  "esempio": "Un testo da 14 milioni di token su 64 chip: ognuno ne tiene circa 220 mila e riceve dagli altri i riassunti che servono al calcolo dell'attenzione.",
+  "spiega": "Una tecnica di addestramento che divide un testo molto lungo in pezzi, uno per chip, facendo scambiare ai chip solo le informazioni necessarie.",
+  "t": "parallelismo di contesto",
+  "vedi": [
+   "finestra-di-contesto",
+   "kv-cache",
+   "mfu"
+  ]
  }
 }
