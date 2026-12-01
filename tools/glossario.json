@@ -1482,5 +1482,43 @@
    "kv-cache",
    "mfu"
   ]
+ },
+ "rsi": {
+  "t": "auto-miglioramento ricorsivo",
+  "esteso": "Recursive Self-Improvement",
+  "spiega": "La situazione in cui un modello AI viene usato per costruire un modello migliore, che a sua volta costruisce il successivo, con giri sempre più rapidi.",
+  "esempio": "Un assistente che scrive codice migliora il programma di addestramento del suo successore; il successore, più bravo, lo migliora ancora.",
+  "approfondisci": "Molti ricercatori lo considerano il punto in cui lo sviluppo dell'AI potrebbe accelerare oltre la capacità umana di controllarlo. Per questo alcune proposte prevedono un periodo di attesa prima di usare un nuovo modello per fare ricerca sui modelli successivi. Anthropic, a novembre 2026, ha proposto un'attesa di 60-90 giorni per legge e ne applica una di 14 giorni al suo interno.",
+  "vedi": [
+   "modello-di-frontiera"
+  ]
+ },
+ "superintelligenza": {
+  "t": "superintelligenza",
+  "spiega": "Un'AI che supera di molto le persone in quasi tutti i compiti intellettuali, non solo in uno.",
+  "esempio": "Un calcolatore batte chiunque nei conti ma non è superintelligente; lo sarebbe un sistema più bravo dei migliori esperti in medicina, ricerca e strategia insieme.",
+  "approfondisci": "Il termine indica un livello di capacità che ancora non esiste. Diversi laboratori dichiarano di volerlo raggiungere e discutono come mantenerne il controllo: OpenAI, per esempio, propone limiti che si allentano solo dimostrando protezioni sufficienti.",
+  "vedi": [
+   "modello-di-frontiera",
+   "perplessita"
+  ]
+ },
+ "neocloud": {
+  "t": "neocloud",
+  "spiega": "Un'azienda specializzata nell'affittare potenza di calcolo con schede grafiche per l'AI, più piccola e più mirata dei grandi cloud come Azure o AWS.",
+  "esempio": "Una startup che vuole allenare un modello affitta per un mese cinquecento schede da un neocloud invece di comprarle.",
+  "approfondisci": "I neocloud sono cresciuti molto con la domanda di calcolo per l'AI e si trovano in molti paesi. Per questo sono al centro dei controlli sulle esportazioni: chi affitta schede a distanza può servire clienti che non potrebbero comprarle.",
+  "vedi": [
+   "calcolo-sovrano"
+  ]
+ },
+ "attestazione": {
+  "t": "attestazione",
+  "spiega": "Una prova firmata con cui un dispositivo dimostra di essere autentico e di trovarsi nello stato previsto, senza manomissioni.",
+  "esempio": "Una scheda grafica firma con il proprio certificato lo stato del suo firmware, e un servizio del produttore conferma che è originale.",
+  "approfondisci": "L'attestazione si basa su chiavi custodite nell'hardware e su una catena di fiducia che parte dal produttore. Dimostra che cosa è un dispositivo e come è configurato, ma da sola non dice dove si trova.",
+  "vedi": [
+   "tpm"
+  ]
  }
 }

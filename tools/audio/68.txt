@@ -1,0 +1,63 @@
+Radar AI. Edizione del primo dicembre 2026. Questa è la versione da ascoltare: dura circa dieci minuti e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: Anthropic rinvia il prossimo modello, OpenAI propone un tetto alla superintelligenza, e NVIDIA controlla dove finiscono i suoi chip.
+
+Una nota di trasparenza prima di cominciare: il primo capitolo parla di Anthropic, e questa edizione è preparata da Claude, il modello di Anthropic. Le notizie su Anthropic seguono le stesse regole delle altre: solo fonti primarie, distinguendo ciò che l'azienda dichiara da ciò che è verificato da altri.
+
+Il periodo in breve. Un'edizione dedicata a chi decide la velocità dell'AI. Il trenta novembre il capo di Anthropic pubblica la seconda parte del suo saggio sul rallentare la frontiera. Recuperiamo il testo di OpenAI del diciotto novembre sui limiti alla superintelligenza: letti insieme, mostrano due idee diverse su chi deve tenere il freno. Sempre il trenta novembre NVIDIA annuncia nuovi controlli su dove finiscono i suoi chip. E la rubrica Azure spiega come si leggono i moduli compilati a penna.
+
+Capitolo uno. Anthropic e il limite di velocità.
+
+Il trenta novembre Dario Amodei, amministratore delegato di Anthropic, ha pubblicato la seconda parte del saggio "We Must Pace the Frontier", cioè: dobbiamo dare un ritmo alla frontiera. Nella prima parte, a settembre, chiedeva di rallentare la crescita delle capacità dei modelli abbastanza perché la sicurezza tenga il passo, senza però fermare l'addestramento.
+
+La seconda parte passa ai fatti. Primo: il pre-addestramento del prossimo modello, la lunga fase in cui impara da enormi quantità di testo, era previsto per novembre e partirà a gennaio, almeno sei settimane dopo. Lo scopo dichiarato è proteggere meglio i pesi del modello e migliorare l'allineamento. Amodei scrive che non ci sono stati incidenti, e che il rinvio sarà prolungato se a gennaio i progressi non basteranno.
+
+Secondo: un esperimento. Per i primi quattordici giorni dopo l'addestramento di ogni modello di frontiera, Anthropic non lo userà per fare ricerca che migliori i modelli futuri. Resta permesso usarlo per il lavoro di sicurezza. È un primo passo contro l'auto-miglioramento ricorsivo: la situazione in cui un modello costruisce il suo successore, che costruisce il successivo, sempre più in fretta.
+
+Terzo: le persone. Decine di tecnici sono passati ad allineamento, sicurezza e sorveglianza, e oltre cento altri stanno passando. Anthropic dichiara anche di aver trovato e corretto oltre diciottomila problemi di sicurezza nei propri sistemi interni.
+
+Poi le proposte per il Congresso americano, cinque principi. Valutazioni del rischio anche prima di addestrare e usare internamente un modello. Prove obbligatorie del governo o di terzi autorizzati, con il potere di bloccare. Valutatori esterni dentro ogni azienda di frontiera. Un limite di velocità: un'attesa, forse da sessanta a novanta giorni all'inizio, prima di usare un modello molto più capace per migliorare i successivi. E il blocco dei modelli che superano certe soglie senza protezioni adeguate. Amodei respinge invece una pausa totale, che definisce impraticabile e indesiderabile.
+
+Tutto questo è dichiarato da Anthropic, senza conferme indipendenti: sono impegni volontari. Nella pagina trovi un esempio sull'auto-miglioramento e uno strumento per calcolare quanto rallenta un'attesa.
+
+Prova a chiederti: un'azienda che si mette un freno da sola è più credibile, o meno credibile, di una che aspetta una legge?
+
+Capitolo due. OpenAI e i limiti alla superintelligenza.
+
+Questo testo non l'avevamo ancora dato. Si intitola "People must remain in control of the future", le persone devono restare al controllo del futuro, ed è firmato da Sam Altman, Greg Brockman e OpenAI. La pagina non mostra la data; la stampa lo ha riportato il diciotto novembre.
+
+Le proposte sono due. La prima: limiti che evolvono su quanto la superintelligenza, un'AI molto più capace delle persone in quasi tutto, può superare l'intelligenza umana. I limiti si allentano man mano che cresce la fiducia nelle tecniche di sicurezza. La seconda: per superare ogni soglia di capacità bisogna dimostrare di avere protezioni sufficienti.
+
+Per misurare le soglie OpenAI indica la perplessità, il numero che dice quanto bene un modello prevede il testo, e che il testo chiama l'approssimazione più vicina al quoziente intellettivo di un modello. È la misura raccontata dal capo scienziato Jakub Pachocki, di cui abbiamo parlato nell'edizione sessanta. Chi scrive le regole? Secondo OpenAI, i laboratori insieme. Governi, autorità e sanzioni non sono nominati.
+
+Una frase rivela un fatto: a settembre OpenAI ha sospeso l'addestramento e la valutazione dei suoi modelli più capaci, per lavorare su sicurezza e protezione, a un costo reale per l'azienda. Il testo non dice quanto è durata la pausa né perché. Alcune rassegne parlano di un incidente, ma la pagina ufficiale non lo dice, e quindi non lo riportiamo.
+
+Letti insieme, i testi di OpenAI e di Anthropic sono vicini sugli obiettivi, soglie e protezioni, e lontani sugli strumenti: accordo fra laboratori da una parte, leggi e prove pubbliche dall'altra. Nella pagina trovi un esempio sul patentino a livelli.
+
+Prova a chiederti: se dovessi fare l'esame di guida a un'intelligenza molto più capace di te, chi vorresti come esaminatore?
+
+Capitolo tre. NVIDIA e i chip tracciati.
+
+Il trenta novembre NVIDIA ha annunciato un programma più ampio di controlli sulle esportazioni. Arriva dopo settimane difficili: la nuova norma americana sull'accesso a distanza ai chip, di cui abbiamo parlato nell'edizione cinquantacinque, e la crisi al vertice, con le dimissioni e il ritorno di Jensen Huang raccontati nell'edizione sessantuno.
+
+La misura principale riguarda i neocloud, le aziende che affittano potenza di calcolo con schede grafiche. Quelli fuori dagli Stati Uniti dovranno usare Fleet Intelligence, uno strumento che, secondo NVIDIA, verifica identità e posizione delle schede per le verifiche dell'ufficio del Commercio americano. NVIDIA dichiara che copre già oltre centomila schede installate nei data center.
+
+Le altre misure: controlli nei siti dei clienti dopo la spedizione, le regole americane sull'accesso a distanza applicate in tutto il mondo, e tre nuove figure. Un responsabile della conformità che risponde all'amministratore delegato e al consiglio, un responsabile della sicurezza, e un vicepresidente per l'intelligence e la sicurezza nazionale.
+
+C'è però un punto aperto. Il blog tecnico di NVIDIA, a maggio, descriveva Fleet Intelligence come un servizio gratuito che raccoglie dati di funzionamento e dimostra che una scheda è autentica, con l'attestazione, ma non parlava di posizione. Il comunicato di oggi dice che verifica anche dove si trova, senza spiegare come. Nella pagina trovi un esempio con un neocloud di Singapore e uno sulla differenza fra targa e GPS.
+
+Prova a chiederti: si può davvero dimostrare dove si trova un computer, se chi lo gestisce ha interesse a mentire?
+
+Capitolo quattro. La rubrica Azure, puntata sessantaquattro: la scrittura a mano.
+
+Moduli compilati a penna, note ai margini, bolle di consegna con un appunto: molti documenti sono in parte scritti a mano. Secondo Microsoft Learn, Content Understanding legge il testo stampato in centinaia di lingue, ma quello scritto a mano solo in dodici: inglese, cinese semplificato, francese, tedesco, italiano, giapponese, coreano, portoghese, spagnolo, russo, thailandese e arabo. L'italiano c'è.
+
+La scrittura a mano non ha un prezzo a parte: fa parte della lettura a pagina. Cambia il contatore secondo l'analizzatore: la sola lettura del testo usa il contatore più economico, Document Basic; la lettura con tabelle e struttura usa Document Standard, più caro. Per le note e i segni a penna, l'analizzatore pensato per la ricerca nei documenti dichiara di catturarli. I consigli per i grandi volumi: smistare prima i moduli in lingue non supportate, usare la lettura semplice quando bastano i campi, e mandare a una persona i campi con fiducia bassa, perché la grafia varia molto più della stampa.
+
+Prova a chiederti: nei documenti che usi ogni giorno, quale informazione importante è scritta solo a penna?
+
+È il momento della domanda del giorno: perché un periodo di attesa prima di usare un nuovo modello per costruire il successivo potrebbe rendere l'AI più sicura?
+
+Ecco la risposta. Perché rompe la catena dell'auto-miglioramento: se ogni nuovo modello viene subito usato per costruire il prossimo, i giri diventano sempre più rapidi e le persone hanno sempre meno tempo per controllare. Un'attesa, quattordici giorni secondo la regola interna di Anthropic, da sessanta a novanta secondo la proposta di legge, lascia tempo per osservare il modello e lavorare sulla sua sicurezza prima del passo successivo.
+
+Per oggi è tutto. Nella pagina dell'edizione trovi gli esempi, le fonti, cinque esperimenti da provare e il quiz finale. Alla prossima edizione di Radar AI.

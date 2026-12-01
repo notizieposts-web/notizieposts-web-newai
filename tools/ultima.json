@@ -1,39 +1,39 @@
 {
- "n": 67,
- "data": "2026-11-30",
- "titolo": "I controllori degli agenti messi alla prova, un lettore di documenti che sta sul processore e l'addestramento con 14 milioni di token",
- "descrizione": "L'istituto britannico per la sicurezza dell'AI mostra che i sistemi che sorvegliano gli agenti sembrano molto più affidabili se provati con attacchi facili, LlamaIndex pubblica un lettore di documenti che non ha bisogno di scheda grafica, Google spiega come allenare modelli su testi lunghissimi e la rubrica Azure legge evidenziazioni e commenti nei PDF.",
+ "n": 68,
+ "data": "2026-12-01",
+ "titolo": "Anthropic rinvia il prossimo modello, OpenAI propone un tetto alla superintelligenza, NVIDIA controlla dove finiscono i suoi chip",
+ "descrizione": "Anthropic sposta a gennaio l'addestramento del suo prossimo modello e propone regole per frenare l'AI che migliora sé stessa, OpenAI chiede limiti decisi dai laboratori, NVIDIA obbliga i cloud stranieri a dimostrare dove sono le sue schede e la rubrica Azure legge i moduli scritti a penna.",
  "chips": [
   "Sicurezza",
-  "Documenti",
-  "Addestramento",
+  "Regole",
+  "Chip",
   "Azure"
  ],
  "items": [
   [
-   "🛡️",
-   "AISI",
-   "I controllori degli agenti sembrano più bravi se li si prova con attacchi facili",
-   "L'istituto britannico ha messo alla prova lo stesso sistema di sorveglianza con quattro tipi di attacco: con quelli semplici ne lasciava passare 2 su mille, con quelli ritoccati per sembrare innocui quasi uno su quattro."
-  ],
-  [
-   "📄",
-   "LlamaIndex",
-   "Un lettore di documenti che gira sul processore del computer",
-   "LlamaIndex ha pubblicato un modello molto piccolo che trasforma le pagine scansionate in testo e tabelle senza scheda grafica, più preciso dei lettori gratuiti più usati ma con una licenza che limita l'uso alle organizzazioni piccole."
+   "⏸️",
+   "Anthropic",
+   "Anthropic rinvia di almeno sei settimane il suo prossimo modello",
+   "Il capo di Anthropic, Dario Amodei, annuncia che l'addestramento del prossimo modello slitta da novembre a gennaio per lavorare sulla sicurezza, e propone al Congresso americano un periodo di attesa obbligatorio prima di usare un nuovo modello per costruire il successivo."
   ],
   [
    "📏",
-   "Google",
-   "Allenare un modello su testi lunghissimi dividendoli fra molti chip",
-   "Google ha spiegato quattro modi per dividere tra i suoi chip un testo da allenare troppo lungo per uno solo, arrivando a circa 14 milioni di parole e pezzi di parola alla volta."
+   "OpenAI",
+   "OpenAI propone limiti alla superintelligenza fissati dai laboratori",
+   "OpenAI chiede che un'AI molto più capace delle persone possa crescere solo a scalini, dimostrando ogni volta protezioni sufficienti, e rivela di aver fermato a settembre l'addestramento dei suoi modelli migliori."
   ],
   [
-   "🖍️",
+   "📍",
+   "NVIDIA",
+   "NVIDIA vuole sapere dove si trovano le sue schede all'estero",
+   "Le aziende che affittano potenza di calcolo fuori dagli Stati Uniti dovranno usare uno strumento di NVIDIA che verifica quali schede hanno e dove sono, per aiutare i controlli americani contro il contrabbando."
+  ],
+  [
+   "✍️",
    "Azure",
-   "Le note e le evidenziazioni nei PDF diventano dati",
-   "Nella rubrica su Azure Content Understanding: come il servizio legge commenti, sottolineature e parti evidenziate nei PDF, con autore e data, e perché con le scansioni non funziona."
+   "Leggere i moduli compilati a penna",
+   "Nella rubrica su Azure Content Understanding: la scrittura a mano si legge in dodici lingue, italiano compreso, e il costo dipende da quanto della pagina si chiede di analizzare."
   ]
  ],
- "domanda": "Perché lo stesso controllore automatico degli agenti può sembrare quasi perfetto oppure lasciar passare un attacco su quattro?"
+ "domanda": "Perché un periodo di attesa prima di usare un nuovo modello per costruire il successivo potrebbe rendere l'AI più sicura?"
 }

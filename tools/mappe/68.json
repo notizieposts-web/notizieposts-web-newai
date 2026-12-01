@@ -1,0 +1,301 @@
+{
+ "amodei": {
+  "root": "Anthropic rallenta la frontiera",
+  "nodes": [
+   {
+    "id": "parte1",
+    "t": "Prima parte",
+    "d": "A settembre Amodei chiedeva di rallentare abbastanza perché la sicurezza tenga il passo.",
+    "at": 0,
+    "i": "📜",
+    "p": "root",
+    "r": "riprende la"
+   },
+   {
+    "id": "rinvio",
+    "t": "Rinvio a gennaio",
+    "d": "Il pre-addestramento del prossimo modello slitta di almeno sei settimane.",
+    "at": 1,
+    "i": "⏸️",
+    "p": "root",
+    "r": "annuncia un"
+   },
+   {
+    "id": "pesi",
+    "t": "Pesi e allineamento",
+    "d": "Lo scopo è proteggere meglio i pesi e migliorare l'allineamento.",
+    "at": 1,
+    "i": "🔐",
+    "p": "rinvio",
+    "r": "serve a migliorare"
+   },
+   {
+    "id": "quattordici",
+    "t": "Regola dei 14 giorni",
+    "d": "Un nuovo modello non si usa per migliorare i successivi nelle prime due settimane.",
+    "at": 2,
+    "i": "🗓️",
+    "p": "root",
+    "r": "sperimenta la"
+   },
+   {
+    "id": "rsi",
+    "t": "Auto-miglioramento",
+    "d": "Il modello che costruisce il suo successore, sempre più in fretta.",
+    "at": 2,
+    "i": "🔁",
+    "p": "quattordici",
+    "r": "frena l'"
+   },
+   {
+    "id": "persone",
+    "t": "Oltre cento tecnici",
+    "d": "Decine di tecnici spostati, oltre cento in arrivo, verso allineamento e sicurezza.",
+    "at": 3,
+    "i": "👥",
+    "p": "root",
+    "r": "sposta"
+   },
+   {
+    "id": "principi",
+    "t": "Cinque principi",
+    "d": "Rischio, prove obbligatorie, valutatori interni, limite di velocità, soglie.",
+    "at": 4,
+    "i": "⚖️",
+    "p": "root",
+    "r": "propone"
+   },
+   {
+    "id": "attesa",
+    "t": "60-90 giorni",
+    "d": "L'attesa per legge prima di usare un modello molto più capace.",
+    "at": 4,
+    "i": "⏳",
+    "p": "principi",
+    "r": "tra cui"
+   },
+   {
+    "id": "nopausa",
+    "t": "No alla pausa totale",
+    "d": "Amodei la definisce impraticabile e indesiderabile.",
+    "at": 5,
+    "i": "🚫",
+    "p": "principi",
+    "r": "esclude"
+   }
+  ]
+ },
+ "openai": {
+  "root": "OpenAI e i limiti alla superintelligenza",
+  "nodes": [
+   {
+    "id": "limiti",
+    "t": "Limiti che evolvono",
+    "d": "Quanto la superintelligenza può superare le persone, da allentare con la fiducia.",
+    "at": 0,
+    "i": "📏",
+    "p": "root",
+    "r": "propone"
+   },
+   {
+    "id": "soglie",
+    "t": "Soglie di capacità",
+    "d": "Si supera una soglia solo dimostrando protezioni sufficienti.",
+    "at": 0,
+    "i": "🪜",
+    "p": "limiti",
+    "r": "si superano a"
+   },
+   {
+    "id": "laboratori",
+    "t": "Decidono i laboratori",
+    "d": "Regole comuni fra laboratori; governi e sanzioni non sono nominati.",
+    "at": 1,
+    "i": "🏢",
+    "p": "root",
+    "r": "affida le regole ai"
+   },
+   {
+    "id": "perplessita",
+    "t": "Perplessità",
+    "d": "L'approssimazione più vicina al QI di un modello, secondo OpenAI.",
+    "at": 2,
+    "i": "🌡️",
+    "p": "soglie",
+    "r": "misurate con la"
+   },
+   {
+    "id": "sorveglianza",
+    "t": "Sorvegliabilità",
+    "d": "Poter controllare come ragiona il modello: criterio per la prima soglia.",
+    "at": 2,
+    "i": "👁️",
+    "p": "soglie",
+    "r": "prima di tutto"
+   },
+   {
+    "id": "pausa",
+    "t": "Pausa di settembre",
+    "d": "Sospesi addestramento e valutazione dei modelli migliori, senza dire perché.",
+    "at": 3,
+    "i": "⏸️",
+    "p": "root",
+    "r": "rivela una"
+   },
+   {
+    "id": "confronto",
+    "t": "Due idee di freno",
+    "d": "Simili negli obiettivi, diverse su chi deve tenere il freno.",
+    "at": 4,
+    "i": "🔀",
+    "p": "root",
+    "r": "a confronto con Anthropic:"
+   }
+  ]
+ },
+ "nvidia": {
+  "root": "NVIDIA e i chip tracciati",
+  "nodes": [
+   {
+    "id": "contesto",
+    "t": "Settimane difficili",
+    "d": "Norma sull'accesso a distanza, dimissioni e ritorno di Huang.",
+    "at": 0,
+    "i": "🌪️",
+    "p": "root",
+    "r": "arriva dopo"
+   },
+   {
+    "id": "neocloud",
+    "t": "Neocloud non americani",
+    "d": "Chi affitta schede fuori dagli Stati Uniti dovrà usare Fleet Intelligence.",
+    "at": 1,
+    "i": "☁️",
+    "p": "root",
+    "r": "obbliga i"
+   },
+   {
+    "id": "fleet",
+    "t": "Fleet Intelligence",
+    "d": "Verifica identità e posizione delle schede per le verifiche del BIS.",
+    "at": 1,
+    "i": "📍",
+    "p": "neocloud",
+    "r": "con"
+   },
+   {
+    "id": "centomila",
+    "t": "Oltre 100.000 schede",
+    "d": "Le schede già coperte dallo strumento, secondo NVIDIA.",
+    "at": 1,
+    "i": "🔢",
+    "p": "fleet",
+    "r": "copre già"
+   },
+   {
+    "id": "controlli",
+    "t": "Controlli in sede",
+    "d": "Visite ai clienti dopo la spedizione.",
+    "at": 2,
+    "i": "🔎",
+    "p": "root",
+    "r": "continua i"
+   },
+   {
+    "id": "ruoli",
+    "t": "Tre nuovi ruoli",
+    "d": "Conformità, sicurezza, intelligence e sicurezza nazionale.",
+    "at": 2,
+    "i": "👔",
+    "p": "root",
+    "r": "crea"
+   },
+   {
+    "id": "attestazione",
+    "t": "Attestazione",
+    "d": "La scheda firma il suo stato e NVIDIA ne conferma l'autenticità.",
+    "at": 3,
+    "i": "✍️",
+    "p": "fleet",
+    "r": "si basa sull'"
+   },
+   {
+    "id": "dubbio",
+    "t": "Come si misura la posizione?",
+    "d": "Il comunicato non spiega il metodo né le conseguenze.",
+    "at": 4,
+    "i": "❓",
+    "p": "fleet",
+    "r": "lascia aperto"
+   }
+  ]
+ },
+ "azure": {
+  "root": "La scrittura a mano in Content Understanding",
+  "nodes": [
+   {
+    "id": "dodici",
+    "t": "Dodici lingue",
+    "d": "La scrittura a mano si legge in dodici lingue, italiano compreso.",
+    "at": 0,
+    "i": "🌍",
+    "p": "root",
+    "r": "legge in"
+   },
+   {
+    "id": "stampa",
+    "t": "Stampa: centinaia",
+    "d": "Il testo stampato si legge in centinaia di lingue.",
+    "at": 0,
+    "i": "🖨️",
+    "p": "dodici",
+    "r": "molte meno della"
+   },
+   {
+    "id": "ocr",
+    "t": "OCR",
+    "d": "Lo stesso motore legge righe miste, stampate e a penna.",
+    "at": 1,
+    "i": "🔤",
+    "p": "root",
+    "r": "usa l'"
+   },
+   {
+    "id": "docsearch",
+    "t": "documentSearch",
+    "d": "Cattura anche annotazioni e segni a penna.",
+    "at": 1,
+    "i": "🔍",
+    "p": "ocr",
+    "r": "per le note a penna"
+   },
+   {
+    "id": "basic",
+    "t": "Document Basic",
+    "d": "Il contatore di prebuilt-read, solo lettura.",
+    "at": 2,
+    "i": "💶",
+    "p": "root",
+    "r": "si paga con"
+   },
+   {
+    "id": "standard",
+    "t": "Document Standard",
+    "d": "Il contatore di prebuilt-layout, con tabelle e struttura.",
+    "at": 2,
+    "i": "💶",
+    "p": "basic",
+    "r": "oppure"
+   },
+   {
+    "id": "revisione",
+    "t": "Revisione umana",
+    "d": "Campi a bassa fiducia e lingue non supportate vanno a una persona.",
+    "at": 3,
+    "i": "🧑‍💼",
+    "p": "root",
+    "r": "richiede"
+   }
+  ]
+ }
+}
