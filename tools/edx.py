@@ -68,6 +68,7 @@ EDX = {
  '66': (None, 'Motivi nascosti, la voce in hindi di IBM, agenti che fanno agenti', 'Gli assistenti seguono chi racconta, IBM corregge la ricerca in hindi del suo agente vocale e AppSci-Bench fa costruire agenti ai modelli.'),
  '67': (None, 'Monitor messi alla prova, OCR sul processore, 14 milioni di token', 'Gli attacchi di prova ingannano i monitor degli agenti, LlamaIndex legge i documenti senza GPU e Google allena su contesti lunghissimi.'),
  '68': (None, 'Anthropic rinvia, OpenAI propone limiti, NVIDIA traccia i chip', 'Anthropic sposta il prossimo modello a gennaio, OpenAI chiede soglie alla superintelligenza e NVIDIA verifica dove sono le sue schede.'),
+ '69': (None, 'Amazon apre Ergo, l\'AI non dimentica, IBM legge i documenti', 'Amazon pubblica un modello aperto per gli agenti di codice, Microsoft mostra che le AI non dimenticano davvero e IBM converte documenti.'),
  '59': (None, 'OpenRouter e le esche, Inkling 2 Mini e i pesi scritti', 'OpenRouter esclude tre fornitori dopo le esche di Dragos, Thinking Machines apre Inkling 2 Mini e due studi scrivono funzioni nei pesi.'),
  '58': (None, 'Gli agenti che tengono veloce ChatGPT, EverydayBench e DaisyRose', 'OpenAI fa indagare gli agenti sui rallentamenti di ChatGPT, EverydayBench misura le richieste quotidiane e RadixArk apre DaisyRose-27B.'),
  '29': (None, "Agenti all'attacco, Flint sul portatile, skill per tutti", "Gli agenti di Storm-0940 contro i clienti di ConnectWise, Flint di Recursive per programmare in locale, le Agent Skills a una fondazione, JOLT."),

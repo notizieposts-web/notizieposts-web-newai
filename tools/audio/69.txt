@@ -1,0 +1,49 @@
+Radar AI. Edizione del due dicembre 2026. Questa è la versione da ascoltare: dura circa otto minuti e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: Amazon apre Ergo agli sviluppatori, Microsoft scopre che i modelli non dimenticano davvero, e IBM converte i documenti con due modelli piccoli.
+
+Il periodo in breve. Un'edizione su che cosa sta dentro i modelli e dentro i documenti. Il primo dicembre, alla conferenza annuale di Amazon Web Services a Las Vegas, Amazon pubblica Ergo, un modello enorme con i pesi scaricabili. Il giorno prima Microsoft Research racconta uno studio sulle tecniche per far dimenticare un'informazione a un modello: in molti casi basta chiedere nel modo giusto. Sempre il trenta novembre IBM rilascia due modelli piccoli che leggono le pagine e ne ricostruiscono la struttura. E la rubrica Azure parla delle informazioni nascoste nei file.
+
+Capitolo uno. Amazon pubblica Ergo.
+
+Il primo dicembre Amazon ha messo su Hugging Face i pesi di Ergo, il suo primo modello di frontiera scaricabile. Pesi aperti vuol dire che chiunque può scaricarlo, farlo girare sui propri server, modificarlo e usarlo anche in prodotti commerciali, rispettando la licenza di Amazon. È pensato per lavorare come agente di programmazione: leggere un progetto, modificare file, eseguire i test, correggere e riprovare.
+
+I numeri sono grandi: millecento miliardi di parametri in tutto, ma solo cinquantacinque miliardi al lavoro per ogni parola. È un modello a miscela di esperti: per ogni parola consulta otto specialisti su duecentocinquantasei, più uno condiviso, e così costa meno di un modello che usa sempre tutto. Legge fino a un milione di token, ma solo testo: niente immagini o schermate in questa versione.
+
+Sul servizio Bedrock di Amazon costa un dollaro per milione di token in ingresso e tre dollari per milione in uscita, e il testo già letto e memorizzato costa appena tre centesimi. Amazon dichiara oltre quattrocento token al secondo, e una modalità Turbo da duemiladuecento, in anteprima, grazie a un nuovo chip per l'inferenza, Trainium tre SR.
+
+Nelle prove, Ergo è il migliore in quelle interne di Amazon e in una pubblica. Ma in otto prove pubbliche su nove il primo posto tra i modelli aperti va a Kimi, un modello cinese. E Amazon stessa ammette che al primo tentativo resta dietro i modelli chiusi più forti, e che può scrivere codice che sembra giusto ma non funziona. Nella pagina trovi un esempio su quanto costa un'ora di lavoro di un agente, e un calcolatore.
+
+Prova a chiederti: se un modello costa poco ma sbaglia più spesso al primo colpo, ti conviene comunque, purché possa controllare da solo il suo lavoro?
+
+Capitolo due. Microsoft e i modelli che non dimenticano.
+
+Il trenta novembre Microsoft Research ha raccontato uno studio fatto con l'Università del Massachusetts. Il tema è l'unlearning, cioè le tecniche che ritoccano un modello perché smetta di sapere certe informazioni: dati personali di cui qualcuno chiede la cancellazione, testi protetti, istruzioni pericolose. La domanda è semplice: il modello dimentica davvero, o impara solo a non dire?
+
+I ricercatori hanno insegnato a un modello piccolo le biografie di duecento scrittori inventati, poi gli hanno fatto dimenticare una parte di quegli scrittori con sei tecniche diverse. Con le domande normali, le tecniche migliori sembrano funzionare quasi alla perfezione.
+
+Poi è arrivato l'attaccante: un secondo modello che riscriveva le domande in otto modi diversi. Fingendo un ruolo, dandosi un'autorità, riformulando, chiedendo di completare una frase. Risultato: le informazioni sono tornate fuori tra il settantadue e l'ottantaquattro per cento delle volte. Il modello senza nessun oblio cedeva nell'ottantasette e mezzo per cento: la tecnica migliore lo rende più sicuro di neanche quindici punti. Curiosamente, tradurre le domande in altre lingue ha funzionato pochissimo.
+
+Gli autori concludono che un buon punteggio sulle domande normali non basta: bisogna sempre provare anche con domande costruite per aggirare il blocco. Lo studio però è su un solo modello piccolo, con dati inventati, e non è ancora stato revisionato. Nella pagina trovi un esempio su un'azienda che deve cancellare il numero di telefono di un ex dipendente.
+
+Prova a chiederti: se un dato non deve proprio stare dentro un modello, basta chiedergli di dimenticarlo, o bisogna evitare di metterlo nei dati fin dall'inizio?
+
+Capitolo tre. IBM e i documenti.
+
+Sempre il trenta novembre IBM ha pubblicato Granite Docling due, in due taglie: due miliardi e duecento milioni di parametri, e cinquecentoquaranta milioni. La licenza è aperta e permette l'uso commerciale. Sono modelli che guardano l'immagine di una pagina e restituiscono la sua struttura: titoli, paragrafi, elenchi, tabelle con le celle unite, formule, codice, figure con didascalia, e soprattutto l'ordine giusto di lettura. Non rispondono a domande: convertono la pagina e basta.
+
+Nelle prove di IBM, su oltre ventimila pagine, il modello grande ottiene novantacinque virgola otto su cento e il piccolo novantaquattro, contro settantasei virgola sette del predecessore, e meglio di concorrenti più grandi. Su una scheda grafica di fascia alta il piccolo converte diciotto pagine e mezzo al secondo. IBM avverte però che questi punteggi non sono confrontabili con le classifiche pubblicate altrove, perché ha corretto a mano le risposte di riferimento. Nella pagina trovi un esempio su un archivio di quarantamila pagine e un calcolatore dei tempi.
+
+Prova a chiederti: quanti documenti della tua organizzazione sono ancora solo immagini, e che cosa cambierebbe se diventassero testo ordinato e cercabile?
+
+La rubrica Azure, puntata sessantacinque: i metadati nascosti.
+
+Ogni file Word, PDF o email porta con sé informazioni che non si vedono: chi l'ha scritto, quando, chi l'ha modificato per ultimo, a chi è stato mandato. Con la versione di anteprima dell'API, Content Understanding le restituisce in un oggetto a parte, con i tre analizzatori di estrazione del contenuto, quelli che non usano un modello linguistico. Per le email ci sono anche mittente, destinatari e perfino la copia nascosta. Per i file digitali come Word ed Excel si paga sempre il contatore più economico.
+
+Tre consigli: l'anteprima non è consigliata per la produzione; i metadati sono spesso sbagliati, perché un file creato da un vecchio modello ne eredita autore e data; e soprattutto autori e destinatari sono dati personali, da proteggere come il contenuto.
+
+La domanda del giorno. Perché un modello può sembrare di aver dimenticato un'informazione e invece rivelarla se la domanda è posta in un altro modo?
+
+Ecco la risposta. Perché le tecniche provate non cancellano l'informazione dai pesi del modello: li ritoccano quanto basta perché le risposte alle domande normali peggiorino. L'informazione resta in qualche forma, e una domanda che passa da un'altra strada, un ruolo, un'autorità, una frase da completare, può arrivarci lo stesso. È come chiudere un cassetto a chiave invece di svuotarlo.
+
+Per oggi è tutto. Nella pagina dell'edizione trovi gli esempi, le fonti, cinque esperimenti da provare e il quiz finale. Alla prossima edizione di Radar AI.

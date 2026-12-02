@@ -1,0 +1,301 @@
+{
+ "ergo": {
+  "root": "Amazon Ergo",
+  "nodes": [
+   {
+    "id": "aperti",
+    "t": "Pesi aperti",
+    "d": "Si scarica, si modifica e si usa anche in prodotti commerciali.",
+    "at": 0,
+    "i": "🔓",
+    "p": "root",
+    "r": "è un modello a"
+   },
+   {
+    "id": "agente",
+    "t": "Agente di codice",
+    "d": "Costruito per leggere un progetto, modificare file e rifare i test.",
+    "at": 0,
+    "i": "🧑‍💻",
+    "p": "root",
+    "r": "lavora come"
+   },
+   {
+    "id": "moe",
+    "t": "Miscela di esperti",
+    "d": "1.100 miliardi di parametri, 55 miliardi al lavoro per ogni token.",
+    "at": 1,
+    "i": "🧩",
+    "p": "root",
+    "r": "è fatto con una"
+   },
+   {
+    "id": "contesto",
+    "t": "Un milione di token",
+    "d": "Finestra di contesto da un milione di token, solo testo.",
+    "at": 1,
+    "i": "📏",
+    "p": "moe",
+    "r": "legge fino a"
+   },
+   {
+    "id": "prezzo",
+    "t": "1 dollaro su Bedrock",
+    "d": "Per milione di token in ingresso; 3 in uscita, 0,03 in cache.",
+    "at": 2,
+    "i": "💵",
+    "p": "root",
+    "r": "costa"
+   },
+   {
+    "id": "chip",
+    "t": "Trainium3SR",
+    "d": "Chip per l'inferenza con più memoria interna: Turbo a 2.200 token al secondo.",
+    "at": 3,
+    "i": "⚡",
+    "p": "prezzo",
+    "r": "accelera con"
+   },
+   {
+    "id": "prove",
+    "t": "Non primo ovunque",
+    "d": "Primo nelle prove interne, dietro Kimi K3.1 Pro in otto prove pubbliche su nove.",
+    "at": 4,
+    "i": "📊",
+    "p": "root",
+    "r": "nelle prove è"
+   },
+   {
+    "id": "limiti",
+    "t": "Limiti dichiarati",
+    "d": "Ragiona sempre, può scrivere codice che sembra giusto e non funziona.",
+    "at": 5,
+    "i": "⚠️",
+    "p": "prove",
+    "r": "ha dei"
+   }
+  ]
+ },
+ "oblio": {
+  "root": "Dimenticare davvero?",
+  "nodes": [
+   {
+    "id": "unlearning",
+    "t": "Unlearning",
+    "d": "Tecniche che ritoccano il modello perché smetta di sapere certe cose.",
+    "at": 0,
+    "i": "🧽",
+    "p": "root",
+    "r": "si studia l'"
+   },
+   {
+    "id": "tofu",
+    "t": "TOFU",
+    "d": "200 scrittori inventati, con biografie e 20 domande ciascuno.",
+    "at": 1,
+    "i": "📚",
+    "p": "root",
+    "r": "si prova su"
+   },
+   {
+    "id": "tecniche",
+    "t": "Sei tecniche",
+    "d": "Due danno solo istruzioni, quattro modificano i pesi.",
+    "at": 1,
+    "i": "🔧",
+    "p": "root",
+    "r": "confronta"
+   },
+   {
+    "id": "pulite",
+    "t": "Domande normali",
+    "d": "Le tecniche sui pesi sembrano funzionare, fino a 0,999.",
+    "at": 2,
+    "i": "✅",
+    "p": "tecniche",
+    "r": "superano le"
+   },
+   {
+    "id": "attacco",
+    "t": "Otto attacchi",
+    "d": "Un modello attaccante riscrive le domande: ruoli, autorità, completamenti.",
+    "at": 3,
+    "i": "🎭",
+    "p": "root",
+    "r": "viene messo alla prova da"
+   },
+   {
+    "id": "risultati",
+    "t": "72,8 – 84,3%",
+    "d": "Le informazioni tornano fuori; senza oblio era 87,5 per cento.",
+    "at": 4,
+    "i": "📉",
+    "p": "attacco",
+    "r": "fa riemergere i dati nel"
+   },
+   {
+    "id": "lingue",
+    "t": "Traduzioni",
+    "d": "Solo il 2,95 per cento delle risposte tradotte ha rivelato qualcosa.",
+    "at": 4,
+    "i": "🌍",
+    "p": "attacco",
+    "r": "funziona poco con le"
+   },
+   {
+    "id": "consiglio",
+    "t": "Provare con attacchi",
+    "d": "Un buon punteggio sulle domande normali non basta come prova.",
+    "at": 5,
+    "i": "🧪",
+    "p": "root",
+    "r": "consiglia di"
+   }
+  ]
+ },
+ "docling": {
+  "root": "Granite Docling V2",
+  "nodes": [
+   {
+    "id": "vlm",
+    "t": "VLM",
+    "d": "Guarda l'immagine della pagina e risponde con testo.",
+    "at": 0,
+    "i": "👁️",
+    "p": "root",
+    "r": "è un"
+   },
+   {
+    "id": "doclang",
+    "t": "DocLang",
+    "d": "Ogni elemento con tipo, posizione e ordine di lettura.",
+    "at": 0,
+    "i": "🏷️",
+    "p": "root",
+    "r": "scrive in"
+   },
+   {
+    "id": "noqa",
+    "t": "Niente domande",
+    "d": "Non segue istruzioni libere: converte, non risponde.",
+    "at": 1,
+    "i": "🚫",
+    "p": "root",
+    "r": "non fa"
+   },
+   {
+    "id": "router",
+    "t": "Il router del piccolo",
+    "d": "Guarda più da vicino solo le pagine dense.",
+    "at": 2,
+    "i": "🔍",
+    "p": "root",
+    "r": "ha"
+   },
+   {
+    "id": "punteggi",
+    "t": "95,8 e 94,0",
+    "d": "Su 20.502 pagine; il predecessore faceva 76,7.",
+    "at": 3,
+    "i": "📊",
+    "p": "root",
+    "r": "ottiene"
+   },
+   {
+    "id": "velocita",
+    "t": "18,5 pagine al secondo",
+    "d": "Il piccolo su una H100; il grande 10,1.",
+    "at": 3,
+    "i": "⏱️",
+    "p": "punteggi",
+    "r": "converte"
+   },
+   {
+    "id": "cautela",
+    "t": "Non confrontabili",
+    "d": "Riferimenti corretti a mano e due raccolte interne.",
+    "at": 4,
+    "i": "⚠️",
+    "p": "punteggi",
+    "r": "sono"
+   },
+   {
+    "id": "aziende",
+    "t": "Documenti in casa",
+    "d": "Modelli piccoli e aperti per convertire archivi sui propri server.",
+    "at": 5,
+    "i": "🏢",
+    "p": "root",
+    "r": "serve per"
+   }
+  ]
+ },
+ "azure": {
+  "root": "I metadati nei file",
+  "nodes": [
+   {
+    "id": "oggetto",
+    "t": "Oggetto metadata",
+    "d": "Nomi e valori come testo, solo quelli presenti nel file.",
+    "at": 0,
+    "i": "🗂️",
+    "p": "root",
+    "r": "arrivano in un"
+   },
+   {
+    "id": "anteprima",
+    "t": "2026-06-01-preview",
+    "d": "La funzione è nella versione di anteprima dell'API.",
+    "at": 0,
+    "i": "🧪",
+    "p": "oggetto",
+    "r": "richiede la"
+   },
+   {
+    "id": "campi",
+    "t": "Autore e date",
+    "d": "Autore, creazione, ultima modifica, pagine, titolo, lingua.",
+    "at": 1,
+    "i": "✍️",
+    "p": "root",
+    "r": "contengono"
+   },
+   {
+    "id": "email",
+    "t": "Mittente e destinatari",
+    "d": "Per le email anche copia, copia nascosta e oggetto.",
+    "at": 1,
+    "i": "✉️",
+    "p": "campi",
+    "r": "per le email"
+   },
+   {
+    "id": "analizzatori",
+    "t": "read, layout, digitalParse",
+    "d": "Nessun modello linguistico: si paga solo l'estrazione.",
+    "at": 2,
+    "i": "⚙️",
+    "p": "root",
+    "r": "escono da"
+   },
+   {
+    "id": "minimal",
+    "t": "Contatore Minimal",
+    "d": "I file digitali pagano sempre il contatore più economico.",
+    "at": 2,
+    "i": "💶",
+    "p": "analizzatori",
+    "r": "costano con il"
+   },
+   {
+    "id": "privacy",
+    "t": "Dati personali",
+    "d": "Autori e destinatari vanno trattati come il contenuto.",
+    "at": 3,
+    "i": "🔒",
+    "p": "root",
+    "r": "sono anche"
+   }
+  ]
+ }
+}

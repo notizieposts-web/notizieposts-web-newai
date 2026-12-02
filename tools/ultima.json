@@ -1,39 +1,39 @@
 {
- "n": 68,
- "data": "2026-12-01",
- "titolo": "Anthropic rinvia il prossimo modello, OpenAI propone un tetto alla superintelligenza, NVIDIA controlla dove finiscono i suoi chip",
- "descrizione": "Anthropic sposta a gennaio l'addestramento del suo prossimo modello e propone regole per frenare l'AI che migliora sé stessa, OpenAI chiede limiti decisi dai laboratori, NVIDIA obbliga i cloud stranieri a dimostrare dove sono le sue schede e la rubrica Azure legge i moduli scritti a penna.",
+ "n": 69,
+ "data": "2026-12-02",
+ "titolo": "Amazon apre Ergo agli sviluppatori, Microsoft scopre che i modelli non dimenticano davvero, IBM converte i documenti con due modelli piccoli",
+ "descrizione": "Amazon pubblica un modello enorme e scaricabile per gli agenti che scrivono codice, uno studio di Microsoft mostra che le tecniche per far dimenticare un dato a un'AI lo nascondono ma non lo cancellano, IBM rilascia due modelli aperti che trasformano le pagine in testo ordinato e la rubrica Azure parla delle informazioni nascoste nei file.",
  "chips": [
-  "Sicurezza",
-  "Regole",
-  "Chip",
+  "Pesi aperti",
+  "Privacy",
+  "Documenti",
   "Azure"
  ],
  "items": [
   [
-   "⏸️",
-   "Anthropic",
-   "Anthropic rinvia di almeno sei settimane il suo prossimo modello",
-   "Il capo di Anthropic, Dario Amodei, annuncia che l'addestramento del prossimo modello slitta da novembre a gennaio per lavorare sulla sicurezza, e propone al Congresso americano un periodo di attesa obbligatorio prima di usare un nuovo modello per costruire il successivo."
+   "🧠",
+   "Amazon",
+   "Amazon pubblica Ergo, un modello aperto per gli agenti che programmano",
+   "Amazon mette a disposizione di tutti il suo modello più grande pensato per scrivere e correggere codice in autonomia, a un prezzo basso sul suo servizio cloud, e presenta un chip che lo fa rispondere più in fretta."
   ],
   [
-   "📏",
-   "OpenAI",
-   "OpenAI propone limiti alla superintelligenza fissati dai laboratori",
-   "OpenAI chiede che un'AI molto più capace delle persone possa crescere solo a scalini, dimostrando ogni volta protezioni sufficienti, e rivela di aver fermato a settembre l'addestramento dei suoi modelli migliori."
+   "🧽",
+   "Microsoft",
+   "I modelli che dovrebbero dimenticare ricordano ancora",
+   "Uno studio di Microsoft e dell'Università del Massachusetts mostra che le tecniche per far dimenticare un'informazione a un'AI falliscono in circa tre casi su quattro quando la domanda viene riformulata ad arte."
   ],
   [
-   "📍",
-   "NVIDIA",
-   "NVIDIA vuole sapere dove si trovano le sue schede all'estero",
-   "Le aziende che affittano potenza di calcolo fuori dagli Stati Uniti dovranno usare uno strumento di NVIDIA che verifica quali schede hanno e dove sono, per aiutare i controlli americani contro il contrabbando."
+   "📄",
+   "IBM",
+   "IBM trasforma le pagine scansionate in testo ordinato",
+   "IBM rilascia gratis due modelli piccoli che leggono l'immagine di una pagina e ne ricostruiscono titoli, tabelle, formule e ordine di lettura, anche sui server di un'azienda."
   ],
   [
-   "✍️",
+   "🗂️",
    "Azure",
-   "Leggere i moduli compilati a penna",
-   "Nella rubrica su Azure Content Understanding: la scrittura a mano si legge in dodici lingue, italiano compreso, e il costo dipende da quanto della pagina si chiede di analizzare."
+   "Le informazioni nascoste nei file",
+   "Nella rubrica su Azure Content Understanding: autore, date e destinatari che un documento o un'email porta con sé, quanto costa leggerli e perché vanno protetti come il contenuto."
   ]
  ],
- "domanda": "Perché un periodo di attesa prima di usare un nuovo modello per costruire il successivo potrebbe rendere l'AI più sicura?"
+ "domanda": "Perché un modello può sembrare di aver dimenticato un'informazione e invece rivelarla se la domanda è posta in un altro modo?"
 }

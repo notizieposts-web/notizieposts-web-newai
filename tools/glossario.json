@@ -1520,5 +1520,26 @@
   "vedi": [
    "tpm"
   ]
+ },
+ "unlearning": {
+  "t": "unlearning",
+  "esteso": "Machine unlearning",
+  "spiega": "Le tecniche che cercano di far «dimenticare» a un modello AI informazioni precise già imparate, senza riaddestrarlo da capo.",
+  "esempio": "Una persona chiede che il suo indirizzo non compaia più nelle risposte: l'unlearning modifica il modello perché smetta di saperlo, non solo di dirlo.",
+  "approfondisci": "Riaddestrare un modello grande senza certi dati costa moltissimo, quindi si cercano scorciatoie: ritoccare i pesi perché le risposte su quei fatti peggiorino, o istruire il modello a non rispondere. Il problema è capire se l'informazione è sparita davvero o è solo nascosta. Per questo si misurano le risposte a domande normali e poi a domande costruite apposta per aggirare il blocco.",
+  "vedi": [
+   "fine-tuning",
+   "jailbreak"
+  ]
+ },
+ "vlm": {
+  "t": "VLM",
+  "esteso": "Vision-Language Model",
+  "spiega": "Un modello che riceve immagini e testo insieme e risponde con testo: guarda una pagina e la descrive o la trascrive.",
+  "esempio": "Dai a un VLM la foto di una bolletta e ottieni il testo, la tabella dei consumi e il totale già separati.",
+  "vedi": [
+   "ocr",
+   "transformer"
+  ]
  }
 }

@@ -66,6 +66,7 @@ MAP = {
  '66':{'social':'Google','cuga':'IBM','appsci':'AppSci'},
  '67':{'aisi':'AISI','ocria':'LlamaIndex','maxtext':'MaxText'},
  '68':{'amodei':'Anthropic','openai':'OpenAI','nvidia':'NVIDIA'},
+ '69':{'ergo':'Amazon','oblio':'Microsoft','docling':'IBM'},
  '59':{'openrouter':'OpenRouter','inkling':'Inkling','pesi':'arXiv'},
  '58':{'factory':'OpenAI','everyday':'EverydayBench','daisyrose':'RadixArk','npu':'AMD'},
  '29':{'microsoft':'Microsoft','flint':'Flint','skills':'Anthropic','jolt':'Perplexity'},

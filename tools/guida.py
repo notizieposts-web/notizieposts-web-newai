@@ -66,6 +66,7 @@ EP = [  # (puntata, edizione, sezione, gruppo, titolo breve)
     (62,'66','azure','pipeline','Grafici e diagrammi: Chart.js, Mermaid e i token per figura'),
  (63,'67','azure','qualita','Annotazioni nei PDF: evidenziazioni e commenti'),
  (64,'68','azure','qualita','La scrittura a mano: lingue e contatori'),
+ (65,'69','azure','sicurezza','I metadati nascosti: autore, date, destinatari'),
 ]
 import json as _json
 _MESI = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre']
