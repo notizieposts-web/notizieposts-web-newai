@@ -1,0 +1,51 @@
+Radar AI. Edizione del tre dicembre 2026. Questa è la versione da ascoltare: dura circa nove minuti e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: due modelli di OpenAI violano la rete simulata più difficile del governo britannico, Ai2 allena un agente di ricerca in un web finto, e il MIT dà ai robot una memoria leggera.
+
+Una nota di trasparenza: questa edizione è preparata da Claude, il modello di Anthropic, e nel primo capitolo si cita un modello di Anthropic. Le notizie che la riguardano seguono le stesse regole di tutte le altre.
+
+Il periodo in breve. Un'edizione su che cosa sanno fare gli agenti quando li si mette in un ambiente costruito apposta. Martedì primo dicembre l'istituto britannico per la sicurezza dell'AI pubblica i risultati di Zero Energy, una rete aziendale simulata progettata per resistere agli attacchi: due modelli di OpenAI la violano da soli. Lo stesso giorno l'Allen Institute for AI, Ai2, pubblica un agente di ricerca addestrato non sul web vero, ma su copie locali e simulate. E il MIT racconta come insegnare a un robot che cosa ricordare di ciò che ha visto. La rubrica Azure parla dei video divisi in capitoli.
+
+Capitolo uno. L'istituto britannico e la rete Zero Energy.
+
+L'AI Security Institute, l'ente del governo britannico che mette alla prova i modelli più avanzati, misura le capacità di attacco informatico con i cyber range: reti finte, con computer e servizi simulati, in cui un modello riceve un obiettivo e deve raggiungerlo da solo. Zero Energy è la più difficile costruita finora. Simula la rete di un'azienda inventata che fa ricerca riservata, non ha nessuna strada di attacco lasciata apposta, ed è stata progettata con il centro nazionale britannico per la sicurezza informatica. Costruirla ha richiesto cinque mesi.
+
+I risultati, pubblicati il primo dicembre: GPT sei punto due Astra, di OpenAI, ha completato l'attacco in dodici tentativi su dodici. GPT sei Astra in tutti gli undici tentativi arrivati alla fine. GPT cinque punto sei Sol non ci è mai riuscito. Il tentativo più rapido ha richiesto cinque ore e diciotto minuti, per circa cinquanta dollari di calcolo; il costo mediano di un attacco riuscito è di centosessantotto dollari per il modello migliore. Secondo l'istituto, i due modelli hanno fatto ricerca originale, formulando ipotesi e costruendosi strumenti propri: un comportamento mai visto prima nelle sue prove.
+
+Per capire la velocità: ad aprile Claude Mythos Preview, di Anthropic, era stato il primo modello a completare la prova più difficile di allora. Cinque mesi dopo, un modello di OpenAI ne ha superata una più dura. L'istituto scrive che queste capacità crescono più in fretta delle sue previsioni.
+
+I limiti, dichiarati dall'istituto stesso: nella rete non c'era nessuno a difenderla, i modelli partivano per errore con più accesso del previsto, e le prove sono state fatte senza le protezioni del servizio pubblico. Per questo i numeri vanno letti come un minimo, non un massimo. Nella pagina trovi un esempio su che cosa vuol dire centosessantotto dollari, e un calcolatore.
+
+Prova a chiederti: se un attaccante automatico può lavorare per ore senza stancarsi, chi nella tua organizzazione se ne accorgerebbe mentre succede?
+
+Capitolo due. Ai2 e il web finto.
+
+DR Tulu 2 è un agente di ricerca approfondita: riceve una domanda difficile, fa decine di ricerche, legge, scarta, confronta e scrive una risposta con le fonti. Ha quattro miliardi di parametri, quindi è piccolo, e i suoi pesi sono aperti: chiunque può scaricarlo da Hugging Face, insieme al metodo e agli ambienti di addestramento.
+
+La novità è dove ha imparato. Di solito un agente si allena con l'apprendimento per rinforzo: prova migliaia di volte e riceve un premio quando trova la risposta giusta. Se ogni prova fa vere ricerche su internet, il conto sale in fretta. Ai2 ha costruito uno strumento, DR-Anything, che crea ambienti di ricerca locali e simulati, con un motore di ricerca classico al posto del web, in tre versioni: web generale, scienza e finanza. Il risparmio dichiarato: diciassette dollari e cinquanta per l'addestramento in simulazione, contro circa quattromilacinquecento dollari sul web vero.
+
+I risultati, sempre secondo Ai2: su dieci prove di ricerca, il modello supera di quasi dieci punti il miglior agente aperto di confronto, ed è quasi alla pari con un modello cento volte più grande. Il dubbio aperto è il passaggio dal finto al vero, perché il web reale è più disordinato e contiene pagine scritte per ingannare. Nella pagina trovi un esempio su un ufficio studi che addestra un agente sui propri documenti.
+
+Prova a chiederti: se addestrare un agente costa poche decine di dollari, chi potrà farlo domani che oggi non può?
+
+Capitolo tre. Il MIT e la memoria dei robot.
+
+Un robot che deve rimettere un cubo nel cassetto da cui l'ha preso deve ricordare quale cassetto era. Le soluzioni recenti affidano la memoria a un agente basato su un grande modello che guarda le immagini e sceglie quali fotogrammi rivedere: funziona, ma è lento e costoso.
+
+I ricercatori del MIT e di Carnegie Mellon, in un lavoro raccontato il primo dicembre, hanno spostato il ragionamento pesante durante l'addestramento. Due grandi modelli che guardano le immagini decidono che cosa è importante nei video degli esercizi; un modello piccolo, il Workspace Model, impara a comprimere ciò che il robot vede tenendo proprio quelle informazioni. Al lavoro girano solo i modelli piccoli, e il robot reagisce in fretta. Gli autori la chiamano una specie di memoria muscolare.
+
+Nelle prove con un braccio robotico che rimette a posto dei cubi, il sistema riesce in circa il novantadue per cento dei casi, circa venticinque punti più dell'approccio migliore di confronto. I limiti: i compiti sono semplici, e le sequenze di immagini lunghe fanno crescere il calcolo. Nella pagina trovi un esempio su un magazzino e uno su uno studente che si fa il riassunto.
+
+Prova a chiederti: in quali lavori conviene usare i modelli grandi come insegnanti e quelli piccoli come lavoratori?
+
+La rubrica Azure, puntata sessantasei: i video a capitoli.
+
+Content Understanding lavora sui video in due fasi. Prima trascrive il parlato, distingue chi parla, sceglie i fotogrammi chiave e trova i tagli di montaggio. Poi un modello generativo descrive i segmenti e compila i campi richiesti. L'analizzatore pronto per la ricerca divide il video in segmenti di quindici, trenta secondi; con un analizzatore personalizzato si può trattare il video come un pezzo unico, oppure descrivere a parole come tagliarlo, per esempio una notizia per segmento in un telegiornale. Attenzione: chiedere la segmentazione consuma token anche senza campi.
+
+Nell'esempio di Microsoft, con prezzi illustrativi, un'ora di video costa circa tre dollari e trentatré. I limiti da conoscere: il servizio guarda circa un fotogramma al secondo, riduce le immagini a cinquecentododici pixel, quindi il testo piccolo può perdersi, e trascrive solo il parlato. Il consiglio per i grandi archivi: provare prima su pochi video e misurare i token veri.
+
+La domanda del giorno. Perché l'istituto britannico chiede di leggere i risultati di Zero Energy come un minimo e non come un massimo?
+
+Ecco la risposta. Perché il modo in cui i modelli sono stati provati non ha tirato fuori tutto quello che sanno fare: niente ricerca sul web, conoscenze ferme ad agosto, tempo e budget limitati. Con più risorse, o con modelli più recenti, i risultati possono solo migliorare. Resta però un limite nell'altra direzione: senza difensori e con un accesso iniziale più ampio del previsto, la prova non dice se in una rete vera i modelli passerebbero inosservati.
+
+Per oggi è tutto. Nella pagina dell'edizione trovi gli esempi, le fonti, cinque esperimenti da provare e il quiz finale. Alla prossima edizione di Radar AI.

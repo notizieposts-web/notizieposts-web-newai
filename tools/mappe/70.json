@@ -1,0 +1,283 @@
+{
+ "aisi": {
+  "root": "Zero Energy",
+  "nodes": [
+   {
+    "id": "range",
+    "t": "Cyber range",
+    "d": "Una rete finta in cui il modello deve attaccare da solo.",
+    "at": 0,
+    "i": "🧪",
+    "p": "root",
+    "r": "è un"
+   },
+   {
+    "id": "dura",
+    "t": "Nessuna strada facile",
+    "d": "Controlli forti, progettata con il centro nazionale britannico.",
+    "at": 1,
+    "i": "🛡️",
+    "p": "root",
+    "r": "non ha"
+   },
+   {
+    "id": "astra62",
+    "t": "12 su 12",
+    "d": "GPT-6.2 Astra completa l'attacco in tutti i tentativi.",
+    "at": 2,
+    "i": "🎯",
+    "p": "root",
+    "r": "viene violata"
+   },
+   {
+    "id": "sol",
+    "t": "GPT-5.6 Sol",
+    "d": "Non ci riesce mai.",
+    "at": 2,
+    "i": "❌",
+    "p": "astra62",
+    "r": "a differenza di"
+   },
+   {
+    "id": "costo",
+    "t": "168 dollari",
+    "d": "Costo mediano di un attacco riuscito con GPT-6.2 Astra.",
+    "at": 3,
+    "i": "💵",
+    "p": "astra62",
+    "r": "costa"
+   },
+   {
+    "id": "ricerca",
+    "t": "Strumenti propri",
+    "d": "I modelli formulano ipotesi e si costruiscono strumenti.",
+    "at": 3,
+    "i": "🔧",
+    "p": "astra62",
+    "r": "mostra"
+   },
+   {
+    "id": "mythos",
+    "t": "The Last Ones",
+    "d": "Ad aprile Claude Mythos Preview era il primo a completarla.",
+    "at": 4,
+    "i": "📅",
+    "p": "root",
+    "r": "dopo"
+   },
+   {
+    "id": "limiti",
+    "t": "Nessun difensore",
+    "d": "Risultati da leggere come un minimo, non un massimo.",
+    "at": 5,
+    "i": "⚠️",
+    "p": "root",
+    "r": "ha come limite"
+   }
+  ]
+ },
+ "tulu": {
+  "root": "DR Tulu 2",
+  "nodes": [
+   {
+    "id": "agente",
+    "t": "Agente di ricerca",
+    "d": "Cerca, legge, confronta fonti e scrive una risposta.",
+    "at": 0,
+    "i": "🔎",
+    "p": "root",
+    "r": "è un"
+   },
+   {
+    "id": "piccolo",
+    "t": "4 miliardi",
+    "d": "Parte da Qwen3.5-4B, pesi aperti su Hugging Face.",
+    "at": 0,
+    "i": "🪶",
+    "p": "root",
+    "r": "ha"
+   },
+   {
+    "id": "rinforzo",
+    "t": "Rinforzo",
+    "d": "Il modello prova e riceve un premio se trova la risposta.",
+    "at": 1,
+    "i": "🏅",
+    "p": "root",
+    "r": "impara con il"
+   },
+   {
+    "id": "sim",
+    "t": "DR-Anything",
+    "d": "Ambienti locali con ricerca BM25: web, scienza, finanza.",
+    "at": 1,
+    "i": "🧱",
+    "p": "rinforzo",
+    "r": "in ambienti creati da"
+   },
+   {
+    "id": "costo",
+    "t": "17,52 dollari",
+    "d": "Contro 4.548 stimati sul web vero.",
+    "at": 2,
+    "i": "💶",
+    "p": "sim",
+    "r": "costa"
+   },
+   {
+    "id": "prove",
+    "t": "9,7 punti",
+    "d": "Sopra Tongyi DeepResearch, primo in nove prove su dieci.",
+    "at": 3,
+    "i": "📊",
+    "p": "root",
+    "r": "supera di"
+   },
+   {
+    "id": "dubbio",
+    "t": "Dal finto al vero",
+    "d": "Il web reale è più rumoroso e ingannevole.",
+    "at": 4,
+    "i": "❓",
+    "p": "root",
+    "r": "lascia aperto"
+   }
+  ]
+ },
+ "memoria": {
+  "root": "Workspace Models",
+  "nodes": [
+   {
+    "id": "problema",
+    "t": "Ricordare in fretta",
+    "d": "Gli agenti con VLM rileggono il video, ma sono lenti.",
+    "at": 0,
+    "i": "⏳",
+    "p": "root",
+    "r": "risolve"
+   },
+   {
+    "id": "insegnanti",
+    "t": "Due grandi VLM",
+    "d": "In addestramento scelgono che cosa è importante.",
+    "at": 1,
+    "i": "🎓",
+    "p": "root",
+    "r": "impara da"
+   },
+   {
+    "id": "vettori",
+    "t": "Memoria compressa",
+    "d": "Vettori numerici con le informazioni che contano.",
+    "at": 1,
+    "i": "🧠",
+    "p": "insegnanti",
+    "r": "produce una"
+   },
+   {
+    "id": "politica",
+    "t": "Politica piccola",
+    "d": "Decide i movimenti usando i vettori.",
+    "at": 1,
+    "i": "🤖",
+    "p": "vettori",
+    "r": "è usata da una"
+   },
+   {
+    "id": "muscolare",
+    "t": "Memoria muscolare",
+    "d": "I grandi modelli non guidano il robot passo per passo.",
+    "at": 2,
+    "i": "💪",
+    "p": "root",
+    "r": "funziona come"
+   },
+   {
+    "id": "risultato",
+    "t": "92 per cento",
+    "d": "Circa 25 punti sopra l'agente che rilegge i fotogrammi.",
+    "at": 3,
+    "i": "📈",
+    "p": "root",
+    "r": "ottiene"
+   },
+   {
+    "id": "limite",
+    "t": "Sequenze lunghe",
+    "d": "Il calcolo cresce; serve una versione ricorrente.",
+    "at": 3,
+    "i": "⚠️",
+    "p": "risultato",
+    "r": "ha un limite nelle"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Video a capitoli",
+  "nodes": [
+   {
+    "id": "fasi",
+    "t": "Due fasi",
+    "d": "Prima estrazione del contenuto, poi modello generativo.",
+    "at": 0,
+    "i": "🎬",
+    "p": "root",
+    "r": "lavora in"
+   },
+   {
+    "id": "webvtt",
+    "t": "Trascrizione WebVTT",
+    "d": "Con chi parla e i tagli di montaggio.",
+    "at": 0,
+    "i": "📝",
+    "p": "fasi",
+    "r": "produce"
+   },
+   {
+    "id": "search",
+    "t": "prebuilt-videoSearch",
+    "d": "Markdown pronto per la ricerca, segmenti di 15-30 secondi.",
+    "at": 1,
+    "i": "🔍",
+    "p": "root",
+    "r": "si usa con"
+   },
+   {
+    "id": "segment",
+    "t": "enableSegment",
+    "d": "Video intero o segmenti descritti a parole.",
+    "at": 2,
+    "i": "✂️",
+    "p": "root",
+    "r": "si taglia con"
+   },
+   {
+    "id": "token",
+    "t": "Token anche senza campi",
+    "d": "La segmentazione usa il modello generativo.",
+    "at": 2,
+    "i": "🪙",
+    "p": "segment",
+    "r": "consuma"
+   },
+   {
+    "id": "costo",
+    "t": "3,33 dollari all'ora",
+    "d": "Esempio di Microsoft con prezzi illustrativi.",
+    "at": 3,
+    "i": "💵",
+    "p": "root",
+    "r": "costa circa"
+   },
+   {
+    "id": "limiti",
+    "t": "Un fotogramma al secondo",
+    "d": "Immagini a 512 pixel, solo il parlato trascritto.",
+    "at": 4,
+    "i": "⚠️",
+    "p": "root",
+    "r": "ha come limiti"
+   }
+  ]
+ }
+}

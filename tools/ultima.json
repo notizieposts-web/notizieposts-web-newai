@@ -1,39 +1,39 @@
 {
- "n": 69,
- "data": "2026-12-02",
- "titolo": "Amazon apre Ergo agli sviluppatori, Microsoft scopre che i modelli non dimenticano davvero, IBM converte i documenti con due modelli piccoli",
- "descrizione": "Amazon pubblica un modello enorme e scaricabile per gli agenti che scrivono codice, uno studio di Microsoft mostra che le tecniche per far dimenticare un dato a un'AI lo nascondono ma non lo cancellano, IBM rilascia due modelli aperti che trasformano le pagine in testo ordinato e la rubrica Azure parla delle informazioni nascoste nei file.",
+ "n": 70,
+ "data": "2026-12-03",
+ "titolo": "Due modelli di OpenAI violano la rete simulata più difficile del governo britannico, Ai2 allena un agente di ricerca in un web finto, il MIT dà ai robot una memoria leggera",
+ "descrizione": "L'istituto britannico per la sicurezza dell'AI mostra che due modelli di OpenAI sanno attaccare da soli una rete aziendale ben protetta, Ai2 addestra un piccolo agente di ricerca con poche decine di dollari, il MIT insegna ai robot che cosa ricordare e la rubrica Azure spiega come dividere i video in capitoli.",
  "chips": [
-  "Pesi aperti",
-  "Privacy",
-  "Documenti",
+  "Sicurezza",
+  "Agenti",
+  "Robot",
   "Azure"
  ],
  "items": [
   [
-   "🧠",
-   "Amazon",
-   "Amazon pubblica Ergo, un modello aperto per gli agenti che programmano",
-   "Amazon mette a disposizione di tutti il suo modello più grande pensato per scrivere e correggere codice in autonomia, a un prezzo basso sul suo servizio cloud, e presenta un chip che lo fa rispondere più in fretta."
+   "🛡️",
+   "AISI",
+   "Due modelli di OpenAI superano la prova di attacco più dura del governo britannico",
+   "In una rete aziendale finta costruita per resistere, GPT-6.2 Astra è riuscito ad arrivare all'obiettivo da solo in tutti i dodici tentativi, il più rapido in poco più di cinque ore, anche se nessuno difendeva la rete."
   ],
   [
-   "🧽",
-   "Microsoft",
-   "I modelli che dovrebbero dimenticare ricordano ancora",
-   "Uno studio di Microsoft e dell'Università del Massachusetts mostra che le tecniche per far dimenticare un'informazione a un'AI falliscono in circa tre casi su quattro quando la domanda viene riformulata ad arte."
+   "🔎",
+   "Ai2",
+   "Un piccolo agente di ricerca allenato su un web finto",
+   "L'Allen Institute for AI pubblica gratis DR Tulu 2, un modello che cerca e confronta fonti, addestrato su copie locali del web per circa 17 dollari invece di oltre 4.500."
   ],
   [
-   "📄",
-   "IBM",
-   "IBM trasforma le pagine scansionate in testo ordinato",
-   "IBM rilascia gratis due modelli piccoli che leggono l'immagine di una pagina e ne ricostruiscono titoli, tabelle, formule e ordine di lettura, anche sui server di un'azienda."
+   "🤖",
+   "MIT",
+   "I robot imparano che cosa ricordare",
+   "MIT e Carnegie Mellon usano i grandi modelli solo durante l'addestramento per insegnare a un modello piccolo che cosa tenere a mente, e un braccio robotico riesce a rimettere a posto gli oggetti in circa nove casi su dieci."
   ],
   [
-   "🗂️",
+   "🎬",
    "Azure",
-   "Le informazioni nascoste nei file",
-   "Nella rubrica su Azure Content Understanding: autore, date e destinatari che un documento o un'email porta con sé, quanto costa leggerli e perché vanno protetti come il contenuto."
+   "I video divisi in capitoli",
+   "Nella rubrica su Azure Content Understanding: come il servizio taglia un video in segmenti, trascrive il parlato e sceglie le immagini chiave, quanto costa un'ora e che cosa può sfuggirgli."
   ]
  ],
- "domanda": "Perché un modello può sembrare di aver dimenticato un'informazione e invece rivelarla se la domanda è posta in un altro modo?"
+ "domanda": "Perché l'istituto britannico chiede di leggere i risultati della sua prova di attacco come un minimo e non come un massimo?"
 }

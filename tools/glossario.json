@@ -1541,5 +1541,26 @@
    "ocr",
    "transformer"
   ]
+ },
+ "cyber-range": {
+  "t": "cyber range",
+  "spiega": "Una rete informatica finta, con computer, servizi e utenti simulati, in cui si prova un attacco o una difesa senza fare danni a sistemi veri.",
+  "esempio": "L'istituto britannico per la sicurezza dell'AI chiede a un modello di entrare nella rete simulata di un'azienda inventata e di raggiungere un obiettivo, passo dopo passo.",
+  "approfondisci": "I cyber range si usano per addestrare le squadre di sicurezza e, da qualche anno, per misurare che cosa sanno fare i modelli AI. Sono scollegati da internet e si possono ripristinare dopo ogni prova. Il loro limite è che sono più piccoli e più ordinati di una rete aziendale vera, e spesso non hanno difensori attivi.",
+  "vedi": [
+   "red-team",
+   "pentest"
+  ]
+ },
+ "bm25": {
+  "t": "BM25",
+  "esteso": "Best Matching 25",
+  "spiega": "Un metodo classico per ordinare i risultati di una ricerca: premia i documenti che contengono le parole cercate, soprattutto quelle rare, ma senza premiare troppo le ripetizioni.",
+  "esempio": "Cercando «prezzo treno Bologna», un documento che contiene tutte e tre le parole viene prima di uno che ripete dieci volte solo «treno».",
+  "approfondisci": "BM25 non capisce il significato delle parole: conta quante volte compaiono, quanto sono rare nell'intera raccolta e quanto è lungo il documento. È veloce, non richiede addestramento e funziona bene anche oggi, per questo si usa spesso insieme alla ricerca per significato negli assistenti con RAG.",
+  "vedi": [
+   "rag",
+   "embedding"
+  ]
  }
 }
