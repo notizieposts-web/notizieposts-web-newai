@@ -1562,5 +1562,23 @@
    "rag",
    "embedding"
   ]
+ },
+ "deepfake": {
+  "t": "deepfake",
+  "spiega": "Un'immagine, un video o un audio falso ma realistico, creato con l'AI, che mostra una persona vera mentre fa o dice cose che non ha mai fatto.",
+  "esempio": "Un video in cui un politico sembra annunciare le dimissioni, ma è stato generato da un modello partendo da vecchie registrazioni.",
+  "approfondisci": "Il nome unisce deep learning e fake, falso. Oggi bastano poche foto o pochi secondi di voce per crearne uno credibile. Sono usati per truffe, disinformazione e immagini intime false. Le difese sono tecniche, come le filigrane e i rilevatori, e legali, come gli obblighi di etichettatura e i divieti dell'AI Act.",
+  "vedi": [
+   "ai-act"
+  ]
+ },
+ "ai-act": {
+  "t": "AI Act",
+  "spiega": "La legge dell'Unione europea sull'intelligenza artificiale: classifica i sistemi per livello di rischio, vieta alcuni usi e impone obblighi a chi sviluppa e usa l'AI.",
+  "esempio": "Un sistema che seleziona i curricula è ad alto rischio e dovrà rispettare regole su dati, controlli umani e documentazione.",
+  "approfondisci": "È il regolamento europeo 2024/1689, entrato in vigore nel 2024 con obblighi che scattano a tappe. Alcuni usi sono vietati, come il punteggio sociale delle persone; dal 2 dicembre 2026 anche le app che creano immagini intime false senza consenso. Nel 2026 un pacchetto di semplificazione ha rinviato gli obblighi per i sistemi ad alto rischio.",
+  "vedi": [
+   "deepfake"
+  ]
  }
 }

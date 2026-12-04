@@ -1,0 +1,301 @@
+{
+ "live": {
+  "root": "Gemini 4 Live",
+  "nodes": [
+   {
+    "id": "live",
+    "t": "Modello live",
+    "d": "Ascolta e risponde con la voce in un colpo solo, e si lascia interrompere.",
+    "at": 0,
+    "i": "🎙️",
+    "p": "root",
+    "r": "è un"
+   },
+   {
+    "id": "ttfa",
+    "t": "0,39 secondi",
+    "d": "Il tempo prima della prima parola, contro più di un secondo prima.",
+    "at": 1,
+    "i": "⏱️",
+    "p": "root",
+    "r": "risponde in"
+   },
+   {
+    "id": "tau",
+    "t": "79,6 per cento",
+    "d": "Su Tau Voice v2, contro 65,1 del modello precedente.",
+    "at": 2,
+    "i": "📈",
+    "p": "root",
+    "r": "ottiene"
+   },
+   {
+    "id": "tools",
+    "t": "Strumenti in parallelo",
+    "d": "Risponde subito e intanto lavora con gli strumenti.",
+    "at": 3,
+    "i": "🧰",
+    "p": "root",
+    "r": "usa"
+   },
+   {
+    "id": "video",
+    "t": "Video proattivo",
+    "d": "Parla da solo quando la scena cambia; in anteprima.",
+    "at": 4,
+    "i": "📹",
+    "p": "root",
+    "r": "offre"
+   },
+   {
+    "id": "tr",
+    "t": "Live Translate",
+    "d": "Traduce in meno di due secondi, in oltre 70 lingue.",
+    "at": 5,
+    "i": "🌍",
+    "p": "root",
+    "r": "ha un fratello:"
+   },
+   {
+    "id": "synth",
+    "t": "SynthID",
+    "d": "Filigrana invisibile in ogni audio prodotto.",
+    "at": 6,
+    "i": "🔏",
+    "p": "root",
+    "r": "marca l'audio con"
+   },
+   {
+    "id": "voci",
+    "t": "Voci su misura",
+    "d": "Replica di una voce con verifica a voce del consenso.",
+    "at": 6,
+    "i": "🗣️",
+    "p": "synth",
+    "r": "accanto alle"
+   }
+  ]
+ },
+ "molmo": {
+  "root": "MolmoWeb 2",
+  "nodes": [
+   {
+    "id": "schermo",
+    "t": "Guarda lo schermo",
+    "d": "Usa i siti dalle schermate, come una persona.",
+    "at": 0,
+    "i": "👀",
+    "p": "root",
+    "r": "è un agente che"
+   },
+   {
+    "id": "qwen",
+    "t": "Qwen3.5",
+    "d": "Il modello aperto di partenza, che capisce testo e immagini.",
+    "at": 0,
+    "i": "🧱",
+    "p": "schermo",
+    "r": "parte da"
+   },
+   {
+    "id": "mix",
+    "t": "34.000 percorsi",
+    "d": "La raccolta MolmoWebMix 2, con 4.000 esempi di rifiuto.",
+    "at": 1,
+    "i": "📚",
+    "p": "root",
+    "r": "studia"
+   },
+   {
+    "id": "rl",
+    "t": "Rinforzo sui siti veri",
+    "d": "Un modello giudice valuta il tentativo intero.",
+    "at": 2,
+    "i": "🎯",
+    "p": "root",
+    "r": "si allena con"
+   },
+   {
+    "id": "score",
+    "t": "75,3 per cento",
+    "d": "Su Online-Mind2Web il modello da 27 miliardi.",
+    "at": 3,
+    "i": "🏆",
+    "p": "root",
+    "r": "ottiene"
+   },
+   {
+    "id": "claude",
+    "t": "Claude Opus 4.6",
+    "d": "Fermo al 65,8 secondo Ai2.",
+    "at": 3,
+    "i": "⚖️",
+    "p": "score",
+    "r": "supera"
+   },
+   {
+    "id": "rifiuti",
+    "t": "95,5 per cento di rifiuti",
+    "d": "Le richieste pericolose rifiutate; una su venti passa.",
+    "at": 4,
+    "i": "🛡️",
+    "p": "root",
+    "r": "misura"
+   },
+   {
+    "id": "limiti",
+    "t": "Siti che cambiano",
+    "d": "I numeri cambiano nel tempo e con il giudice.",
+    "at": 5,
+    "i": "⚠️",
+    "p": "root",
+    "r": "ha limiti:"
+   }
+  ]
+ },
+ "nudify": {
+  "root": "Divieto UE",
+  "nodes": [
+   {
+    "id": "cosa",
+    "t": "Immagini intime false",
+    "d": "Di persone riconoscibili, senza consenso.",
+    "at": 0,
+    "i": "🚫",
+    "p": "root",
+    "r": "vieta"
+   },
+   {
+    "id": "csam",
+    "t": "Materiale pedopornografico",
+    "d": "Vietati anche i sistemi che lo generano.",
+    "at": 0,
+    "i": "⛔",
+    "p": "cosa",
+    "r": "e anche"
+   },
+   {
+    "id": "forn",
+    "t": "Chi fornisce",
+    "d": "Senza protezioni tecniche adeguate non può vendere.",
+    "at": 1,
+    "i": "🏭",
+    "p": "root",
+    "r": "colpisce"
+   },
+   {
+    "id": "uso",
+    "t": "Chi usa",
+    "d": "Anche chi lo usa per quello scopo.",
+    "at": 1,
+    "i": "👤",
+    "p": "forn",
+    "r": "e"
+   },
+   {
+    "id": "aiact",
+    "t": "AI Act",
+    "d": "Il divieto entra con il pacchetto di semplificazione.",
+    "at": 2,
+    "i": "📜",
+    "p": "root",
+    "r": "fa parte dell'"
+   },
+   {
+    "id": "voto",
+    "t": "423 sì",
+    "d": "Il voto del Parlamento europeo a giugno.",
+    "at": 2,
+    "i": "🗳️",
+    "p": "aiact",
+    "r": "approvato con"
+   },
+   {
+    "id": "rinvio",
+    "t": "Alto rischio rinviato",
+    "d": "Dicembre 2027 e agosto 2028.",
+    "at": 3,
+    "i": "📅",
+    "p": "aiact",
+    "r": "che rinvia"
+   },
+   {
+    "id": "critiche",
+    "t": "Troppo stretto",
+    "d": "Le associazioni citano il nudo parziale.",
+    "at": 4,
+    "i": "💬",
+    "p": "root",
+    "r": "secondo i critici è"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Moduli compilati",
+  "nodes": [
+   {
+    "id": "caselle",
+    "t": "Caselle di spunta",
+    "d": "Restituite come parole: ☒ e ☐.",
+    "at": 0,
+    "i": "☑️",
+    "p": "root",
+    "r": "contengono"
+   },
+   {
+    "id": "tranello",
+    "t": "Cella vuota",
+    "d": "In tabella non viene segnalata: va verificata.",
+    "at": 1,
+    "i": "⚠️",
+    "p": "caselle",
+    "r": "con un tranello:"
+   },
+   {
+    "id": "ruoli",
+    "t": "Ruoli dei paragrafi",
+    "d": "Titoli, intestazioni, piè di pagina, note.",
+    "at": 2,
+    "i": "🏷️",
+    "p": "root",
+    "r": "hanno"
+   },
+   {
+    "id": "rag",
+    "t": "Pulizia per la ricerca",
+    "d": "Togliere le righe ripetute prima del taglio.",
+    "at": 2,
+    "i": "🔎",
+    "p": "ruoli",
+    "r": "servono per la"
+   },
+   {
+    "id": "tabelle",
+    "t": "Tabelle spezzate",
+    "d": "Possono continuare alla pagina dopo.",
+    "at": 3,
+    "i": "📋",
+    "p": "root",
+    "r": "contengono"
+   },
+   {
+    "id": "costo",
+    "t": "Solo a pagina",
+    "d": "Layout senza modello linguistico.",
+    "at": 5,
+    "i": "💶",
+    "p": "root",
+    "r": "costano"
+   },
+   {
+    "id": "soglia",
+    "t": "Soglia di confidenza",
+    "d": "A una persona solo le caselle incerte.",
+    "at": 6,
+    "i": "👩‍💼",
+    "p": "root",
+    "r": "si gestiscono con"
+   }
+  ]
+ }
+}

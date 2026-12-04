@@ -70,6 +70,7 @@ EDX = {
  '68': (None, 'Anthropic rinvia, OpenAI propone limiti, NVIDIA traccia i chip', 'Anthropic sposta il prossimo modello a gennaio, OpenAI chiede soglie alla superintelligenza e NVIDIA verifica dove sono le sue schede.'),
  '69': (None, 'Amazon apre Ergo, l\'AI non dimentica, IBM legge i documenti', 'Amazon pubblica un modello aperto per gli agenti di codice, Microsoft mostra che le AI non dimenticano davvero e IBM converte documenti.'),
  '70': (None, 'Zero Energy violata, Ai2 e il web finto, i robot del MIT', 'Due modelli di OpenAI superano la rete simulata più dura del governo britannico, Ai2 allena un agente su un web finto e il MIT dà memoria ai robot.'),
+ '71': (None, 'Gemini 4 Live, MolmoWeb 2 e lo stop alle app che spogliano', 'Google fa rispondere Gemini in meno di mezzo secondo, Ai2 apre agenti che usano i siti guardando lo schermo e l\'UE vieta le app che spogliano le persone.'),
  '59': (None, 'OpenRouter e le esche, Inkling 2 Mini e i pesi scritti', 'OpenRouter esclude tre fornitori dopo le esche di Dragos, Thinking Machines apre Inkling 2 Mini e due studi scrivono funzioni nei pesi.'),
  '58': (None, 'Gli agenti che tengono veloce ChatGPT, EverydayBench e DaisyRose', 'OpenAI fa indagare gli agenti sui rallentamenti di ChatGPT, EverydayBench misura le richieste quotidiane e RadixArk apre DaisyRose-27B.'),
  '29': (None, "Agenti all'attacco, Flint sul portatile, skill per tutti", "Gli agenti di Storm-0940 contro i clienti di ConnectWise, Flint di Recursive per programmare in locale, le Agent Skills a una fondazione, JOLT."),

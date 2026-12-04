@@ -1,0 +1,63 @@
+Radar AI. Edizione del quattro dicembre 2026. Questa è la versione da ascoltare: dura circa nove minuti e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: Google fa parlare Gemini quasi senza attese, Ai2 apre un agente che naviga il web meglio di Claude Opus 4.6, e l'Europa vieta le app che spogliano le persone.
+
+Una nota di trasparenza: questa edizione è preparata da Claude, il modello di Anthropic, e nel secondo capitolo si confronta un modello aperto con un modello di Anthropic. Le notizie che la riguardano seguono le stesse regole di tutte le altre.
+
+Il periodo in breve. Un'edizione su come l'AI entra nella vita di tutti i giorni, e sulle regole che la accompagnano. Mercoledì due dicembre Google presenta Gemini 4 Live, il modello con cui si parla a voce con Gemini, e Gemini 4 Live Translate, che traduce mentre l'altra persona sta ancora parlando. Lo stesso giorno l'Allen Institute for AI, Ai2, pubblica MolmoWeb 2, agenti aperti che usano i siti guardando lo schermo. E sempre il due dicembre, in tutta l'Unione europea, diventa applicabile il divieto delle app che spogliano le persone nelle foto. La rubrica Azure parla dei moduli compilati.
+
+Capitolo uno. Google e Gemini 4 Live.
+
+Un assistente vocale classico lavora in tre passaggi: trascrive la voce, scrive la risposta, la legge ad alta voce. Ogni passaggio aggiunge attesa. Un modello live fa tutto in un colpo: ascolta mentre parli e risponde direttamente con la voce, e si lascia interrompere, come in una telefonata.
+
+Il due dicembre la squadra audio di Gemini ha annunciato Gemini 4 Live, che prende il posto della versione 3.8. Secondo Google comincia a rispondere in trentanove centesimi di secondo, contro più di un secondo prima: più di tre volte più veloce. Mezzo secondo è più o meno la pausa che lasciamo tra una battuta e l'altra quando parliamo con una persona.
+
+Chi sviluppa può scegliere quanto il modello ragiona prima di parlare. Su una prova di compiti da servizio clienti, Google dichiara il settantanove virgola sei per cento, contro il sessantacinque virgola uno del modello precedente. Quando deve usare più strumenti, il modello risponde subito, del tipo «ok, controllo», e intanto lavora.
+
+La novità più curiosa è il video proattivo: il modello guarda la telecamera o lo schermo e prende la parola da solo quando la scena cambia. Per ora è in anteprima.
+
+Poi c'è Gemini 4 Live Translate: comincia a tradurre in meno di due secondi, contro più di tre, in oltre settanta lingue, e riduce l'eco per non ritradurre la propria voce. Arriva nell'app Traduttore con qualunque cuffia, in Meet per gli abbonati idonei e per gli sviluppatori. Ci sono più di duemila voci pronte, e si può replicare una voce su misura con una verifica a voce del consenso. Ogni audio porta SynthID, la filigrana invisibile di Google.
+
+Tutti i numeri sono di Google, senza misure indipendenti, e i prezzi non sono indicati. Nella pagina trovi un esempio su un turista al ristorante e uno su un tecnico che ripara una caldaia.
+
+Prova a chiederti: se una voce sintetica risponde come una persona in mezzo secondo, come farai a capire con chi stai parlando al telefono?
+
+Capitolo due. Ai2 e MolmoWeb 2.
+
+Un agente per il web riceve un compito, per esempio trovare un volo e metterlo nel carrello, e lo esegue in un browser: clicca, scrive, scorre. MolmoWeb 2, pubblicato da Ai2 il due dicembre, lo fa guardando le schermate, come una persona. Parte da Qwen3.5, un modello aperto di Alibaba che capisce testo e immagini, ed esce in più taglie, da quattro e da ventisette miliardi di parametri.
+
+L'addestramento ha due tappe in cui il modello studia circa trentaquattromila navigazioni riuscite, comprese quattromila in cui la cosa giusta è rifiutarsi. Poi una tappa di apprendimento per rinforzo sui siti veri: l'agente prova da solo e un altro modello giudica il tentativo intero. Il rinforzo pesa: sul modello grande, una prova su siti reali sale dal sessantaquattro virgola otto al settantacinque virgola tre per cento.
+
+Con quel settantacinque virgola tre per cento il modello da ventisette miliardi supera, secondo Ai2, sia GLM-5.3-Flash sia Claude Opus 4.6 di Anthropic, fermo al sessantacinque virgola otto. Ai2 pubblica pesi, dati, codice e una demo.
+
+Sulla sicurezza, il modello grande rifiuta il novantacinque virgola cinque per cento delle richieste che non dovrebbe eseguire: buono, ma una su venti passa. Tutti i numeri sono di Ai2, i siti veri cambiano nel tempo e la licenza va controllata nelle schede dei modelli. Nella pagina trovi un esempio su un comune che aiuta i cittadini a scaricare un certificato.
+
+Prova a chiederti: quale compito sul web lasceresti fare da solo a un agente che sbaglia una volta su quattro, e quale no?
+
+Capitolo tre. L'Europa vieta le app che spogliano le persone.
+
+Le app di nudificazione prendono la foto di una persona vestita e ne creano una versione nuda, falsa ma realistica. Le vittime sono quasi sempre donne e ragazze. Dal due dicembre, nell'Unione europea, sono vietati i sistemi di AI che creano immagini, video o audio intimi o sessualmente espliciti di una persona riconoscibile senza il suo consenso, e quelli che generano materiale pedopornografico.
+
+Il divieto riguarda chi fornisce il sistema, se lo mette sul mercato senza protezioni tecniche adeguate, e chi lo usa per quello scopo. Un generatore di immagini generico non è vietato in sé, ma deve avere filtri che impediscano questo uso.
+
+La regola è entrata nell'AI Act, la legge europea sull'intelligenza artificiale, con un pacchetto di semplificazione approvato dal Parlamento europeo a giugno, con quattrocentoventitré voti a favore. Lo stesso pacchetto rinvia gli obblighi per i sistemi ad alto rischio, come quelli che selezionano il personale, a dicembre 2027 e ad agosto 2028.
+
+Alcune associazioni giudicano il divieto troppo stretto, perché lascerebbe fuori il nudo parziale realistico. E resta il problema pratico: molti di questi servizi stanno fuori dall'Europa. Nella pagina trovi un esempio su un'app di ritocco foto e uno su che cosa fare a scuola.
+
+Prova a chiederti: chi dovrebbe fermare un'app vietata che ha sede fuori dall'Europa, le autorità, i negozi di app o le piattaforme dove girano le immagini?
+
+La rubrica Azure, puntata sessantasette: i moduli compilati.
+
+Content Understanding riconosce le caselle di spunta e le restituisce come parole, con un simbolo per la casella barrata e uno per quella vuota. Ma c'è un tranello: dentro una tabella, una casella vuota non viene segnalata. Quindi l'assenza del simbolo non vuol dire «no», vuol dire «da verificare».
+
+Il servizio riconosce anche il ruolo dei paragrafi: titoli, intestazioni di sezione, intestazioni e piè di pagina, numeri di pagina, note. Toglierli prima di mettere i testi in un motore di ricerca evita risultati pieni di righe ripetute. E le tabelle possono continuare alla pagina dopo: la documentazione non promette di unirle sempre, quindi conviene controllare.
+
+Tutto questo arriva con l'analisi del layout, senza modello linguistico: si paga solo a pagina. Il consiglio per i grandi volumi è mandare a una persona solo le caselle con poca confidenza o quelle mancanti.
+
+Prova a chiederti: nei moduli che usi tu, che cosa succederebbe se una casella non vista venisse registrata come un «no»?
+
+La domanda del giorno. Perché nel nuovo divieto europeo un generatore di immagini generico non è vietato, mentre un'app di nudificazione sì?
+
+Ecco la risposta. Perché il divieto colpisce i sistemi che creano immagini intime di persone riconoscibili senza consenso e chi li mette sul mercato senza protezioni tecniche adeguate. Un generatore generico resta lecito se ha filtri che impediscono quell'uso; un'app costruita apposta per spogliare le persone no. E chi usa uno strumento qualsiasi per quello scopo ricade comunque nel divieto.
+
+Per oggi è tutto. Nella pagina dell'edizione trovi gli esempi, le fonti, cinque esperimenti da provare e il quiz finale. Alla prossima edizione di Radar AI.
