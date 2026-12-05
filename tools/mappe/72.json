@@ -1,0 +1,292 @@
+{
+ "medgemma": {
+  "root": "MedGemma 2",
+  "nodes": [
+   {
+    "id": "open",
+    "t": "Pesi aperti",
+    "d": "Si scarica e gira sui propri computer, senza mandare fuori i dati.",
+    "at": 0,
+    "i": "🔓",
+    "p": "root",
+    "r": "è a"
+   },
+   {
+    "id": "base",
+    "t": "Gemma 4",
+    "d": "Stessa architettura, addestramento su conoscenze cliniche.",
+    "at": 1,
+    "i": "🧱",
+    "p": "root",
+    "r": "è costruito su"
+   },
+   {
+    "id": "e4b",
+    "t": "Versione E4B",
+    "d": "Circa 4 miliardi di parametri effettivi, gira su telefoni, unica con l'audio.",
+    "at": 2,
+    "i": "📱",
+    "p": "root",
+    "r": "ha una"
+   },
+   {
+    "id": "b26",
+    "t": "Versione 26B",
+    "d": "25,2 miliardi di parametri, 3,8 attivi per parola.",
+    "at": 2,
+    "i": "🖥️",
+    "p": "root",
+    "r": "ha una"
+   },
+   {
+    "id": "ctx",
+    "t": "128.000 token",
+    "d": "Contesto verificato da Google per entrambe le versioni.",
+    "at": 3,
+    "i": "📄",
+    "p": "root",
+    "r": "legge fino a"
+   },
+   {
+    "id": "mab",
+    "t": "86,3 per cento",
+    "d": "Su MedAgentBench la versione grande, contro 81,3 di Gemma 4.",
+    "at": 4,
+    "i": "📈",
+    "p": "b26",
+    "r": "ottiene"
+   },
+   {
+    "id": "peggio",
+    "t": "Dove fa peggio",
+    "d": "Alcune immagini rispetto a MedGemma 1.5, dettature rispetto a MedASR.",
+    "at": 5,
+    "i": "⚠️",
+    "p": "e4b",
+    "r": "ha punti deboli:"
+   },
+   {
+    "id": "noclin",
+    "t": "Non per curare",
+    "d": "Le risposte non devono guidare diagnosi o terapie.",
+    "at": 6,
+    "i": "🩺",
+    "p": "root",
+    "r": "avverte:"
+   }
+  ]
+ },
+ "qwen": {
+  "root": "Qwen4-35B-A3B",
+  "nodes": [
+   {
+    "id": "moe",
+    "t": "256 esperti",
+    "d": "Per ogni parola ne lavorano 8 più uno condiviso.",
+    "at": 0,
+    "i": "🧠",
+    "p": "root",
+    "r": "è fatto di"
+   },
+   {
+    "id": "a3b",
+    "t": "3 miliardi attivi",
+    "d": "Il calcolo di un modello piccolo; il blog dice 3,8.",
+    "at": 1,
+    "i": "⚙️",
+    "p": "moe",
+    "r": "ne attiva circa"
+   },
+   {
+    "id": "att",
+    "t": "Attenzione mista",
+    "d": "Gated DeltaNet in tre strati su quattro, Qwen Sparse Attention nel quarto.",
+    "at": 2,
+    "i": "🔀",
+    "p": "root",
+    "r": "usa"
+   },
+   {
+    "id": "ctx",
+    "t": "Un milione di token",
+    "d": "1.048.576 token di contesto.",
+    "at": 2,
+    "i": "📚",
+    "p": "att",
+    "r": "permette"
+   },
+   {
+    "id": "ngram",
+    "t": "Tabella di n-grammi",
+    "d": "Dieci milioni di coppie e terne di parole frequenti.",
+    "at": 3,
+    "i": "🗂️",
+    "p": "root",
+    "r": "consulta una"
+   },
+   {
+    "id": "score",
+    "t": "Punteggi dichiarati",
+    "d": "86,9 su GPQA Diamond, 61,8 su deep-swe.",
+    "at": 4,
+    "i": "📈",
+    "p": "root",
+    "r": "dichiara"
+   },
+   {
+    "id": "local",
+    "t": "Versioni GGUF e Mac",
+    "d": "Quantizzate per llama.cpp e chip Apple; completo su una H200.",
+    "at": 5,
+    "i": "💻",
+    "p": "root",
+    "r": "gira con"
+   },
+   {
+    "id": "lic",
+    "t": "Apache 2.0",
+    "d": "Licenza che permette l'uso commerciale.",
+    "at": 5,
+    "i": "📜",
+    "p": "root",
+    "r": "ha licenza"
+   }
+  ]
+ },
+ "crash": {
+  "root": "Crash Dynamics",
+  "nodes": [
+   {
+    "id": "fea",
+    "t": "Elementi finiti",
+    "d": "Il metodo classico: ore di calcolo, fino a 24 per i modelli dettagliati.",
+    "at": 0,
+    "i": "🧮",
+    "p": "root",
+    "r": "sostituisce nella fase esplorativa"
+   },
+   {
+    "id": "out",
+    "t": "Deformazioni",
+    "d": "Spostamenti, sforzi e deformazioni ogni 5 millesimi di secondo.",
+    "at": 1,
+    "i": "🚗",
+    "p": "root",
+    "r": "prevede"
+   },
+   {
+    "id": "sec",
+    "t": "In secondi",
+    "d": "La risposta arriva in pochi secondi.",
+    "at": 1,
+    "i": "⚡",
+    "p": "out",
+    "r": "calcolate"
+   },
+   {
+    "id": "data",
+    "t": "40.000 simulazioni",
+    "d": "Urti di otto veicoli usati per l'addestramento.",
+    "at": 2,
+    "i": "🗃️",
+    "p": "root",
+    "r": "impara da"
+   },
+   {
+    "id": "new",
+    "t": "44 simulazioni",
+    "d": "Bastano per adattarsi a un camion mai visto, contro 108.",
+    "at": 3,
+    "i": "🔧",
+    "p": "root",
+    "r": "si adatta con"
+   },
+   {
+    "id": "stl",
+    "t": "Stellantis",
+    "d": "Lo sta valutando sui propri dati di crash.",
+    "at": 4,
+    "i": "🏭",
+    "p": "root",
+    "r": "è provato da"
+   },
+   {
+    "id": "lim",
+    "t": "Solo frontale",
+    "d": "Anteprima; crash test e omologazione restano necessari.",
+    "at": 5,
+    "i": "🚧",
+    "p": "root",
+    "r": "ha un limite:"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Nota di trasparenza",
+  "nodes": [
+   {
+    "id": "tn",
+    "t": "Che cos'è",
+    "d": "Il documento in cui Microsoft scrive usi previsti e limiti.",
+    "at": 0,
+    "i": "📘",
+    "p": "root",
+    "r": "è"
+   },
+   {
+    "id": "no",
+    "t": "Usi sconsigliati",
+    "d": "Identificare persone, sorvegliare, decidere su credito, lavoro, cure.",
+    "at": 1,
+    "i": "⛔",
+    "p": "root",
+    "r": "elenca"
+   },
+   {
+    "id": "hum",
+    "t": "Revisione umana",
+    "d": "Chi decide sulle persone deve vedere il documento.",
+    "at": 2,
+    "i": "🧑‍⚖️",
+    "p": "no",
+    "r": "richiede"
+   },
+   {
+    "id": "gr",
+    "t": "Campi vuoti",
+    "d": "Senza prova nel testo il valore non viene restituito.",
+    "at": 3,
+    "i": "🕳️",
+    "p": "root",
+    "r": "spiega i"
+   },
+   {
+    "id": "lang",
+    "t": "Lingua inglese",
+    "d": "Riassunti video provati soprattutto in inglese.",
+    "at": 5,
+    "i": "🌐",
+    "p": "root",
+    "r": "avverte sulla"
+   },
+   {
+    "id": "conf",
+    "t": "Confidenza",
+    "d": "Solo per i campi extract e generate, solo per i documenti.",
+    "at": 6,
+    "i": "🎯",
+    "p": "root",
+    "r": "limita la"
+   },
+   {
+    "id": "camp",
+    "t": "Campione prima",
+    "d": "Misurare vuoti, soglia e WER su qualche centinaio di documenti.",
+    "at": 7,
+    "i": "🧪",
+    "p": "root",
+    "r": "consiglia un"
+   }
+  ]
+ }
+}

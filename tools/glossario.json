@@ -1580,5 +1580,14 @@
   "vedi": [
    "deepfake"
   ]
+ },
+ "elementi-finiti": {
+  "approfondisci": "Il metodo degli elementi finiti (in inglese finite element analysis, FEA) è la base dell'ingegneria strutturale moderna. Più gli elementi sono piccoli, più il risultato è preciso, ma più cresce il tempo di calcolo. Per questo si cercano modelli di AI che imparino dagli esempi di simulazione e diano risposte approssimate in pochi secondi. Le simulazioni complete restano però il riferimento per la validazione.",
+  "esempio": "Per simulare un'auto che sbatte contro un muro, la scocca viene divisa in milioni di elementi e il computer calcola per ore come si piega ciascuno.",
+  "spiega": "Un metodo di calcolo che divide un oggetto in moltissimi pezzetti e calcola come ognuno si deforma sotto una forza, un istante dopo l'altro. È il modo standard per simulare al computer urti, carichi e vibrazioni.",
+  "t": "elementi finiti",
+  "vedi": [
+   "modello-del-mondo"
+  ]
  }
 }

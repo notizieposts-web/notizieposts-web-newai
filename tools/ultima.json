@@ -1,39 +1,39 @@
 {
- "n": 71,
- "data": "2026-12-04",
- "titolo": "Google fa parlare Gemini quasi senza attese, Ai2 apre un agente che naviga il web meglio di Claude Opus 4.6, l'Europa vieta le app che spogliano le persone",
- "descrizione": "Google presenta un Gemini che risponde a voce in meno di mezzo secondo e traduce dal vivo, Ai2 pubblica agenti aperti che usano i siti guardando lo schermo, l'Unione europea vieta le app che creano immagini intime false e la rubrica Azure spiega come leggere i moduli compilati.",
+ "n": 72,
+ "data": "2026-12-05",
+ "titolo": "Google apre MedGemma 2 per la sanità, Alibaba porta Qwen4 sul computer di casa, Mistral simula gli incidenti in pochi secondi",
+ "descrizione": "Google pubblica modelli aperti per chi sviluppa strumenti sanitari, Alibaba rilascia un modello aperto che legge testo, immagini e video, Mistral prevede in pochi secondi come si deforma un'auto in un urto e la rubrica Azure spiega che cosa Microsoft sconsiglia di fare con Content Understanding.",
  "chips": [
-  "Voce",
-  "Agenti",
-  "Regole",
+  "Sanità",
+  "Modelli aperti",
+  "Ingegneria",
   "Azure"
  ],
  "items": [
   [
-   "🎙️",
-   "Gemini",
-   "Gemini risponde a voce quasi senza attese e traduce mentre l'altro parla",
-   "Google ha presentato Gemini 4 Live, che comincia a rispondere in meno di mezzo secondo e può parlare da solo quando vede cambiare la scena inquadrata, e una versione che traduce dal vivo in oltre settanta lingue."
+   "🩺",
+   "Google",
+   "Google apre MedGemma 2, i suoi modelli per la sanità",
+   "Google ha pubblicato due modelli gratuiti che leggono referti, cartelle cliniche e immagini mediche, uno dei quali gira anche su un telefono, avvertendo che non devono guidare da soli diagnosi e terapie."
   ],
   [
-   "🧭",
-   "Ai2",
-   "Un agente gratuito e aperto che usa i siti come una persona",
-   "L'Allen Institute for AI ha pubblicato MolmoWeb 2, agenti che cliccano e scrivono nel browser guardando lo schermo, e il più grande completa tre compiti su quattro su siti reali, più di Claude Opus 4.6 secondo le sue prove."
+   "🧠",
+   "Alibaba",
+   "Qwen4, un modello aperto che legge testi lunghissimi e video",
+   "Alibaba ha rilasciato il primo modello scaricabile e utilizzabile anche per lavoro della famiglia Qwen4, che usa solo una piccola parte di sé per ogni parola e tiene in memoria l'equivalente di diversi romanzi."
   ],
   [
-   "🚫",
-   "UE",
-   "L'Europa vieta le app che creano immagini intime false",
-   "Dal 2 dicembre nell'Unione europea sono vietati i sistemi di intelligenza artificiale che creano immagini, video o audio intimi di una persona riconoscibile senza il suo consenso."
+   "🚗",
+   "Mistral",
+   "Mistral prevede in pochi secondi come si deforma un'auto in un urto",
+   "La società francese ha presentato un modello che, imparando da oltre quarantamila incidenti simulati al computer, prevede in secondi ciò che una simulazione tradizionale calcola in ore, senza sostituire i crash test veri."
   ],
   [
-   "☑️",
+   "📘",
    "Azure",
-   "Moduli compilati: le caselle di spunta e il loro tranello",
-   "Nella rubrica su Azure Content Understanding: come il servizio riconosce caselle barrate, titoli e piè di pagina, e perché una casella non trovata in una tabella non va mai letta come un no."
+   "Che cosa Microsoft sconsiglia di fare con Content Understanding",
+   "Nella rubrica su Azure Content Understanding: gli usi che Microsoft stessa sconsiglia, perché un campo vuoto è un risultato normale e come stimare le ore di revisione prima di elaborare migliaia di documenti."
   ]
  ],
- "domanda": "Perché nel nuovo divieto europeo un generatore di immagini generico non è vietato, mentre un'app che spoglia le persone sì?"
+ "domanda": "Perché Google, che ha addestrato MedGemma 2 proprio sulla medicina, scrive che le sue risposte non devono guidare diagnosi e terapie?"
 }

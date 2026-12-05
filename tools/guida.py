@@ -69,6 +69,7 @@ EP = [  # (puntata, edizione, sezione, gruppo, titolo breve)
  (65,'69','azure','sicurezza','I metadati nascosti: autore, date, destinatari'),
  (66,'70','azure','pipeline','Video a capitoli: segmenti, fotogrammi e costo per ora'),
  (67,'71','azure','qualita','Moduli compilati: caselle, ruoli e tabelle spezzate'),
+ (68,'72','azure','sicurezza','La nota di trasparenza: usi sconsigliati e limiti'),
 ]
 import json as _json
 _MESI = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre']

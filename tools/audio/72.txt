@@ -1,0 +1,57 @@
+Radar AI. Edizione del cinque dicembre 2026. Questa è la versione da ascoltare: dura circa nove minuti e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: Google apre MedGemma 2 per la sanità, Alibaba porta Qwen4 sul computer di casa, e Mistral simula gli incidenti in pochi secondi.
+
+Una nota di trasparenza: questa edizione è preparata da Claude, il modello di Anthropic, e tra i segnali c'è una dichiarazione firmata anche da Anthropic. Le notizie che la riguardano seguono le stesse regole di tutte le altre.
+
+Il periodo in breve. Un'edizione sui modelli aperti che entrano in mestieri precisi: la medicina, l'ingegneria, il computer di casa. Mercoledì due dicembre nove grandi aziende tecnologiche chiedono di passare in fretta alla crittografia che resiste ai computer quantistici. Giovedì tre Google pubblica MedGemma 2, modelli aperti per chi costruisce strumenti sanitari. Venerdì quattro Alibaba rilascia il primo modello aperto della famiglia Qwen4, e Mistral presenta Crash Dynamics, che prevede in pochi secondi come si deforma un'auto in un urto. La rubrica Azure legge la nota di trasparenza di Content Understanding.
+
+Capitolo uno. Google e MedGemma 2.
+
+MedGemma è la famiglia di modelli di Google per chi costruisce software sanitario: ospedali, startup, ricercatori. È a pesi aperti, cioè si scarica e si fa girare sui propri computer, senza mandare fuori i dati dei pazienti. Secondo Google, le versioni precedenti sono state scaricate più di dieci milioni di volte.
+
+Il tre dicembre è arrivata MedGemma 2, costruita su Gemma 4, il modello aperto generale di Google, e addestrata su un insieme più ampio di conoscenze cliniche. Ci sono due versioni. La piccola ha circa quattro miliardi di parametri effettivi, gira anche su un telefono ed è l'unica che capisce la voce, per esempio una dettatura del medico. La grande è un modello a esperti, MoE, cioè fatto di tanti piccoli specialisti interni: ha venticinque miliardi di parametri, ma per ogni parola ne usa meno di quattro. Leggono testo, immagini mediche, TAC e video.
+
+I risultati dichiarati da Google sono buoni: la versione grande completa l'ottantasei per cento dei compiti su una cartella clinica elettronica simulata, la piccola risponde bene all'ottantadue per cento delle domande d'esame di medicina. Ma ci sono anche risultati meno lusinghieri: su alcune immagini la piccola fa peggio della versione precedente, e nelle dettature sbaglia più parole del modello di Google dedicato solo alla voce.
+
+Soprattutto, Google scrive chiaramente che le risposte non devono guidare direttamente diagnosi o terapie: sono un punto di partenza per chi sviluppa, da validare e verificare. Nella pagina trovi un esempio su un ambulatorio di montagna e uno sui calcoli clinici.
+
+Prova a chiederti: se un modello sbaglia un calcolo su quattro, in quale parte del lavoro di un ospedale lo useresti, e in quale mai?
+
+Capitolo due. Alibaba e Qwen4-35B-A3B.
+
+Il quattro dicembre la squadra Qwen di Alibaba ha pubblicato il primo modello a pesi aperti della famiglia Qwen4, con una licenza che permette anche l'uso commerciale. Il nome sembra una sigla da catalogo, ma si legge così: trentacinque miliardi di parametri principali, circa tre miliardi attivi per ogni parola. Anche qui è un modello a esperti: duecentocinquantasei piccoli specialisti, e per ogni parola ne lavorano otto più uno sempre presente. Si paga il calcolo di un modello piccolo, ma tutti gli esperti devono stare in memoria.
+
+Le pagine ufficiali non sono d'accordo su tutti i numeri: la scheda dice tre miliardi attivi, il blog di Hugging Face quasi quattro. Un dettaglio, ma da controllare prima di comprare l'hardware.
+
+Il modello legge un milione di token in una sola richiesta, l'equivalente di diversi romanzi, grazie a un tipo di attenzione misto: tre strati su quattro costano poco anche con testi lunghissimi. Usa anche una grande tabella di coppie e terne di parole frequenti, e guarda immagini e video, a due fotogrammi al secondo. Nella versione completa serve una scheda grafica molto grande, ma ci sono già versioni compresse per i Mac e per il programma llama.cpp. I punteggi pubblicati sono tutti dichiarati da Qwen, senza classifiche indipendenti per ora.
+
+Nella pagina trovi un esempio su uno studio legale e uno sul video di un sopralluogo in cantiere.
+
+Prova a chiederti: avere spazio per un milione di parole vuol dire che il modello le legge tutte con la stessa attenzione?
+
+Capitolo tre. Mistral e Crash Dynamics.
+
+Prima di distruggere un prototipo contro un muro, le case automobilistiche fanno migliaia di incidenti al computer, con il metodo degli elementi finiti: la scocca viene divisa in milioni di pezzetti e per ognuno si calcola come si deforma. È preciso, ma una simulazione può durare fino a ventiquattro ore.
+
+La società francese Mistral ha presentato Crash Dynamics, soprannominato Crashtral, il suo primo modello di fisica. Ha imparato da oltre quarantamila simulazioni di urti frontali su otto veicoli, e prevede in pochi secondi come si deforma ogni parte dell'auto e quanto viene scosso chi sta seduto. Secondo Mistral è più preciso di modelli specializzati su un solo veicolo, e per adattarsi a un camion mai visto gli bastano quarantaquattro simulazioni di esempio, contro centotto.
+
+Stellantis lo sta valutando sui propri dati. Ma i limiti sono scritti dalla stessa Mistral: per ora copre solo l'urto frontale, è un'anteprima, e simulazioni complete, crash test veri e firma degli ingegneri restano la base per l'omologazione. I pesi aperti sono attesi a gennaio 2027. Nella pagina trovi un esempio su cento varianti provate in un pomeriggio.
+
+Prova a chiederti: se un modello rapido scarta novantacinque idee su cento, chi controlla che non abbia scartato quella giusta?
+
+Capitolo quattro. La rubrica Azure, puntata sessantotto: la nota di trasparenza di Content Understanding.
+
+Per i suoi servizi di AI, Microsoft pubblica delle note di trasparenza: documenti che dicono che cosa il servizio non deve fare e dove sbaglia. Quella di Content Understanding sconsiglia di usarlo per identificare persone, per sorvegliarle, o per decidere in automatico su credito, lavoro, casa, cure e servizi sociali: lì serve una revisione umana vera. E chiede particolare attenzione in sanità, finanza e diritto.
+
+Tre avvertimenti pesano sui grandi volumi. Primo: il servizio restituisce un valore solo se trova la prova nel documento, quindi un campo vuoto è un risultato normale, da mandare in revisione. Ma legge anche un documento sbagliato come se fosse giusto. Secondo: i riassunti dei video sono stati provati soprattutto in inglese, e per l'audio la lingua impostata deve essere quella di chi parla. Terzo: i punteggi di confidenza esistono solo per alcuni tipi di campo. Il consiglio pratico è misurare su un campione nella propria lingua quanti campi tornano vuoti e quanti vanno rivisti, perché le ore di revisione spesso costano più del servizio.
+
+Prova a chiederti: preferiresti un sistema che lascia un campo vuoto o uno che lo riempie sempre, anche quando non è sicuro?
+
+Tra i segnali di oggi c'è la dichiarazione del due dicembre con cui Amazon, Anthropic, Apple, Cloudflare, Google, Microsoft, OpenAI, Oracle e, secondo la pagina di Anthropic, Meta sostengono il governo statunitense: passare il prima possibile agli algoritmi post-quantistici standardizzati dal NIST.
+
+E ora la domanda del giorno. Perché Google, che ha addestrato MedGemma 2 proprio sulla medicina, scrive che le sue risposte non devono guidare diagnosi e terapie?
+
+Ecco la risposta. Perché un buon punteggio sulle prove non dimostra che il modello sia sicuro in un ospedale vero, con pazienti, lingue e apparecchi diversi da quelli delle prove. Il modello sbaglia ancora una parte delle risposte, e in medicina un errore plausibile è il più pericoloso. Per questo Google lo offre come base da adattare e validare, lasciando la responsabilità delle decisioni a chi lo usa e al medico.
+
+Per oggi è tutto. Nella pagina dell'edizione trovi gli esempi, le fonti, cinque esperimenti da provare e il quiz finale. Alla prossima edizione di Radar AI.
