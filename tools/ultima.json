@@ -1,39 +1,39 @@
 {
- "n": 72,
- "data": "2026-12-05",
- "titolo": "Google apre MedGemma 2 per la sanità, Alibaba porta Qwen4 sul computer di casa, Mistral simula gli incidenti in pochi secondi",
- "descrizione": "Google pubblica modelli aperti per chi sviluppa strumenti sanitari, Alibaba rilascia un modello aperto che legge testo, immagini e video, Mistral prevede in pochi secondi come si deforma un'auto in un urto e la rubrica Azure spiega che cosa Microsoft sconsiglia di fare con Content Understanding.",
+ "n": 73,
+ "data": "2026-12-06",
+ "titolo": "OpenAI e Anthropic svelano le crepe della crittografia, OpenAI sfida Poincaré, il Texas apre alle trascrizioni automatiche",
+ "descrizione": "OpenAI e Anthropic spiegano perché c'è fretta di cambiare la crittografia di internet, OpenAI pubblica una presunta soluzione di un famoso problema di geometria che nessuno ha ancora verificato, il Texas ammette i verbali dei testimoni trascritti senza stenografo e la rubrica Azure spiega come trattare i link dentro i documenti.",
  "chips": [
-  "Sanità",
-  "Modelli aperti",
-  "Ingegneria",
+  "Sicurezza",
+  "Matematica",
+  "Giustizia",
   "Azure"
  ],
  "items": [
   [
-   "🩺",
-   "Google",
-   "Google apre MedGemma 2, i suoi modelli per la sanità",
-   "Google ha pubblicato due modelli gratuiti che leggono referti, cartelle cliniche e immagini mediche, uno dei quali gira anche su un telefono, avvertendo che non devono guidare da soli diagnosi e terapie."
+   "🔐",
+   "Anthropic",
+   "OpenAI e Anthropic: trovate debolezze nella crittografia di internet",
+   "Le due aziende dicono che, provando modelli non ancora pubblicati, hanno scoperto punti deboli nella matematica che protegge siti e comunicazioni, senza rivelare quali, e che cambieranno i propri sistemi entro giugno 2027."
   ],
   [
-   "🧠",
-   "Alibaba",
-   "Qwen4, un modello aperto che legge testi lunghissimi e video",
-   "Alibaba ha rilasciato il primo modello scaricabile e utilizzabile anche per lavoro della famiglia Qwen4, che usa solo una piccola parte di sé per ogni parola e tiene in memoria l'equivalente di diversi romanzi."
+   "🌀",
+   "OpenAI",
+   "OpenAI dice di aver confutato la congettura di Poincaré in quattro dimensioni",
+   "Un modello interno di OpenAI ha scritto sei lunghi articoli che sostengono di risolvere un problema di geometria aperto da decenni, ma nessun matematico esterno li ha ancora controllati."
   ],
   [
-   "🚗",
-   "Mistral",
-   "Mistral prevede in pochi secondi come si deforma un'auto in un urto",
-   "La società francese ha presentato un modello che, imparando da oltre quarantamila incidenti simulati al computer, prevede in secondi ciò che una simulazione tradizionale calcola in ore, senza sostituire i crash test veri."
+   "⚖️",
+   "Texas",
+   "In Texas i verbali dei testimoni si possono trascrivere senza stenografo",
+   "La Corte suprema del Texas ha deciso che le testimonianze registrate in video possono essere trascritte anche con il riconoscimento vocale, purché restino le garanzie per controllarle."
   ],
   [
    "📘",
    "Azure",
-   "Che cosa Microsoft sconsiglia di fare con Content Understanding",
-   "Nella rubrica su Azure Content Understanding: gli usi che Microsoft stessa sconsiglia, perché un campo vuoto è un risultato normale e come stimare le ore di revisione prima di elaborare migliaia di documenti."
+   "I link nascosti nei documenti: estrarli sì, aprirli mai",
+   "Nella rubrica su Azure Content Understanding: come il servizio estrae i collegamenti da fatture e contratti, quanto costa e perché vanno controllati senza aprirli in automatico."
   ]
  ],
- "domanda": "Perché Google, che ha addestrato MedGemma 2 proprio sulla medicina, scrive che le sue risposte non devono guidare diagnosi e terapie?"
+ "domanda": "Perché OpenAI e Anthropic dicono che le debolezze trovate non riguardano gli algoritmi pensati contro i computer quantistici?"
 }

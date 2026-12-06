@@ -1589,5 +1589,35 @@
   "vedi": [
    "modello-del-mondo"
   ]
+ },
+ "pqc": {
+  "t": "crittografia post-quantistica",
+  "esteso": "Post-Quantum Cryptography",
+  "spiega": "Algoritmi di cifratura e firma progettati per resistere ai computer quantistici, basati su problemi matematici diversi da quelli di RSA e delle curve ellittiche.",
+  "esempio": "Il NIST ha pubblicato i primi standard nell'agosto 2024: un browser aggiornato può già usarne uno per proteggere il collegamento con un sito.",
+  "approfondisci": "La crittografia usata oggi su internet si basa soprattutto su RSA e sulle curve ellittiche, che un computer quantistico abbastanza grande potrebbe forzare. Gli algoritmi post-quantistici, molti basati sui reticoli, sono pensati per resistere sia ai computer normali sia a quelli quantistici. Il passaggio è lento perché tocca browser, server, certificati, carte e dispositivi: per questo governi e aziende chiedono di iniziare con un inventario di dove si usa la crittografia.",
+  "vedi": [
+   "curva-ellittica",
+   "cisa"
+  ]
+ },
+ "curva-ellittica": {
+  "t": "curva ellittica",
+  "spiega": "Un tipo di curva matematica su cui si basa una famiglia di algoritmi di crittografia molto diffusi, per esempio per i certificati dei siti e le firme digitali.",
+  "esempio": "P-256 è una curva ellittica standard: molti siti la usano per dimostrare al browser di essere davvero chi dicono di essere.",
+  "approfondisci": "La crittografia a curve ellittiche ottiene la stessa sicurezza di RSA con chiavi molto più corte, per questo è ovunque: siti web, messaggistica, criptovalute, carte di pagamento. La sua sicurezza dipende dalla difficoltà di un problema matematico: se qualcuno trovasse un modo per risolverlo più in fretta, le firme e le chiavi basate su quella curva diventerebbero più deboli.",
+  "vedi": [
+   "pqc"
+  ]
+ },
+ "peer-review": {
+  "t": "revisione tra pari",
+  "spiega": "Il controllo di un lavoro scientifico da parte di altri esperti, di solito anonimi, prima che venga pubblicato su una rivista o negli atti di un convegno.",
+  "esempio": "Un articolo caricato su arXiv non è passato per la revisione tra pari; lo stesso articolo accettato da una rivista sì.",
+  "approfondisci": "La revisione tra pari non garantisce che un risultato sia giusto, ma fa sì che almeno alcuni specialisti lo abbiano letto con attenzione cercando errori. In matematica un risultato importante viene spesso controllato per mesi o anni prima di essere accettato dalla comunità.",
+  "vedi": [
+   "lean",
+   "verifica-formale"
+  ]
  }
 }

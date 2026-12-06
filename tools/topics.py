@@ -70,6 +70,7 @@ MAP = {
  '70':{'aisi':'AISI','tulu':'Ai2','memoria':'MIT'},
  '71':{'live':'Gemini','molmo':'Ai2','nudify':'UE'},
  '72':{'medgemma':'Google','qwen':'Qwen','crash':'Mistral'},
+ '73':{'crittografia':'Anthropic','poincare':'OpenAI','texas':'Texas'},
  '59':{'openrouter':'OpenRouter','inkling':'Inkling','pesi':'arXiv'},
  '58':{'factory':'OpenAI','everyday':'EverydayBench','daisyrose':'RadixArk','npu':'AMD'},
  '29':{'microsoft':'Microsoft','flint':'Flint','skills':'Anthropic','jolt':'Perplexity'},

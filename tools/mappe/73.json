@@ -1,0 +1,292 @@
+{
+ "crittografia": {
+  "root": "Dichiarazione del 5 dicembre",
+  "nodes": [
+   {
+    "id": "chi",
+    "t": "OpenAI e Anthropic",
+    "d": "Ricercatori delle due aziende, ciascuno per conto proprio.",
+    "at": 1,
+    "i": "🤝",
+    "p": "root",
+    "r": "è firmata da"
+   },
+   {
+    "id": "come",
+    "t": "Modelli non rilasciati",
+    "d": "Le debolezze sono emerse testando modelli non ancora usciti.",
+    "at": 1,
+    "i": "🧪",
+    "p": "chi",
+    "r": "hanno testato"
+   },
+   {
+    "id": "cosa",
+    "t": "Debolezze matematiche",
+    "d": "Nella matematica di base di parte della crittografia di internet.",
+    "at": 1,
+    "i": "🔓",
+    "p": "root",
+    "r": "rivela"
+   },
+   {
+    "id": "nist",
+    "t": "Standard NIST salvi",
+    "d": "Gli algoritmi post-quantistici usano principi diversi.",
+    "at": 2,
+    "i": "🛡️",
+    "p": "cosa",
+    "r": "non tocca gli"
+   },
+   {
+    "id": "tace",
+    "t": "Dettagli riservati",
+    "d": "Algoritmo, metodo, modelli e date non sono pubblicati.",
+    "at": 3,
+    "i": "🤐",
+    "p": "root",
+    "r": "non rivela i"
+   },
+   {
+    "id": "data",
+    "t": "Prima metà 2027",
+    "d": "Migrazione dei sistemi delle due aziende, i critici prima.",
+    "at": 5,
+    "i": "📅",
+    "p": "root",
+    "r": "fissa la"
+   },
+   {
+    "id": "chrome",
+    "t": "Chrome e P-256",
+    "d": "Scadenza del 15 marzo 2027 solo secondo la stampa.",
+    "at": 6,
+    "i": "📰",
+    "p": "data",
+    "r": "si aggiunge, non verificata,"
+   },
+   {
+    "id": "dib",
+    "t": "Il dibattito",
+    "d": "Goldwasser contro il rallentare la ricerca; Tufekci parla di allarme esagerato.",
+    "at": 7,
+    "i": "💬",
+    "p": "root",
+    "r": "apre"
+   }
+  ]
+ },
+ "poincare": {
+  "root": "Poincaré liscia in 4D",
+  "nodes": [
+   {
+    "id": "topo",
+    "t": "Topologia",
+    "d": "Studia ciò che non cambia deformando senza strappi.",
+    "at": 0,
+    "i": "🍩",
+    "p": "root",
+    "r": "è un problema di"
+   },
+   {
+    "id": "storia",
+    "t": "Casi già risolti",
+    "d": "Smale 1961, Freedman 1982, Perelman 2002-2003.",
+    "at": 1,
+    "i": "📜",
+    "p": "root",
+    "r": "ha"
+   },
+   {
+    "id": "eso",
+    "t": "Sfere esotiche",
+    "d": "Sfere topologiche che non sono lisce; Milnor in dimensione sette.",
+    "at": 1,
+    "i": "🌀",
+    "p": "root",
+    "r": "riguarda le"
+   },
+   {
+    "id": "arch",
+    "t": "Archivio openai/math",
+    "d": "Manoscritti di un modello interno, circa 4.000 problemi.",
+    "at": 2,
+    "i": "🗄️",
+    "p": "root",
+    "r": "è sfidata dall'"
+   },
+   {
+    "id": "fam",
+    "t": "Famiglia 381",
+    "d": "Sei manoscritti con due strade: Khovanov e monopoli.",
+    "at": 3,
+    "i": "📚",
+    "p": "arch",
+    "r": "contiene la"
+   },
+   {
+    "id": "lean",
+    "t": "Controllo in Lean",
+    "d": "Copre solo l'affermazione principale, non ancora eseguito.",
+    "at": 4,
+    "i": "✅",
+    "p": "fam",
+    "r": "ha un"
+   },
+   {
+    "id": "enun",
+    "t": "Enunciato da leggere",
+    "d": "Lean garantisce i passaggi, non le definizioni.",
+    "at": 5,
+    "i": "🔍",
+    "p": "lean",
+    "r": "richiede un"
+   },
+   {
+    "id": "ver",
+    "t": "Nessuna verifica",
+    "d": "Nessun revisore esterno al 6 dicembre.",
+    "at": 6,
+    "i": "⏳",
+    "p": "root",
+    "r": "attende"
+   }
+  ]
+ },
+ "texas": {
+  "root": "In re Hughey",
+  "nodes": [
+   {
+    "id": "caso",
+    "t": "Licenziamento",
+    "d": "Hughey contro Reddico Construction.",
+    "at": 0,
+    "i": "⚖️",
+    "p": "root",
+    "r": "nasce da un"
+   },
+   {
+    "id": "skribe",
+    "t": "Trascrizione Skribe",
+    "d": "Video, riconoscimento vocale e una persona che corregge.",
+    "at": 0,
+    "i": "🎙️",
+    "p": "caso",
+    "r": "usa una"
+   },
+   {
+    "id": "regola",
+    "t": "Nessun metodo imposto",
+    "d": "Per le deposizioni non stenografiche nulla è richiesto né vietato.",
+    "at": 1,
+    "i": "📏",
+    "p": "root",
+    "r": "stabilisce"
+   },
+   {
+    "id": "gar",
+    "t": "Garanzie",
+    "d": "Registrazione accurata, rilettura, stenografo a proprie spese.",
+    "at": 2,
+    "i": "🛡️",
+    "p": "regola",
+    "r": "mantiene le"
+   },
+   {
+    "id": "prova",
+    "t": "Onere della prova",
+    "d": "Chi contesta deve dimostrare l'inaffidabilità.",
+    "at": 2,
+    "i": "🧾",
+    "p": "regola",
+    "r": "sposta l'"
+   },
+   {
+    "id": "non",
+    "t": "Affidabilità aperta",
+    "d": "Non decide se i servizi sono affidabili, sempre o mai.",
+    "at": 3,
+    "i": "❓",
+    "p": "root",
+    "r": "lascia l'"
+   },
+   {
+    "id": "oltre",
+    "t": "Lezione generale",
+    "d": "Guardare alle garanzie invece che alla tecnologia in blocco.",
+    "at": 4,
+    "i": "🌍",
+    "p": "root",
+    "r": "offre una"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Collegamenti nei documenti",
+  "nodes": [
+   {
+    "id": "md",
+    "t": "Nel Markdown",
+    "d": "Forma [testo](indirizzo) per il modello che legge dopo.",
+    "at": 0,
+    "i": "📝",
+    "p": "root",
+    "r": "compaiono"
+   },
+   {
+    "id": "json",
+    "t": "Elenco hyperlinks",
+    "d": "content, url, span e source nel JSON.",
+    "at": 0,
+    "i": "🧩",
+    "p": "root",
+    "r": "compaiono nell'"
+   },
+   {
+    "id": "layout",
+    "t": "prebuilt-layout",
+    "d": "L'analizzatore pronto che li estrae.",
+    "at": 1,
+    "i": "📄",
+    "p": "root",
+    "r": "vengono estratti da"
+   },
+   {
+    "id": "diff",
+    "t": "Testo e indirizzo",
+    "d": "Separati: confrontarli scopre il phishing.",
+    "at": 2,
+    "i": "🎣",
+    "p": "json",
+    "r": "separa"
+   },
+   {
+    "id": "dati",
+    "t": "Dati, non istruzioni",
+    "d": "Mai aprirli in automatico né farli seguire a un agente.",
+    "at": 3,
+    "i": "⛔",
+    "p": "root",
+    "r": "vanno trattati come"
+   },
+   {
+    "id": "costo",
+    "t": "Solo estrazione",
+    "d": "Nessun modello generativo: contatore minimal, basic o standard.",
+    "at": 4,
+    "i": "💶",
+    "p": "layout",
+    "r": "costa"
+   },
+   {
+    "id": "lotti",
+    "t": "Domini attesi",
+    "d": "Normalizzare e confrontare con un elenco per tipo di documento.",
+    "at": 6,
+    "i": "📋",
+    "p": "root",
+    "r": "si controllano con"
+   }
+  ]
+ }
+}

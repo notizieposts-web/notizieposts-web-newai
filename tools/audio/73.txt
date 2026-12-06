@@ -1,0 +1,55 @@
+Radar AI. Edizione del sei dicembre 2026. Questa è la versione da ascoltare: dura circa nove minuti e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: OpenAI e Anthropic svelano le crepe della crittografia, OpenAI sfida Poincaré, e il Texas apre alle trascrizioni automatiche.
+
+Una nota di trasparenza: questa edizione è preparata da Claude, il modello di Anthropic, e il primo capitolo riguarda una dichiarazione firmata da Anthropic. Le notizie che la riguardano seguono le stesse regole di tutte le altre, e ciò che l'azienda dichiara viene distinto da ciò che altri hanno verificato.
+
+Il periodo in breve. Un'edizione su che cosa succede quando l'AI tocca le fondamenta: la matematica che protegge internet, un problema di geometria aperto da decenni, il modo in cui un tribunale mette a verbale le parole dei testimoni. Venerdì quattro dicembre la Corte suprema del Texas decide sulle trascrizioni delle deposizioni, e OpenAI carica nel suo archivio di matematica sei manoscritti contro la congettura di Poincaré. Sabato cinque OpenAI e Anthropic spiegano perché c'è tanta fretta di cambiare la crittografia. La rubrica Azure guarda ai collegamenti nascosti nei documenti.
+
+Capitolo uno. OpenAI, Anthropic e la crittografia.
+
+Ieri vi avevamo raccontato una dichiarazione del due dicembre: nove grandi aziende tecnologiche chiedevano di passare il prima possibile alla crittografia post-quantistica, cioè agli algoritmi pensati per resistere ai computer quantistici. Lo stesso giorno la NSA, l'agenzia americana per la sicurezza delle comunicazioni, chiedeva di cominciare subito. Mancava il perché.
+
+Il cinque dicembre OpenAI e Anthropic lo hanno spiegato. Negli ultimi mesi, testando modelli non ancora rilasciati, i ricercatori delle due aziende, ciascuno per conto proprio, hanno trovato debolezze in parte della crittografia che protegge internet. Debolezze nella matematica di base, che esistono da sempre: non un errore di programmazione da correggere con un aggiornamento.
+
+Che cosa dicono: le scoperte non toccano gli standard post-quantistici del NIST, l'ente americano che fissa le norme tecniche, perché quegli algoritmi usano una matematica diversa. Non sono una minaccia immediata. Sono state segnalate subito al governo. E le due aziende anticipano la migrazione dei propri sistemi alla prima metà del 2027.
+
+Che cosa non dicono: quale algoritmo, con quale metodo, con quali modelli e da quando. Hanno limitato l'accesso alle scoperte e aggiunto protezioni perché i loro modelli non aiutino a costruire nuovi attacchi. Secondo la stampa i sospetti cadono su una curva ellittica molto usata, chiamata P-256, e Chrome avrebbe fissato una scadenza a marzo 2027: notizie che non abbiamo potuto verificare su fonti ufficiali.
+
+Il dibattito è aperto: la crittografa Shafi Goldwasser ricorda che rallentare la ricerca non ferma gli avversari, mentre la sociologa Zeynep Tufekci parla di allarme esagerato ma chiede regole e responsabilità. Nella pagina trovi un esempio su un negozio online e uno sui dati da tenere segreti per anni.
+
+Prova a chiederti: se una scoperta è pericolosa, è giusto che resti segreta anche agli esperti che potrebbero valutarla?
+
+Capitolo due. OpenAI e la congettura di Poincaré.
+
+Immaginate un palloncino e una ciambella: potete deformare il palloncino quanto volete, ma non diventerà mai una ciambella, perché la ciambella ha un buco. La topologia studia proprio queste proprietà. La congettura di Poincaré chiede, in sostanza: una forma chiusa senza buchi di nessun tipo è per forza una sfera? In tre dimensioni l'ha dimostrato Grigorij Perelman, nelle dimensioni più alte altri matematici prima di lui. Resta aperto un caso sottile, in quattro dimensioni: le sfere che lo sono dal punto di vista topologico lo sono anche dal punto di vista liscio, senza pieghe nascoste? Quelle che non lo sono si chiamano sfere esotiche.
+
+OpenAI tiene su GitHub un archivio pubblico di matematica prodotta da un suo modello interno non rilasciato. Secondo i resoconti, il quattro dicembre ci sono finiti sei manoscritti, circa quattrocentosessantacinque pagine, che sostengono che in quattro dimensioni le sfere esotiche esistono, e che quindi la congettura è falsa. Due strade diverse, più un terzo argomento scritto in Lean, il linguaggio che controlla le dimostrazioni passo per passo.
+
+Ma attenzione ai limiti. Il controllo in Lean copre solo l'affermazione principale, e secondo i resoconti non era ancora stato fatto girare. Anche quando passerà, qualcuno dovrà controllare che l'enunciato scritto in Lean dica davvero ciò che i matematici intendono. Nessun manoscritto è passato per la revisione tra pari, e al sei dicembre nessun topologo esterno si è espresso. Se reggesse, sarebbe uno dei risultati di geometria più importanti degli ultimi decenni. Nella pagina trovi un esempio sul lavoro dei revisori.
+
+Prova a chiederti: se una macchina scrive in pochi giorni ciò che un esperto impiega mesi a controllare, chi deve farsi carico della verifica?
+
+Capitolo tre. Il Texas e le deposizioni senza stenografo.
+
+Una deposizione è la testimonianza giurata di una persona fuori dall'aula. In una causa per licenziamento in Texas, gli avvocati del lavoratore l'avevano registrata in video e fatta trascrivere da un servizio che usa il riconoscimento vocale e una persona che corregge, senza uno stenografo abilitato. Il giudice l'aveva scartata.
+
+Il quattro dicembre la Corte suprema del Texas ha deciso che sbagliava: la legge dello Stato non impone nessun metodo particolare per trascrivere le deposizioni non fatte con la stenografia. Restano le garanzie: la registrazione deve essere accurata, il testimone può rileggere e correggere, ogni parte può chiamare uno stenografo a proprie spese. Chi contesta la trascrizione deve dimostrare che è inaffidabile, e l'avvocato che usa consapevolmente un testo sbagliato rischia sanzioni severe.
+
+La Corte però non dice che questi strumenti funzionano bene: scrive espressamente di non stabilire se siano affidabili, sempre o mai. Nella pagina trovi un esempio su una parola sbagliata che cambia il senso di una testimonianza.
+
+Prova a chiederti: quando una trascrizione automatica sbaglia, la colpa è dello strumento o di chi ha scelto di non ricontrollarla?
+
+Capitolo quattro. La rubrica su Azure Content Understanding, puntata sessantanove: i collegamenti nei documenti.
+
+Contratti, fatture e presentazioni spesso contengono link. Content Understanding, il servizio di Microsoft che legge i documenti, li estrae in due modi: nel testo preparato per i modelli, con la parola visibile e l'indirizzo vero, e in un elenco a parte, con la posizione di ogni link nella pagina. Il vantaggio è che testo visibile e indirizzo arrivano separati: confrontarli è il controllo più semplice contro il phishing, il link che mostra un sito e ne apre un altro.
+
+Sui costi: secondo Microsoft l'analizzatore che estrae i link non usa modelli generativi, quindi si paga solo la lettura del documento, con la tariffa più bassa per i file digitali come Word ed email. E la regola di sicurezza è una sola: i link estratti sono dati, non istruzioni. Si contano, si confrontano con un elenco di siti attesi, ma non si aprono mai in automatico, e un agente non deve seguirli senza controllo.
+
+Nella pagina trovi gli esperimenti di oggi: un inventario della crittografia, la topologia spiegata con gli oggetti di cucina, una trascrizione con un errore da scovare e le regole per i link che mentono. Ci sono anche quattro segnali da tenere d'occhio, tutti ancora da verificare, tra cui una causa riaperta contro OpenAI e un nuovo Copilot che costruisce piccole applicazioni.
+
+E ora la domanda del giorno: perché OpenAI e Anthropic dicono che le debolezze trovate non riguardano gli algoritmi post-quantistici?
+
+Perché gli algoritmi post-quantistici si basano su principi matematici diversi da quelli della crittografia usata oggi, e secondo le due aziende quella matematica diversa non ha le stesse debolezze. Per questo la stessa soluzione serve contro due minacce: i computer quantistici e le scoperte fatte con l'aiuto dell'AI.
+
+Per oggi è tutto. Il testo completo, con le fonti, gli esempi e il quiz, è nella pagina dell'edizione. Grazie per l'ascolto, e a domani con Radar AI.
