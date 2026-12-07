@@ -73,6 +73,7 @@ EDX = {
  '71': (None, 'Gemini 4 Live, MolmoWeb 2 e lo stop alle app che spogliano', 'Google fa rispondere Gemini in meno di mezzo secondo, Ai2 apre agenti che usano i siti guardando lo schermo e l\'UE vieta le app che spogliano le persone.'),
  '72': (None, 'MedGemma 2, Qwen4 aperto e Crashtral per gli urti', 'Google apre MedGemma 2 per la sanità, Alibaba rilascia Qwen4-35B-A3B a pesi aperti e Mistral prevede in secondi la deformazione di un\'auto in un urto.'),
  '73': (None, 'Crittografia incrinata, Poincaré sfidata e verbali automatici', 'OpenAI e Anthropic rivelano debolezze nella crittografia, OpenAI sfida la congettura di Poincaré e il Texas ammette trascrizioni senza stenografo.'),
+ '74': (None, 'Previsioni a parole, agenti sorvegliati e Antigravity in Eclipse', 'Amazon rilascia Chronos-3 per le previsioni guidate da una frase, Google sorveglia i token degli agenti e porta Antigravity in Eclipse.'),
  '59': (None, 'OpenRouter e le esche, Inkling 2 Mini e i pesi scritti', 'OpenRouter esclude tre fornitori dopo le esche di Dragos, Thinking Machines apre Inkling 2 Mini e due studi scrivono funzioni nei pesi.'),
  '58': (None, 'Gli agenti che tengono veloce ChatGPT, EverydayBench e DaisyRose', 'OpenAI fa indagare gli agenti sui rallentamenti di ChatGPT, EverydayBench misura le richieste quotidiane e RadixArk apre DaisyRose-27B.'),
  '29': (None, "Agenti all'attacco, Flint sul portatile, skill per tutti", "Gli agenti di Storm-0940 contro i clienti di ConnectWise, Flint di Recursive per programmare in locale, le Agent Skills a una fondazione, JOLT."),

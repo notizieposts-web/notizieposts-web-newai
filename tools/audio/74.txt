@@ -1,0 +1,57 @@
+Radar AI. Edizione del sette dicembre 2026. Questa è la versione da ascoltare: dura circa nove minuti e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: Amazon prevede il futuro a parole, Google sorveglia i suoi agenti e porta Antigravity in Eclipse.
+
+Una nota di trasparenza: questa edizione è preparata da Claude, il modello di Anthropic, e nel primo capitolo si parla di un programma di Amazon che usa proprio Claude per una parte del lavoro. Le notizie che riguardano Anthropic seguono le stesse regole di tutte le altre, e ciò che le aziende dichiarano viene distinto da ciò che altri hanno verificato.
+
+Il periodo in breve. Un'edizione sugli strumenti che lavorano dietro le quinte: un modello che prevede vendite e consumi, un sistema che controlla gli agenti mentre spendono, un assistente che entra nell'ambiente di lavoro di tanti programmatori. Giovedì tre dicembre Google pubblica due annunci per gli sviluppatori. Venerdì quattro Amazon rilascia Chronos-3. Il fine settimana porta soprattutto notizie di stampa sulla crittografia, che trovate tra i segnali. La rubrica Azure guarda all'indice nascosto dei documenti.
+
+Capitolo uno. Amazon e Chronos-3.
+
+Una serie temporale è una sequenza di numeri presi a intervalli regolari: le vendite di ogni giorno, i consumi di elettricità di ogni ora, le richieste che arrivano a un sito ogni minuto. Prevederne il seguito serve a decidere quanta merce ordinare o quanti server tenere accesi.
+
+Il quattro dicembre il gruppo di ricerca di Amazon ha rilasciato Chronos-3, una famiglia di cinque modelli fatti apposta per questo lavoro, dal più piccolo da venticinque milioni di parametri al più grande da un miliardo e mezzo. I pesi sono aperti, con la licenza Apache due punto zero, che permette anche l'uso commerciale.
+
+La novità è che la previsione si può guidare con una frase. Un modello che guarda solo i numeri non sa che lunedì è festa o che venerdì apre un supermercato nuovo. Chronos-3 accetta un contesto scritto: un modello linguistico lo traduce in un vocabolario ristretto che Chronos sa leggere. Nel codice di Amazon questo traduttore è Claude, su Amazon Bedrock. Secondo Amazon, in media il contesto scritto riduce l'errore di circa il trenta per cento, e il modello più grande è primo su tre classifiche pubbliche per le previsioni.
+
+I limiti sono scritti nella scheda del modello: l'adattamento ai propri dati non c'è ancora, i dati di addestramento con il testo sono sintetici, e la guida a parole dipende da un modello esterno che ha un costo. Nella pagina trovi un esempio su una pasticceria e il ponte dell'Immacolata, e uno sul picco dei server.
+
+Prova a chiederti: quante delle tue previsioni di lavoro dipendono da cose che conosci solo tu e che nessun numero registra?
+
+Capitolo due. Google e gli agenti che sprecano token.
+
+Un agente AI lavora a token, cioè a pezzetti di testo, e ogni token costa. Se qualcuno gli chiede un lavoro sproporzionato, l'agente esegue senza andare in errore, e il conto sale in silenzio. Un tetto fisso al consumo non basta, perché blocca anche chi ha davvero un lavoro lungo da fare.
+
+Il tre dicembre Google ha aggiunto ad Agent Anomaly Detection, il suo servizio che osserva gli agenti in produzione, un rilevatore dedicato. Cerca tre schemi: il picco, cioè una richiesta gonfiata come un testo di trentamila parole; il riassunto ricorsivo, riassumere il riassunto del riassunto senza fine; e il ciclo infinito, l'agente che riparte ogni volta che crede di aver finito.
+
+Funziona in due tempi. Un controllo statistico economico guarda tutto il traffico; solo le sessioni sospette passano a un modello Gemini, che le legge per intero e decide se sono abuso o lavoro onesto. Il controllo arriva circa due minuti dopo, quindi non rallenta gli utenti. Nella prova di Google, sette ore di traffico simulato su documenti legali, la quota di abusi trovati sale dal ventinove al settantasei per cento, senza segnalare per errore gli utenti onesti più attivi.
+
+Il limite lo scrive Google stessa: è stato provato solo su questo tipo di lavoro, e negli agenti che scrivono codice i consumi crescono in modo diverso. È in anteprima privata. Nella pagina trovi un esempio su uno studio legale e un calcolo su quanti abusi sfuggono ancora.
+
+Prova a chiederti: se affidi un lavoro a un agente, chi si accorge che sta lavorando troppo, e quando?
+
+Capitolo tre. Antigravity arriva in Eclipse.
+
+Eclipse è un ambiente di sviluppo nato più di vent'anni fa, ancora molto usato in banche, pubbliche amministrazioni e aziende con grandi programmi in Java. Antigravity è lo strumento di Google in cui agenti AI basati su Gemini pianificano ed eseguono modifiche al codice. Dopo Visual Studio Code e gli altri ambienti più moderni, il tre dicembre l'estensione è arrivata anche su Eclipse.
+
+Gli agenti stanno in un pannello laterale, propongono piani da approvare passo per passo e possono far lavorare sottoagenti in ambienti isolati. La parte più importante per chi lavora su codice delicato è il controllo: ogni proposta si rivede nell'editor di confronto di Eclipse, accettando o rifiutando riga per riga, e i file non ancora salvati sono protetti.
+
+Mancano però dati importanti per un'azienda: quali versioni di Eclipse sono supportate, quali modelli si usano, quanto costa e in quali paesi è disponibile. Nella pagina trovi un esempio su una banca con un gestionale in Java.
+
+Prova a chiederti: quando un agente ti propone cento righe di codice, quante ne leggi davvero prima di accettarle?
+
+Capitolo quattro. La rubrica su Azure Content Understanding, puntata settanta: paragrafi, ruoli e sezioni.
+
+Content Understanding è il servizio di Microsoft che legge i documenti. Oltre al testo, restituisce la struttura: le righe, i paragrafi e le sezioni. Alcuni paragrafi hanno un ruolo, e i ruoli sono sette: intestazione di pagina, piè di pagina, numero di pagina, titolo, titolo di sezione, nota a piè di pagina e blocco di formule. Le sezioni formano una gerarchia, con capitoli e sottocapitoli: in pratica l'indice del documento, anche quando il documento un indice non ce l'ha.
+
+A che cosa serve? A tagliare i documenti lunghi seguendo i capitoli, invece che ogni mille caratteri a caso, così un assistente che risponde sui documenti aziendali ritrova pezzi interi con il loro titolo. E a togliere le intestazioni ripetute su ogni pagina prima di passare il testo a un modello, risparmiando token. Sui costi: secondo Microsoft questa analisi non usa modelli generativi, quindi si paga solo la lettura del documento, con la tariffa più bassa per i file digitali come Word.
+
+Prova a chiederti: nei documenti che usi ogni giorno, quante righe ripeti senza accorgertene, pagina dopo pagina?
+
+Nella pagina trovi gli esperimenti di oggi: una previsione con e senza contesto, la differenza tra media e picco, un riassunto ricorsivo da mettere alla prova, una modifica di codice con un errore nascosto e i ruoli dei paragrafi da riconoscere a mano. Ci sono anche quattro segnali da tenere d'occhio, tutti ancora da verificare: le reazioni di agenzie e governi sulla crittografia, la musica fatta con l'AI su YouTube e il governo britannico che non vuole una legge sull'AI più potente.
+
+E ora la domanda del giorno: perché Google non si accontenta di un tetto fisso al numero di token per bloccare gli agenti che sprecano?
+
+Perché un tetto fisso colpisce anche chi lavora tanto in modo onesto, come l'avvocato che fa analizzare un fascicolo di ottocento pagine. Il rilevatore prova a distinguere il lavoro lungo dal lavoro senza senso, guardando la forma della sessione.
+
+Per oggi è tutto. Il testo completo, con le fonti, gli esempi e il quiz, è nella pagina dell'edizione. Grazie per l'ascolto, e a domani con Radar AI.

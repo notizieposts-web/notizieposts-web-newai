@@ -1619,5 +1619,24 @@
    "lean",
    "verifica-formale"
   ]
+ },
+ "serie-temporale": {
+  "t": "serie temporale",
+  "spiega": "Una sequenza di numeri misurati a intervalli regolari, come ogni giorno o ogni ora. Si studia per capirne l'andamento e prevederne il seguito.",
+  "esempio": "Le vendite giornaliere di un negozio negli ultimi tre anni sono una serie temporale: da lì si stima quanto venderà la settimana prossima.",
+  "approfondisci": "Le serie temporali hanno spesso andamenti che si ripetono (il calo della domenica, il picco di dicembre), tendenze di lungo periodo e salti dovuti a eventi esterni. I modelli di previsione cercano di separare queste componenti. I modelli di base per le serie temporali, come Chronos, sono addestrati su moltissime serie diverse e prevedono anche dati mai visti, senza essere riaddestrati.",
+  "vedi": [
+   "quantile"
+  ]
+ },
+ "quantile": {
+  "t": "quantile",
+  "spiega": "Un valore che divide i risultati possibili in due parti: per esempio il quantile del 90 per cento è il numero sotto cui cade il risultato nove volte su dieci. Serve a descrivere l'incertezza di una previsione.",
+  "esempio": "Se il quantile del 10 per cento delle vendite di domani è 80 e quello del 90 per cento è 140, ci si aspetta di vendere tra 80 e 140 pezzi in otto casi su dieci.",
+  "approfondisci": "Una previsione fatta solo di un numero non dice quanto è sicura. Con più quantili si ottiene una fascia: stretta quando il modello è sicuro, larga quando non lo è. Più quantili restituisce un modello, più fine è la descrizione dell'incertezza, utile per decidere scorte e capacità con un margine di sicurezza.",
+  "vedi": [
+   "serie-temporale",
+   "intervallo-di-confidenza"
+  ]
  }
 }

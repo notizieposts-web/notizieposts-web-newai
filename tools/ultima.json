@@ -1,39 +1,39 @@
 {
- "n": 73,
- "data": "2026-12-06",
- "titolo": "OpenAI e Anthropic svelano le crepe della crittografia, OpenAI sfida Poincaré, il Texas apre alle trascrizioni automatiche",
- "descrizione": "OpenAI e Anthropic spiegano perché c'è fretta di cambiare la crittografia di internet, OpenAI pubblica una presunta soluzione di un famoso problema di geometria che nessuno ha ancora verificato, il Texas ammette i verbali dei testimoni trascritti senza stenografo e la rubrica Azure spiega come trattare i link dentro i documenti.",
+ "n": 74,
+ "data": "2026-12-07",
+ "titolo": "Amazon prevede il futuro a parole, Google sorveglia i suoi agenti e porta Antigravity in Eclipse",
+ "descrizione": "Amazon rilascia modelli aperti che prevedono vendite e consumi e si lasciano correggere da una frase, Google presenta un sistema che scopre gli agenti AI che sprecano risorse e porta i suoi agenti di programmazione nell'ambiente Eclipse, e la rubrica Azure spiega come leggere titoli, note e capitoli di un documento.",
  "chips": [
-  "Sicurezza",
-  "Matematica",
-  "Giustizia",
+  "Previsioni",
+  "Agenti",
+  "Programmazione",
   "Azure"
  ],
  "items": [
   [
-   "🔐",
-   "Anthropic",
-   "OpenAI e Anthropic: trovate debolezze nella crittografia di internet",
-   "Le due aziende dicono che, provando modelli non ancora pubblicati, hanno scoperto punti deboli nella matematica che protegge siti e comunicazioni, senza rivelare quali, e che cambieranno i propri sistemi entro giugno 2027."
+   "📈",
+   "Amazon",
+   "Amazon rilascia Chronos-3: previsioni che si correggono con una frase",
+   "Amazon ha pubblicato cinque modelli gratuiti e aperti che prevedono come andranno numeri come vendite o consumi, e che migliorano se si aggiunge una frase di contesto come «lunedì è festa»."
   ],
   [
-   "🌀",
-   "OpenAI",
-   "OpenAI dice di aver confutato la congettura di Poincaré in quattro dimensioni",
-   "Un modello interno di OpenAI ha scritto sei lunghi articoli che sostengono di risolvere un problema di geometria aperto da decenni, ma nessun matematico esterno li ha ancora controllati."
+   "🛡️",
+   "Google",
+   "Google scopre gli agenti AI che lavorano all'infinito",
+   "Google ha aggiunto al suo servizio di controllo degli agenti un sistema che riconosce le richieste che li fanno girare a vuoto e consumare risorse, e nelle sue prove ne trova tre su quattro."
   ],
   [
-   "⚖️",
-   "Texas",
-   "In Texas i verbali dei testimoni si possono trascrivere senza stenografo",
-   "La Corte suprema del Texas ha deciso che le testimonianze registrate in video possono essere trascritte anche con il riconoscimento vocale, purché restino le garanzie per controllarle."
+   "🧩",
+   "Antigravity",
+   "Gli agenti di programmazione di Google arrivano in Eclipse",
+   "Google ha portato i suoi agenti che scrivono codice dentro Eclipse, un ambiente di sviluppo molto usato nelle aziende, con ogni modifica da approvare riga per riga."
   ],
   [
    "📘",
    "Azure",
-   "I link nascosti nei documenti: estrarli sì, aprirli mai",
-   "Nella rubrica su Azure Content Understanding: come il servizio estrae i collegamenti da fatture e contratti, quanto costa e perché vanno controllati senza aprirli in automatico."
+   "L'indice nascosto dei documenti: titoli, note e capitoli",
+   "Nella rubrica su Azure Content Understanding: come il servizio riconosce la struttura di un documento e come usarla per cercare meglio e spendere meno."
   ]
  ],
- "domanda": "Perché OpenAI e Anthropic dicono che le debolezze trovate non riguardano gli algoritmi pensati contro i computer quantistici?"
+ "domanda": "Perché Google non si accontenta di un tetto fisso al consumo per fermare gli agenti AI che sprecano risorse?"
 }

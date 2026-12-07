@@ -1,0 +1,292 @@
+{
+ "chronos": {
+  "root": "Chronos-3 di Amazon",
+  "nodes": [
+   {
+    "id": "serie",
+    "t": "Serie temporali",
+    "d": "Numeri presi a intervalli regolari, come vendite o consumi.",
+    "at": 0,
+    "i": "📈",
+    "p": "root",
+    "r": "prevede le"
+   },
+   {
+    "id": "taglie",
+    "t": "Cinque taglie",
+    "d": "Da Tiny, 25 milioni di parametri, a Large, 1,5 miliardi.",
+    "at": 1,
+    "i": "📦",
+    "p": "root",
+    "r": "esiste in"
+   },
+   {
+    "id": "frase",
+    "t": "Contesto scritto",
+    "d": "Una frase come «lunedì è festa» corregge la previsione.",
+    "at": 2,
+    "i": "💬",
+    "p": "root",
+    "r": "si guida con un"
+   },
+   {
+    "id": "trad",
+    "t": "Traduttore linguistico",
+    "d": "Un modello linguistico traduce la frase in un vocabolario ristretto.",
+    "at": 2,
+    "i": "🔤",
+    "p": "frase",
+    "r": "passa da un"
+   },
+   {
+    "id": "err",
+    "t": "Errore −30 per cento",
+    "d": "In media su fev-text, con il contesto scritto.",
+    "at": 3,
+    "i": "🎯",
+    "p": "frase",
+    "r": "riduce l'"
+   },
+   {
+    "id": "class",
+    "t": "Tre classifiche",
+    "d": "Il Large è primo su fev-bench, GIFT-Eval e TIME secondo Amazon.",
+    "at": 4,
+    "i": "🏆",
+    "p": "root",
+    "r": "guida le"
+   },
+   {
+    "id": "aggr",
+    "t": "Totali e picchi",
+    "d": "Lo strato di aggregazione prevede massimi, minimi e somme.",
+    "at": 5,
+    "i": "⛰️",
+    "p": "root",
+    "r": "calcola anche"
+   },
+   {
+    "id": "lim",
+    "t": "Niente fine-tuning",
+    "d": "L'adattamento ai propri dati è segnato «in arrivo».",
+    "at": 6,
+    "i": "⚠️",
+    "p": "root",
+    "r": "per ora non ha"
+   }
+  ]
+ },
+ "anomalie": {
+  "root": "Rilevatore di token",
+  "nodes": [
+   {
+    "id": "prob",
+    "t": "Il conto che sale",
+    "d": "Nessun errore: le sessioni sembrano traffico normale.",
+    "at": 0,
+    "i": "💸",
+    "p": "root",
+    "r": "affronta"
+   },
+   {
+    "id": "picco",
+    "t": "Il picco",
+    "d": "Richieste gonfiate, come 30.000 parole di risultato.",
+    "at": 1,
+    "i": "📏",
+    "p": "prob",
+    "r": "nasce da"
+   },
+   {
+    "id": "ric",
+    "t": "Riassunto ricorsivo",
+    "d": "Riassumere il riassunto del riassunto, all'infinito.",
+    "at": 1,
+    "i": "🔁",
+    "p": "prob",
+    "r": "nasce da"
+   },
+   {
+    "id": "ciclo",
+    "t": "Il ciclo infinito",
+    "d": "L'agente riparte ogni volta che crede di aver finito.",
+    "at": 1,
+    "i": "♾️",
+    "p": "prob",
+    "r": "nasce da"
+   },
+   {
+    "id": "filtro",
+    "t": "Filtro statistico",
+    "d": "Un primo controllo economico su tutto il traffico.",
+    "at": 2,
+    "i": "🧮",
+    "p": "root",
+    "r": "usa un"
+   },
+   {
+    "id": "giudice",
+    "t": "Giudizio di Gemini",
+    "d": "Legge solo le sessioni sospette, due minuti dopo.",
+    "at": 2,
+    "i": "⚖️",
+    "p": "filtro",
+    "r": "passa i dubbi al"
+   },
+   {
+    "id": "rich",
+    "t": "Richiamo 76 per cento",
+    "d": "Dal 29 per cento di prima, nella prova di Google.",
+    "at": 4,
+    "i": "📊",
+    "p": "root",
+    "r": "raggiunge un"
+   },
+   {
+    "id": "lim",
+    "t": "Un solo flusso",
+    "d": "Provato solo sulla revisione di documenti legali.",
+    "at": 5,
+    "i": "⚠️",
+    "p": "rich",
+    "r": "misurato su"
+   }
+  ]
+ },
+ "eclipse": {
+  "root": "Antigravity in Eclipse",
+  "nodes": [
+   {
+    "id": "ecl",
+    "t": "Eclipse",
+    "d": "Ambiente di sviluppo storico, diffuso per i progetti Java.",
+    "at": 0,
+    "i": "🧰",
+    "p": "root",
+    "r": "arriva in"
+   },
+   {
+    "id": "prima",
+    "t": "Altri ambienti",
+    "d": "Da agosto già VS Code, JetBrains, Visual Studio, Xcode, Zed.",
+    "at": 0,
+    "i": "🧩",
+    "p": "root",
+    "r": "segue"
+   },
+   {
+    "id": "agenti",
+    "t": "Agenti Gemini",
+    "d": "Orchestrazione, piani interattivi e sottoagenti isolati.",
+    "at": 1,
+    "i": "🤖",
+    "p": "root",
+    "r": "porta"
+   },
+   {
+    "id": "inst",
+    "t": "Marketplace",
+    "d": "Si installa dal menu Help, voce Eclipse Marketplace.",
+    "at": 2,
+    "i": "⬇️",
+    "p": "root",
+    "r": "si installa dal"
+   },
+   {
+    "id": "conf",
+    "t": "Editor di confronto",
+    "d": "Le modifiche si accettano o rifiutano riga per riga.",
+    "at": 3,
+    "i": "🔍",
+    "p": "agenti",
+    "r": "propongono nell'"
+   },
+   {
+    "id": "term",
+    "t": "@terminal",
+    "d": "L'agente legge comandi, codici di uscita ed errori.",
+    "at": 3,
+    "i": "⌨️",
+    "p": "agenti",
+    "r": "leggono con"
+   },
+   {
+    "id": "manca",
+    "t": "Dati mancanti",
+    "d": "Versioni, modelli, prezzi e paesi non indicati.",
+    "at": 4,
+    "i": "❓",
+    "p": "root",
+    "r": "lascia"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Struttura dei documenti",
+  "nodes": [
+   {
+    "id": "righe",
+    "t": "Righe",
+    "d": "Elementi sulla stessa linea orizzontale.",
+    "at": 0,
+    "i": "➖",
+    "p": "root",
+    "r": "parte dalle"
+   },
+   {
+    "id": "par",
+    "t": "Paragrafi",
+    "d": "Righe che formano un'unità logica.",
+    "at": 0,
+    "i": "¶",
+    "p": "righe",
+    "r": "si raggruppano in"
+   },
+   {
+    "id": "ruoli",
+    "t": "Sette ruoli",
+    "d": "Titolo, intestazione, piè di pagina, note e altri.",
+    "at": 1,
+    "i": "🏷️",
+    "p": "par",
+    "r": "possono avere"
+   },
+   {
+    "id": "sez",
+    "t": "Sezioni",
+    "d": "Gerarchia che punta a paragrafi, tabelle e sottosezioni.",
+    "at": 2,
+    "i": "🗂️",
+    "p": "root",
+    "r": "si organizza in"
+   },
+   {
+    "id": "rag",
+    "t": "Chunking per struttura",
+    "d": "Tagliare seguendo le sezioni aiuta la RAG.",
+    "at": 3,
+    "i": "✂️",
+    "p": "sez",
+    "r": "servono al"
+   },
+   {
+    "id": "costo",
+    "t": "Sola estrazione",
+    "d": "prebuilt-layout non usa modelli generativi.",
+    "at": 4,
+    "i": "💶",
+    "p": "root",
+    "r": "costa la"
+   },
+   {
+    "id": "rumore",
+    "t": "Meno token",
+    "d": "Togliere intestazioni ripetute riduce i token pagati.",
+    "at": 5,
+    "i": "🧹",
+    "p": "ruoli",
+    "r": "permettono"
+   }
+  ]
+ }
+}
