@@ -1638,5 +1638,40 @@
    "serie-temporale",
    "intervallo-di-confidenza"
   ]
+ },
+ "stato-dell-arte": {
+  "t": "stato dell'arte",
+  "spiega": "Il risultato migliore ottenuto finora su un problema, di solito il metodo pubblicato che fa meglio su una prova riconosciuta.",
+  "esempio": "Se il miglior articolo del 2026 classifica correttamente il 92 per cento delle immagini di una prova, quello è lo stato dell'arte: chi fa 93 lo supera.",
+  "approfondisci": "In inglese si dice state of the art, abbreviato SOTA. Cambia di continuo, perché ogni nuovo metodo migliore lo sposta in avanti. Va sempre letto insieme alla prova su cui è misurato: essere lo stato dell'arte su un benchmark non vuol dire essere il migliore in generale.",
+  "vedi": [
+   "benchmark"
+  ]
+ },
+ "modello-base": {
+  "t": "modello di base",
+  "spiega": "Un modello linguistico solo preaddestrato: ha imparato a continuare il testo, ma non a seguire istruzioni o a conversare.",
+  "esempio": "Se scrivi a un modello di base «Qual è la capitale della Finlandia?», può continuare con altre domande simili invece di rispondere «Helsinki».",
+  "approfondisci": "Dal modello di base si ottiene un assistente con altri passaggi di addestramento: istruzioni, preferenze umane, filtri di sicurezza. I modelli di base servono soprattutto alla ricerca e come punto di partenza per il fine-tuning.",
+  "vedi": [
+   "fine-tuning",
+   "pesi-aperti"
+  ]
+ },
+ "csv": {
+  "t": "CSV",
+  "esteso": "Comma-Separated Values",
+  "spiega": "Un file di testo che contiene una tabella: ogni riga è un record e i valori sono separati da virgole o punti e virgola.",
+  "esempio": "Una riga come «2026-12-08;Rossi;120,50;pagato» in un CSV indica data, cliente, importo e stato di un ordine.",
+  "approfondisci": "È il formato più semplice per scambiare tabelle tra programmi diversi, come fogli di calcolo e database. Essendo già strutturato, di solito si legge con un programma normale senza bisogno di AI. Il TSV è la stessa cosa con il tabulatore come separatore."
+ },
+ "preprint": {
+  "t": "preprint",
+  "spiega": "Un articolo scientifico pubblicato online prima della revisione di altri esperti, di solito su archivi come arXiv.",
+  "esempio": "Un gruppo di ricerca carica su arXiv i risultati di una nuova prova per agenti AI: chiunque può leggerli subito, ma nessun revisore li ha ancora controllati.",
+  "approfondisci": "I preprint fanno circolare le idee in fretta, ed è così che si diffonde gran parte della ricerca sull'AI. Il prezzo è che errori e conclusioni troppo forti non sono ancora stati filtrati dalla revisione tra pari: per questo un preprint va letto come un'affermazione degli autori, non come un risultato confermato.",
+  "vedi": [
+   "peer-review"
+  ]
  }
 }

@@ -1,0 +1,283 @@
+{
+ "fantasticml": {
+  "root": "FantasticML di Berkeley",
+  "nodes": [
+   {
+    "id": "prob",
+    "t": "48 problemi aperti",
+    "d": "Domande su cui i ricercatori lavorano nel 2026, scelte da esperti.",
+    "at": 0,
+    "i": "🧪",
+    "p": "root",
+    "r": "mette alla prova su"
+   },
+   {
+    "id": "rif",
+    "t": "Metodi di riferimento",
+    "d": "In mediana dieci metodi pubblicati riprodotti per compito.",
+    "at": 0,
+    "i": "📚",
+    "p": "prob",
+    "r": "confronta con i"
+   },
+   {
+    "id": "sep",
+    "t": "Voto separato",
+    "d": "I dati del voto stanno in un contenitore che l'agente non vede.",
+    "at": 1,
+    "i": "🔒",
+    "p": "prob",
+    "r": "protegge il"
+   },
+   {
+    "id": "agenti",
+    "t": "Sette agenti",
+    "d": "Modelli di frontiera nel proprio harness, al ragionamento massimo.",
+    "at": 2,
+    "i": "🤖",
+    "p": "root",
+    "r": "prova"
+   },
+   {
+    "id": "vince",
+    "t": "Battono il meglio",
+    "d": "Su quasi ogni compito almeno un agente supera lo stato dell'arte.",
+    "at": 2,
+    "i": "🏆",
+    "p": "agenti",
+    "r": "quasi sempre"
+   },
+   {
+    "id": "meta",
+    "t": "Sotto metà scala",
+    "d": "Umani e agenti restano per lo più sotto 50 su 100.",
+    "at": 3,
+    "i": "📏",
+    "p": "vince",
+    "r": "ma restano"
+   },
+   {
+    "id": "ricomb",
+    "t": "Ricombinazioni",
+    "d": "Quasi ogni idea vincente ha un precedente pubblicato.",
+    "at": 4,
+    "i": "🧩",
+    "p": "agenti",
+    "r": "vincono con"
+   },
+   {
+    "id": "costo",
+    "t": "3.000 ore di GPU",
+    "d": "Il costo per valutare un modello su tutti i compiti.",
+    "at": 6,
+    "i": "⏱",
+    "p": "root",
+    "r": "costa circa"
+   }
+  ]
+ },
+ "arc": {
+  "root": "ARC Prize 2026",
+  "nodes": [
+   {
+    "id": "arc2",
+    "t": "ARC-AGI-2",
+    "d": "Rompicapi di griglie: capire una regola da pochi esempi.",
+    "at": 0,
+    "i": "🟦",
+    "p": "root",
+    "r": "comprende"
+   },
+   {
+    "id": "arc3",
+    "t": "ARC-AGI-3",
+    "d": "Giochi interattivi in cui scoprire le regole da soli.",
+    "at": 0,
+    "i": "🎮",
+    "p": "root",
+    "r": "comprende"
+   },
+   {
+    "id": "kaggle",
+    "t": "Limiti di Kaggle",
+    "d": "Calcolo fisso, niente internet, soluzioni aperte.",
+    "at": 1,
+    "i": "🧮",
+    "p": "root",
+    "r": "si gioca con"
+   },
+   {
+    "id": "chen",
+    "t": "Chen al 91,25%",
+    "d": "Yi-Chia Chen vince il grande premio da 275.000 dollari.",
+    "at": 2,
+    "i": "🥇",
+    "p": "arc2",
+    "r": "vinto da"
+   },
+   {
+    "id": "libero",
+    "t": "700.000 dollari liberi",
+    "d": "Il grande premio di ARC-AGI-3 non è assegnato.",
+    "at": 3,
+    "i": "🔓",
+    "p": "arc3",
+    "r": "lascia"
+   },
+   {
+    "id": "metodo",
+    "t": "Due solutori e un arbitro",
+    "d": "Due agenti scrivono programmi, un terzo confronta.",
+    "at": 4,
+    "i": "⚖️",
+    "p": "chen",
+    "r": "usa"
+   },
+   {
+    "id": "arc4",
+    "t": "ARC-AGI-4 nel 2027",
+    "d": "La prova successiva è prevista nel primo trimestre.",
+    "at": 5,
+    "i": "🔜",
+    "p": "root",
+    "r": "prepara"
+   }
+  ]
+ },
+ "prelude": {
+  "root": "Prelude 9B di OpenEuroLLM",
+  "nodes": [
+   {
+    "id": "aperto",
+    "t": "Aperto in tutto",
+    "d": "Pesi, dati, codice e registri con licenza Apache 2.0.",
+    "at": 0,
+    "i": "🔓",
+    "p": "root",
+    "r": "è"
+   },
+   {
+    "id": "perche",
+    "t": "Si guarda dentro",
+    "d": "Si possono studiare errori e verificare i dati usati.",
+    "at": 1,
+    "i": "🔍",
+    "p": "aperto",
+    "r": "permette che"
+   },
+   {
+    "id": "leo",
+    "t": "Leonardo del Cineca",
+    "d": "1.024 GPU in 256 nodi per circa 10.000 miliardi di token.",
+    "at": 2,
+    "i": "🖥",
+    "p": "root",
+    "r": "addestrato su"
+   },
+   {
+    "id": "lingue",
+    "t": "35 lingue",
+    "d": "Circa l'80 per cento dei dati è inglese, matematica e codice.",
+    "at": 3,
+    "i": "🌍",
+    "p": "root",
+    "r": "copre"
+   },
+   {
+    "id": "base",
+    "t": "Modello di base",
+    "d": "Non segue istruzioni e non ha filtri di sicurezza.",
+    "at": 4,
+    "i": "🧱",
+    "p": "root",
+    "r": "è un"
+   },
+   {
+    "id": "ft",
+    "t": "Fine-tuning",
+    "d": "Serve prima di usarlo come assistente.",
+    "at": 4,
+    "i": "🛠",
+    "p": "base",
+    "r": "richiede un"
+   },
+   {
+    "id": "istruito",
+    "t": "Versione istruita",
+    "d": "Annunciata tra poche settimane.",
+    "at": 4,
+    "i": "🔜",
+    "p": "base",
+    "r": "sarà seguito da"
+   }
+  ]
+ },
+ "azure": {
+  "root": "File senza pagine in Content Understanding",
+  "nodes": [
+   {
+    "id": "formati",
+    "t": "Testo e dati",
+    "d": "TXT, HTML, Markdown, CSV, TSV, JSON, XML, email.",
+    "at": 0,
+    "i": "📄",
+    "p": "root",
+    "r": "accetta"
+   },
+   {
+    "id": "async",
+    "t": "Asincrona",
+    "d": "Fino a 200 megabyte e 10 milioni di caratteri.",
+    "at": 1,
+    "i": "⏳",
+    "p": "root",
+    "r": "per i lotti usa la"
+   },
+   {
+    "id": "sync",
+    "t": "Sincrona",
+    "d": "Fino a 10 megabyte e 30.000 caratteri.",
+    "at": 1,
+    "i": "⚡",
+    "p": "root",
+    "r": "per le prove usa la"
+   },
+   {
+    "id": "pag",
+    "t": "3.000 caratteri",
+    "d": "Valgono una pagina equivalente per il testo.",
+    "at": 2,
+    "i": "🧾",
+    "p": "root",
+    "r": "conta le pagine a"
+   },
+   {
+    "id": "arr",
+    "t": "Per eccesso",
+    "d": "Un file di 3.100 caratteri vale due pagine.",
+    "at": 3,
+    "i": "⬆️",
+    "p": "pag",
+    "r": "arrotonda"
+   },
+   {
+    "id": "codice",
+    "t": "Il codice",
+    "d": "I dati già strutturati si leggono senza AI.",
+    "at": 4,
+    "i": "💻",
+    "p": "root",
+    "r": "lascia al"
+   },
+   {
+    "id": "gruppi",
+    "t": "File raggruppati",
+    "d": "Testi brevi uniti vicino ai multipli di 3.000 caratteri.",
+    "at": 5,
+    "i": "📦",
+    "p": "arr",
+    "r": "si evita con"
+   }
+  ]
+ }
+}

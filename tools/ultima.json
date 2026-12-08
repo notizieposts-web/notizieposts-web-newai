@@ -1,39 +1,39 @@
 {
- "n": 74,
- "data": "2026-12-07",
- "titolo": "Amazon prevede il futuro a parole, Google sorveglia i suoi agenti e porta Antigravity in Eclipse",
- "descrizione": "Amazon rilascia modelli aperti che prevedono vendite e consumi e si lasciano correggere da una frase, Google presenta un sistema che scopre gli agenti AI che sprecano risorse e porta i suoi agenti di programmazione nell'ambiente Eclipse, e la rubrica Azure spiega come leggere titoli, note e capitoli di un documento.",
+ "n": 75,
+ "data": "2026-12-08",
+ "titolo": "Agenti che fanno ricerca, il premio ARC assegnato e un modello europeo aperto",
+ "descrizione": "Un gruppo guidato da Berkeley mette gli agenti AI al lavoro su 48 problemi aperti della ricerca, l'ARC Prize assegna per la prima volta il suo grande premio, il consorzio europeo OpenEuroLLM pubblica un modello aperto in tutto, dati compresi, e la rubrica Azure spiega come si leggono e si pagano i file di testo e di dati.",
  "chips": [
-  "Previsioni",
-  "Agenti",
-  "Programmazione",
+  "Ricerca",
+  "Valutazione",
+  "Modelli aperti",
   "Azure"
  ],
  "items": [
   [
-   "📈",
-   "Amazon",
-   "Amazon rilascia Chronos-3: previsioni che si correggono con una frase",
-   "Amazon ha pubblicato cinque modelli gratuiti e aperti che prevedono come andranno numeri come vendite o consumi, e che migliorano se si aggiunge una frase di contesto come «lunedì è festa»."
-  ],
-  [
-   "🛡️",
-   "Google",
-   "Google scopre gli agenti AI che lavorano all'infinito",
-   "Google ha aggiunto al suo servizio di controllo degli agenti un sistema che riconosce le richieste che li fanno girare a vuoto e consumare risorse, e nelle sue prove ne trova tre su quattro."
+   "🔬",
+   "Berkeley",
+   "Gli agenti AI battono la ricerca pubblicata, ma ricombinando idee note",
+   "Un gruppo guidato dall'università di Berkeley ha messo sette modelli AI al lavoro su 48 problemi ancora aperti della ricerca: quasi sempre almeno uno supera il miglior metodo pubblicato, ma soprattutto mettendo insieme tecniche che già esistevano."
   ],
   [
    "🧩",
-   "Antigravity",
-   "Gli agenti di programmazione di Google arrivano in Eclipse",
-   "Google ha portato i suoi agenti che scrivono codice dentro Eclipse, un ambiente di sviluppo molto usato nelle aziende, con ogni modifica da approvare riga per riga."
+   "ARC Prize",
+   "Assegnato per la prima volta il grande premio sui rompicapi di ragionamento",
+   "La gara ARC Prize, che misura quanto una macchina sa imparare regole nuove da pochi esempi, ha premiato con 275.000 dollari una squadra che ha risolto più di nove rompicapi su dieci, mentre il premio per i giochi interattivi resta senza vincitore."
+  ],
+  [
+   "🇪🇺",
+   "OpenEuroLLM",
+   "L'Europa pubblica un modello linguistico aperto in tutto, dati compresi",
+   "Un consorzio finanziato dall'Unione europea ha rilasciato Prelude, un modello in 35 lingue addestrato sul supercalcolatore di Bologna, di cui si possono scaricare anche i testi usati per addestrarlo; non è ancora un assistente con cui conversare."
   ],
   [
    "📘",
    "Azure",
-   "L'indice nascosto dei documenti: titoli, note e capitoli",
-   "Nella rubrica su Azure Content Understanding: come il servizio riconosce la struttura di un documento e come usarla per cercare meglio e spendere meno."
+   "File di testo, tabelle e dati: come si contano le pagine",
+   "Nella rubrica su Azure Content Understanding: come il servizio legge testi semplici, tabelle e file di dati, perché 3.000 caratteri valgono una pagina e quando conviene non mandarli all'AI."
   ]
  ],
- "domanda": "Perché Google non si accontenta di un tetto fisso al consumo per fermare gli agenti AI che sprecano risorse?"
+ "domanda": "Se gli agenti AI battono quasi sempre i metodi pubblicati, perché gli autori della prova dicono che non fanno ancora vera ricerca da soli?"
 }

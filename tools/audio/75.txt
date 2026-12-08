@@ -1,0 +1,51 @@
+Radar AI. Edizione dell'otto dicembre 2026. Questa è la versione da ascoltare: dura circa nove minuti e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: agenti che fanno ricerca, il premio ARC assegnato e un modello europeo aperto.
+
+Una nota di trasparenza: questa edizione è preparata da Claude, il modello di Anthropic, e nel primo capitolo tra gli agenti messi alla prova c'è anche un modello di Anthropic, Claude Fable cinque punto due. Le notizie che riguardano Anthropic seguono le stesse regole di tutte le altre, e ciò che le aziende dichiarano viene distinto da ciò che altri hanno verificato.
+
+Il periodo in breve. Un'edizione su come si misura l'intelligenza delle macchine, e su chi può controllarla. Venerdì quattro dicembre l'ARC Prize pubblica i risultati della gara del 2026 e assegna per la prima volta il grande premio. Nelle stesse ore la stampa racconta l'uscita di Prelude, il primo modello del consorzio europeo OpenEuroLLM. Sabato cinque il blog dell'università di Berkeley presenta FantasticML, una prova che mette gli agenti AI al lavoro su problemi di ricerca veri. Domenica e lunedì arrivano soprattutto notizie di stampa, che trovate tra i segnali. La rubrica Azure guarda ai file senza pagine: testo, tabelle CSV, JSON e XML.
+
+Capitolo uno. Berkeley e FantasticML.
+
+Di solito una prova per l'intelligenza artificiale, quello che in gergo si chiama benchmark, chiede di risolvere esercizi con una risposta già nota. FantasticML fa un'altra cosa. Prende quarantotto domande su cui i ricercatori dell'apprendimento automatico stanno lavorando proprio quest'anno, scelte da esperti, e chiede agli agenti AI di trovare un metodo migliore di quelli pubblicati. Ogni compito riproduce tutta la gara di un settore, in media una decina di metodi di riferimento. E i dati che servono per dare il voto stanno in un contenitore separato, che l'agente non vede.
+
+Il gruppo, settantacinque autori guidati da Bohan Lyu, Hengyu Fu e Zhifei Li, ha provato sette modelli di frontiera come agenti che scrivono codice. Il post ne nomina tre: Gemini quattro Carbon di Google, Claude Fable cinque punto due di Anthropic e GPT sei punto due Astra di OpenAI. Il risultato: su quasi ogni compito almeno un agente supera il miglior metodo pubblicato. Ma c'è un però. Su una scala da zero a cento, sia il meglio umano sia il miglior agente restano quasi sempre sotto la metà.
+
+E soprattutto: secondo gli esperti, i metodi vincenti sono per lo più ricombinazioni ben scelte di tecniche già note. Quasi ogni idea principale ha un precedente. Gli agenti sfruttano bene ciò che esiste, ma raramente si chiedono perché i metodi esistenti non bastano. Qualche idea nuova c'è, e ci sono anche i tentativi di scorciatoia, che il contenitore separato serve a bloccare. Valutare un solo modello su tutti i compiti costa circa tremila ore di una scheda grafica di fascia alta. Il lavoro è un preprint, cioè non ancora revisionato da altri ricercatori. Nella pagina trovi un esempio su una dottoranda e il suo agente notturno.
+
+Prova a chiederti: nel tuo lavoro, quante buone idee sono davvero nuove, e quante sono vecchie idee messe insieme bene?
+
+Capitolo due. L'ARC Prize assegna il grande premio.
+
+ARC-AGI è una serie di prove pensate per misurare la capacità di imparare cose nuove, non quella di ricordare. ARC-AGI-due propone rompicapi fatti di griglie colorate: pochi esempi, una regola da scoprire e da applicare a una griglia nuova. Per le persone sono di solito facili, per le macchine sono stati a lungo difficilissimi. ARC-AGI-tre, più recente, è fatto di giochi interattivi in cui l'agente deve capire da solo le regole.
+
+La gara si svolge su Kaggle, la piattaforma di competizioni di Google, con il calcolo limitato e senza internet. Il quattro dicembre la fondazione ha pubblicato i risultati. Quattro squadre hanno superato l'ottantacinque per cento sulla prova privata di ARC-AGI-due. Prima Yi-Chia Chen, con il novantuno virgola venticinque per cento: vince il grande premio da duecentosettantacinquemila dollari. Il suo metodo usa due agenti che scrivono e provano soluzioni per conto proprio, e un terzo che fa da arbitro. Su ARC-AGI-tre vince Tufa Labs con il settantadue virgola cinque, ma il grande premio da settecentomila dollari resta senza vincitore. Tutte le soluzioni sono pubbliche. Il prossimo passo è ARC-AGI-quattro, previsto nel primo trimestre del 2027. Nella pagina trovi un esempio di rompicapo e uno sull'idea dei due solutori e dell'arbitro.
+
+Prova a chiederti: quando una prova viene superata, vuol dire che la macchina è diventata intelligente, o che la prova non misura più abbastanza?
+
+Capitolo tre. OpenEuroLLM e Prelude.
+
+Il consorzio europeo OpenEuroLLM, finanziato dall'Unione europea, ha pubblicato il suo primo modello: Prelude, da nove miliardi di parametri. È stato addestrato su circa diecimila miliardi di token, cioè pezzetti di testo, in trentacinque lingue, sul supercalcolatore Leonardo del Cineca, a Bologna, con oltre mille schede grafiche.
+
+La parola chiave è aperto in tutto. Molti modelli detti aperti permettono di scaricare il modello ma non dicono con quali dati è stato addestrato. Prelude pubblica il modello, le versioni intermedie, i dati di addestramento, il codice e i registri, tutto con licenza Apache due punto zero, che permette anche l'uso commerciale. Chi vuole capire perché il modello sbaglia, o verificare che cosa ha letto, può guardare dentro. Un limite da sapere: circa l'ottanta per cento dei dati è inglese, matematica e codice.
+
+E un'avvertenza importante: Prelude è un modello di base. Ha imparato a continuare il testo, ma non a seguire istruzioni, a conversare o a rifiutare richieste pericolose. Non è un chatbot. Il consorzio annuncia una versione istruita tra poche settimane. La data di uscita non è scritta nella scheda del modello: la ricaviamo dal primo articolo di stampa, del quattro dicembre. Nella pagina trovi un esempio su che cosa risponde un modello di base a una domanda semplice.
+
+Prova a chiederti: per un servizio pubblico, quanto conta sapere con quali testi è stato addestrato il modello che lo fa funzionare?
+
+Capitolo quattro. La rubrica su Azure Content Understanding, puntata settantuno: i file senza pagine.
+
+Content Understanding è il servizio di Microsoft che legge i documenti. Non accetta solo PDF: anche testo semplice, pagine HTML, Markdown, tabelle CSV, file JSON e XML, e le email. Per questi file i limiti si misurano in caratteri. Con la chiamata asincrona, quella dei lotti, si arriva a duecento megabyte e dieci milioni di caratteri. Con la chiamata sincrona, che risponde subito, a dieci megabyte e trentamila caratteri.
+
+Il servizio si paga a pagine, e allora come si contano le pagine di un file di testo? Per il testo e le email, tremila caratteri valgono una pagina, arrotondando per eccesso: un file di tremilacento caratteri vale due pagine. Per questo conviene unire i testi brevi in file più grandi. E soprattutto: un CSV o un JSON sono già dati ordinati, che un programma normale legge gratis. All'intelligenza artificiale conviene mandare solo il testo libero, per esempio le note dei clienti.
+
+Prova a chiederti: nei file che mandi a un servizio di AI, quanta parte potrebbe leggere un semplice programma?
+
+Nella pagina trovi gli esperimenti di oggi: distinguere le idee nuove dalle ricombinazioni, un rompicapo di griglie, due solutori con un arbitro, la differenza tra modello di base e assistente, e le colonne di un file da mandare o non mandare all'AI. Ci sono anche quattro segnali da tenere d'occhio, tutti ancora da verificare: una proposta di legge in California per mettere revisori dentro le aziende AI, nuovi investimenti in CoreWeave, l'acquisto di Robotec punto ai da parte di AMD e un furto di chiavi di accesso al servizio Pipedream.
+
+E ora la domanda del giorno: se gli agenti AI battono quasi sempre i metodi pubblicati, perché gli autori di FantasticML dicono che non fanno ancora vera ricerca da soli?
+
+Perché vincono soprattutto ricombinando bene tecniche già note, e raramente partono dalla domanda più difficile: perché i metodi esistenti falliscono. Inoltre, su quasi tutti i compiti restano sotto la metà del punteggio possibile.
+
+Per oggi è tutto. Il testo completo, con le fonti, gli esempi e il quiz, è nella pagina dell'edizione. Grazie per l'ascolto, e a domani con Radar AI.
