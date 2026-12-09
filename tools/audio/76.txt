@@ -1,0 +1,53 @@
+Radar AI. Edizione del nove dicembre 2026. Questa è la versione da ascoltare: dura circa dieci minuti e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: Claude e la crittografia, una trascrizione aperta e le piene dei fiumi.
+
+Una nota di trasparenza: questa edizione è preparata da Claude, il modello di Anthropic, e il primo capitolo parla proprio di una regola di Anthropic su Claude. Le notizie che riguardano Anthropic seguono le stesse regole di tutte le altre: solo fonti ufficiali, ciò che l'azienda dichiara distinto da ciò che altri hanno verificato, e anche le critiche.
+
+Il periodo in breve. Un'edizione su che cosa si può chiedere all'intelligenza artificiale, e su che cosa l'intelligenza artificiale sa ascoltare e prevedere. Lunedì sette dicembre Cohere pubblica Transcribe due, un modello aperto per trasformare il parlato in testo. Martedì otto entra in vigore la nuova versione delle regole d'uso di Anthropic, con una sezione dedicata agli attacchi alla crittografia. Lo stesso giorno Google Research pubblica i risultati di una prova di tre anni con l'Organizzazione meteorologica mondiale sulle previsioni delle piene dei fiumi. La rubrica Azure guarda allo schema dei campi: come definire una volta sola un pezzo che si ripete.
+
+Capitolo uno. Anthropic e la crittografia.
+
+La politica d'uso di Anthropic è il documento che elenca che cosa non si può fare con Claude. La versione in vigore dall'otto dicembre ha una sezione intitolata: non sviluppare attacchi crittografici. Vieta due cose. La prima: usare Claude per trovare metodi nuovi o migliori per violare la crittografia usata nei sistemi reali, anche quella vecchia o ormai deprecata. La seconda: sviluppare tecniche nuove per risolvere i problemi matematici su cui quella crittografia si regge, come la scomposizione di grandi numeri su cui si basa l'algoritmo RSA.
+
+Resta permesso molto: imparare, insegnare e spiegare lavori già pubblicati, usare la crittografia nei propri programmi, progettare cifrari nuovi. In breve, si può studiare come funziona una serratura e costruirne una nuova, ma non usare Claude per inventare un nuovo modo di scassinare quelle montate su tutte le porte.
+
+La pagina non spiega il motivo. Il contesto è quello raccontato nell'edizione settantatré: OpenAI e Anthropic avevano detto che, provando modelli non ancora pubblicati, erano emerse debolezze nella crittografia usata su internet. C'è anche un'incongruenza: l'annuncio delle nuove regole, a ottobre, parlava di entrata in vigore il dodici novembre e non citava la crittografia. E ci sono le critiche: secondo alcune rassegne, un saggio sostiene che chi studia i cifrari per rafforzarli ha bisogno degli stessi strumenti di chi li attacca. Nella pagina trovi due esempi, una tesi di laurea e una banca con sistemi vecchi.
+
+Prova a chiederti: chi dovrebbe decidere quali conoscenze un'intelligenza artificiale può aiutare a scoprire, l'azienda che la costruisce, i governi o la comunità scientifica?
+
+Capitolo due. Cohere e Transcribe due.
+
+Il sette dicembre la canadese Cohere ha pubblicato due modelli di riconoscimento vocale, cioè modelli che ascoltano e scrivono. Transcribe due ha due miliardi di parametri; la versione Nano ne ha quattrocentocinquanta milioni, abbastanza pochi per girare su dispositivi piccoli. Sono a pesi aperti, con licenza Apache due punto zero, che permette anche l'uso commerciale, e riconoscono quattordici lingue, italiano compreso.
+
+La misura per giudicarli è il WER, la percentuale di parole sbagliate, saltate o aggiunte. In inglese, secondo Cohere, Transcribe due sbaglia il quattro virgola trentanove per cento delle parole, contro il sei virgola ventisei del modello di marzo: il trenta per cento di errori in meno. Sull'italiano, in una prova di frasi lette, la scheda dichiara poco più dell'uno per cento. È il primo tra i modelli aperti, ma nella classifica generale è terzo, dietro due servizi a pagamento.
+
+Le novità sono pratiche: ogni parola arriva con il suo orario di inizio e di fine, la lingua si riconosce da sola, e sull'audio senza parlato il modello non inventa testo. Elaborando tanti file insieme su una scheda grafica di fascia alta, Cohere dichiara una velocità di oltre ottomilasettecento volte il tempo reale. I limiti: i numeri sono dell'azienda, non si può aggiungere un vocabolario personalizzato, come i nomi dei propri prodotti, e il riconoscimento di chi parla non è tra le funzioni annunciate. Nella pagina trovi un esempio sulle note vocali di uno studio medico e uno sui sottotitoli di un corso.
+
+Prova a chiederti: se dovessi trascrivere le tue riunioni, quanti errori su cento parole saresti disposto ad accettare, e quali parole non dovrebbero mai essere sbagliate?
+
+Capitolo tre. Google e le piene dei fiumi.
+
+L'otto dicembre Google Research ha raccontato una prova nata nel maggio 2023 con l'Organizzazione meteorologica mondiale, l'agenzia delle Nazioni Unite per il tempo e il clima. Quattro agenzie nazionali, in Cechia, Nigeria, Uruguay e Vietnam, hanno confrontato le previsioni di Google con i propri sistemi, su duecentosettantanove stazioni di misura lungo i fiumi.
+
+Il modello di Google è una rete neurale chiamata LSTM, che legge i dati giorno dopo giorno e ha una memoria interna. È stata addestrata su circa quindicimila bacini fluviali di tutto il mondo, e per questo può fare previsioni anche dove non ci sono strumenti. Quando impara anche dai dati storici delle agenzie, migliora molto: il punteggio che misura la somiglianza tra previsione e realtà, che vale uno per una previsione perfetta, sale in mediana da zero virgola cinquantasette a zero virgola settantatré.
+
+In Cechia c'era il confronto più diretto. Lì l'istituto nazionale ha un modello che usa le misure dei fiumi in tempo reale, e vince nei primi due giorni di previsione; poi i due modelli si equivalgono. Il post ammette anche che mettere d'accordo i formati dei dati ha richiesto più tempo del modello stesso, e che le agenzie nazionali restano la fonte ufficiale degli allarmi. Google ha pubblicato il codice, e secondo l'azienda la prova continua in una seconda fase più grande, con sette centri di modellazione e quattordici agenzie. Nella pagina trovi un esempio su un torrente senza strumenti e uno su come si legge il punteggio.
+
+Prova a chiederti: è meglio una previsione un po' meno precisa per tutti i fiumi del mondo, o una previsione ottima solo dove ci sono strumenti e soldi per costruirla?
+
+Capitolo quattro. La rubrica Azure: gli schemi riusabili.
+
+In Azure Content Understanding lo schema dei campi è la lista di ciò che un analizzatore deve estrarre. In una bolla di trasporto l'indirizzo compare tre volte: mittente, destinatario e luogo di consegna. Copiarlo tre volte vuol dire tre descrizioni da tenere allineate. La documentazione di Microsoft descrive una sezione di definizioni, in cui si scrive una volta sola il pezzo che si ripete, e dei riferimenti, con cui ogni campo lo richiama. C'è anche una proprietà poco nota, gli esempi di valori, che mostrano al modello la forma di un valore buono, come la sigla di due lettere di una provincia.
+
+Due consigli dalla documentazione e dalla pratica. Non annidare oltre due o tre livelli, perché un annidamento profondo può ridurre prestazioni e precisione. E trattare ogni modifica allo schema come una nuova versione dell'analizzatore, da provare su documenti già controllati prima di un lotto grande. Le definizioni non riducono il costo dell'analisi: fanno risparmiare manutenzione ed errori.
+
+Prova a chiederti: nei documenti che tratti ogni giorno, quali informazioni si ripetono sempre nella stessa forma, e quante volte le correggi in punti diversi?
+
+Nella pagina trovi gli esperimenti di oggi: dove passa il confine delle regole di un assistente, come si contano gli errori di una trascrizione, come prevedere un fiume senza strumenti, uno schema senza copie e il dilemma delle conoscenze a doppio uso. Ci sono anche quattro segnali da tenere d'occhio, tutti ancora da verificare: nuovi modelli dell'Allen Institute per cercare articoli e brevetti, un nuovo modello di Google per le immagini dentro la ricerca, una proposta di pausa sull'intelligenza artificiale più avanzata di una senatrice americana, e una lettera di OpenAI, Microsoft, NVIDIA e Notion per agenti che si scambiano il contesto.
+
+E ora la domanda del giorno: perché la nuova regola di Anthropic vieta di sviluppare attacchi anche contro i cifrari vecchi e già considerati deboli?
+
+Perché molti sistemi reali li usano ancora: un attacco migliorato contro un cifrario deprecato renderebbe più facile violare dati veri, oggi, in tutte le aziende che non li hanno ancora sostituiti.
+
+Per oggi è tutto. Il testo completo, con le fonti, gli esempi e il quiz, è nella pagina dell'edizione. Grazie per l'ascolto, e a domani con Radar AI.

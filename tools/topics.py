@@ -73,6 +73,7 @@ MAP = {
  '73':{'crittografia':'Anthropic','poincare':'OpenAI','texas':'Texas'},
  '74':{'chronos':'Amazon','anomalie':'Google','eclipse':'Antigravity'},
  '75':{'fantasticml':'Berkeley','arc':'ARC Prize','prelude':'OpenEuroLLM'},
+ '76':{'anthropic':'Anthropic','transcribe':'Cohere','alluvioni':'Google'},
  '59':{'openrouter':'OpenRouter','inkling':'Inkling','pesi':'arXiv'},
  '58':{'factory':'OpenAI','everyday':'EverydayBench','daisyrose':'RadixArk','npu':'AMD'},
  '29':{'microsoft':'Microsoft','flint':'Flint','skills':'Anthropic','jolt':'Perplexity'},

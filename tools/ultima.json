@@ -1,39 +1,40 @@
 {
- "n": 75,
- "data": "2026-12-08",
- "titolo": "Agenti che fanno ricerca, il premio ARC assegnato e un modello europeo aperto",
- "descrizione": "Un gruppo guidato da Berkeley mette gli agenti AI al lavoro su 48 problemi aperti della ricerca, l'ARC Prize assegna per la prima volta il suo grande premio, il consorzio europeo OpenEuroLLM pubblica un modello aperto in tutto, dati compresi, e la rubrica Azure spiega come si leggono e si pagano i file di testo e di dati.",
+ "n": 76,
+ "data": "2026-12-09",
+ "titolo": "Claude e la crittografia, una trascrizione aperta e le piene dei fiumi",
+ "descrizione": "Anthropic vieta di usare Claude per inventare nuovi attacchi alla crittografia, Cohere pubblica un modello aperto che trascrive il parlato in 14 lingue con meno errori, Google racconta tre anni di previsioni AI delle piene con l'Organizzazione meteorologica mondiale, e la rubrica Azure spiega come scrivere una volta sola i pezzi che si ripetono in uno schema.",
  "chips": [
-  "Ricerca",
-  "Valutazione",
+  "Sicurezza",
+  "Regole",
   "Modelli aperti",
+  "Clima",
   "Azure"
  ],
  "items": [
   [
-   "🔬",
-   "Berkeley",
-   "Gli agenti AI battono la ricerca pubblicata, ma ricombinando idee note",
-   "Un gruppo guidato dall'università di Berkeley ha messo sette modelli AI al lavoro su 48 problemi ancora aperti della ricerca: quasi sempre almeno uno supera il miglior metodo pubblicato, ma soprattutto mettendo insieme tecniche che già esistevano."
+   "🔐",
+   "Anthropic",
+   "Claude non aiuterà più a inventare attacchi alla crittografia",
+   "Dall'8 dicembre le regole d'uso di Anthropic vietano di usare Claude per trovare modi nuovi di violare i sistemi di cifratura che proteggono i dati, mentre studiarli, insegnarli e usarli resta permesso."
   ],
   [
-   "🧩",
-   "ARC Prize",
-   "Assegnato per la prima volta il grande premio sui rompicapi di ragionamento",
-   "La gara ARC Prize, che misura quanto una macchina sa imparare regole nuove da pochi esempi, ha premiato con 275.000 dollari una squadra che ha risolto più di nove rompicapi su dieci, mentre il premio per i giochi interattivi resta senza vincitore."
+   "🎙",
+   "Cohere",
+   "Un modello aperto che trascrive il parlato in 14 lingue, italiano compreso",
+   "L'azienda canadese Cohere ha pubblicato Transcribe 2, scaricabile e utilizzabile gratis anche dalle aziende, che secondo i suoi test sbaglia circa il 30 per cento di parole in meno del modello precedente e indica il momento esatto di ogni parola."
   ],
   [
-   "🇪🇺",
-   "OpenEuroLLM",
-   "L'Europa pubblica un modello linguistico aperto in tutto, dati compresi",
-   "Un consorzio finanziato dall'Unione europea ha rilasciato Prelude, un modello in 35 lingue addestrato sul supercalcolatore di Bologna, di cui si possono scaricare anche i testi usati per addestrarlo; non è ancora un assistente con cui conversare."
+   "🌊",
+   "Google",
+   "Previsioni delle piene con l'AI: tre anni di prova in quattro Paesi",
+   "Google e l'Organizzazione meteorologica mondiale hanno messo alla prova in Cechia, Nigeria, Uruguay e Vietnam un modello che prevede le piene dei fiumi: migliora molto con i dati nazionali, ma nei primi giorni il sistema locale ceco resta più preciso."
   ],
   [
    "📘",
    "Azure",
-   "File di testo, tabelle e dati: come si contano le pagine",
-   "Nella rubrica su Azure Content Understanding: come il servizio legge testi semplici, tabelle e file di dati, perché 3.000 caratteri valgono una pagina e quando conviene non mandarli all'AI."
+   "Schemi dei campi senza copie: definire una volta, usare ovunque",
+   "Nella rubrica su Azure Content Understanding: come scrivere una sola volta un pezzo che si ripete, per esempio un indirizzo, e perché non conviene annidare i campi oltre due o tre livelli."
   ]
  ],
- "domanda": "Se gli agenti AI battono quasi sempre i metodi pubblicati, perché gli autori della prova dicono che non fanno ancora vera ricerca da soli?"
+ "domanda": "Perché la nuova regola di Anthropic vieta di sviluppare attacchi anche contro i sistemi di cifratura vecchi e già considerati deboli?"
 }

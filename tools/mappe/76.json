@@ -1,0 +1,283 @@
+{
+ "anthropic": {
+  "root": "Regole d'uso di Anthropic",
+  "nodes": [
+   {
+    "id": "div",
+    "t": "Divieto di attacchi",
+    "d": "Niente metodi nuovi per violare la crittografia usata nei sistemi reali.",
+    "at": 0,
+    "i": "🚫",
+    "p": "root",
+    "r": "introduce un"
+   },
+   {
+    "id": "vecchi",
+    "t": "Anche schemi deprecati",
+    "d": "Il divieto vale anche per i cifrari vecchi ancora in uso.",
+    "at": 0,
+    "i": "🗝",
+    "p": "div",
+    "r": "comprende"
+   },
+   {
+    "id": "mate",
+    "t": "Problemi matematici",
+    "d": "Vietato migliorare le tecniche per i problemi su cui si regge la crittografia.",
+    "at": 0,
+    "i": "➗",
+    "p": "div",
+    "r": "si estende ai"
+   },
+   {
+    "id": "ok",
+    "t": "Studio e insegnamento",
+    "d": "Spiegare lavori pubblicati, usare e progettare cifrari resta permesso.",
+    "at": 1,
+    "i": "📚",
+    "p": "root",
+    "r": "lascia permessi"
+   },
+   {
+    "id": "ed73",
+    "t": "Edizione 73",
+    "d": "Le debolezze crittografiche emerse nei test di modelli non pubblicati.",
+    "at": 2,
+    "i": "🔗",
+    "p": "root",
+    "r": "segue"
+   },
+   {
+    "id": "date",
+    "t": "Date diverse",
+    "d": "L'annuncio di ottobre diceva 12 novembre, la pagina dice 8 dicembre.",
+    "at": 4,
+    "i": "📅",
+    "p": "root",
+    "r": "ha"
+   },
+   {
+    "id": "crit",
+    "t": "Critiche",
+    "d": "Chi rafforza i cifrari usa gli stessi strumenti di chi li attacca.",
+    "at": 5,
+    "i": "💬",
+    "p": "div",
+    "r": "riceve"
+   }
+  ]
+ },
+ "transcribe": {
+  "root": "Cohere Transcribe 2",
+  "nodes": [
+   {
+    "id": "taglie",
+    "t": "Due taglie",
+    "d": "2 miliardi di parametri e la Nano da 450 milioni.",
+    "at": 0,
+    "i": "📦",
+    "p": "root",
+    "r": "esce in"
+   },
+   {
+    "id": "lic",
+    "t": "Apache 2.0",
+    "d": "Pesi aperti, uso commerciale permesso.",
+    "at": 0,
+    "i": "🔓",
+    "p": "root",
+    "r": "ha licenza"
+   },
+   {
+    "id": "lingue",
+    "t": "14 lingue",
+    "d": "Italiano compreso, con 1,21 per cento di errori su FLEURS.",
+    "at": 0,
+    "i": "🌍",
+    "p": "root",
+    "r": "riconosce"
+   },
+   {
+    "id": "wer",
+    "t": "4,39 per cento",
+    "d": "Parole sbagliate in inglese, contro 6,26 del modello di marzo.",
+    "at": 2,
+    "i": "🎯",
+    "p": "root",
+    "r": "sbaglia il"
+   },
+   {
+    "id": "terzo",
+    "t": "Terzo assoluto",
+    "d": "Primo tra i modelli aperti, dietro due servizi a pagamento.",
+    "at": 2,
+    "i": "🥉",
+    "p": "wer",
+    "r": "ma è"
+   },
+   {
+    "id": "orari",
+    "t": "Orario di ogni parola",
+    "d": "Inizio e fine di ogni parola, senza programmi separati.",
+    "at": 3,
+    "i": "⏱",
+    "p": "root",
+    "r": "offre"
+   },
+   {
+    "id": "veloce",
+    "t": "8.700 volte il reale",
+    "d": "Velocità dichiarata in blocco su una GPU H200.",
+    "at": 4,
+    "i": "⚡",
+    "p": "root",
+    "r": "corre a"
+   },
+   {
+    "id": "limiti",
+    "t": "Niente vocabolario",
+    "d": "Non si possono aggiungere parole personalizzate.",
+    "at": 5,
+    "i": "⚠️",
+    "p": "root",
+    "r": "ha il limite"
+   }
+  ]
+ },
+ "alluvioni": {
+  "root": "Piene: Google e WMO",
+  "nodes": [
+   {
+    "id": "paesi",
+    "t": "Quattro Paesi",
+    "d": "Cechia, Nigeria, Uruguay e Vietnam, 279 stazioni.",
+    "at": 0,
+    "i": "🌍",
+    "p": "root",
+    "r": "coinvolge"
+   },
+   {
+    "id": "wmo",
+    "t": "WMO coordina",
+    "d": "L'Organizzazione meteorologica mondiale sceglie i partecipanti.",
+    "at": 0,
+    "i": "🏛",
+    "p": "root",
+    "r": "è guidata dalla"
+   },
+   {
+    "id": "lstm",
+    "t": "Rete LSTM",
+    "d": "Addestrata su circa 15.000 bacini con dati pubblici.",
+    "at": 1,
+    "i": "🧠",
+    "p": "root",
+    "r": "usa una"
+   },
+   {
+    "id": "kge",
+    "t": "KGE da 0,57 a 0,73",
+    "d": "Il punteggio sale con i dati nazionali.",
+    "at": 2,
+    "i": "📈",
+    "p": "lstm",
+    "r": "migliora"
+   },
+   {
+    "id": "cz",
+    "t": "Cechia locale",
+    "d": "Il modello ceco vince nei primi due giorni.",
+    "at": 3,
+    "i": "🇨🇿",
+    "p": "paesi",
+    "r": "in"
+   },
+   {
+    "id": "dati",
+    "t": "Formati dei dati",
+    "d": "Mettere d'accordo i file è costato più del modello.",
+    "at": 4,
+    "i": "🗂",
+    "p": "root",
+    "r": "inciampa nei"
+   },
+   {
+    "id": "open",
+    "t": "Codice aperto",
+    "d": "Il framework di idrologia su GitHub con Apache 2.0.",
+    "at": 5,
+    "i": "🔓",
+    "p": "root",
+    "r": "porta a"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Schemi riusabili",
+  "nodes": [
+   {
+    "id": "rip",
+    "t": "Pezzi ripetuti",
+    "d": "Mittente, destinatario e consegna hanno lo stesso indirizzo.",
+    "at": 0,
+    "i": "📋",
+    "p": "root",
+    "r": "risolve i"
+   },
+   {
+    "id": "def",
+    "t": "Definizioni",
+    "d": "Una sezione con pezzi definiti una volta sola.",
+    "at": 1,
+    "i": "🧱",
+    "p": "root",
+    "r": "usa le"
+   },
+   {
+    "id": "ref",
+    "t": "Riferimenti",
+    "d": "Ogni campo può richiamare una definizione.",
+    "at": 1,
+    "i": "🔗",
+    "p": "def",
+    "r": "richiamate dai"
+   },
+   {
+    "id": "nome",
+    "t": "Nome da controllare",
+    "d": "Negli SDK si chiama ref: verifica il JSON della tua versione.",
+    "at": 2,
+    "i": "🔍",
+    "p": "ref",
+    "r": "con"
+   },
+   {
+    "id": "es",
+    "t": "Esempi di valori",
+    "d": "Mostrano al modello la forma di un valore buono.",
+    "at": 3,
+    "i": "✏️",
+    "p": "root",
+    "r": "aggiunge gli"
+   },
+   {
+    "id": "liv",
+    "t": "Due o tre livelli",
+    "d": "Annidare di più riduce prestazioni e precisione.",
+    "at": 4,
+    "i": "🪜",
+    "p": "def",
+    "r": "senza superare"
+   },
+   {
+    "id": "ver",
+    "t": "Nuova versione",
+    "d": "Ogni modifica allo schema va provata prima del lotto.",
+    "at": 5,
+    "i": "🧪",
+    "p": "root",
+    "r": "richiede una"
+   }
+  ]
+ }
+}

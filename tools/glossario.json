@@ -1673,5 +1673,55 @@
   "vedi": [
    "peer-review"
   ]
+ },
+ "aup": {
+  "t": "politica d'uso",
+  "esteso": "Acceptable Use Policy",
+  "spiega": "Il documento con cui un'azienda di AI elenca gli usi vietati dei suoi modelli e dei suoi servizi. Chi lo viola può vedersi sospendere l'accesso.",
+  "esempio": "La politica d'uso di Anthropic vieta, tra le altre cose, di usare Claude per campagne di disinformazione o per sviluppare nuovi attacchi alla crittografia.",
+  "approfondisci": "In inglese si chiama di solito Acceptable Use Policy o Usage Policy. Vale per chi usa il servizio direttamente e, di solito, anche per le aziende che lo integrano nei loro prodotti, che devono farla rispettare ai propri utenti. Le politiche cambiano nel tempo: ogni versione ha una data di entrata in vigore, e conviene controllarla prima di costruire un prodotto su un modello.",
+  "vedi": [
+   "guardrail"
+  ]
+ },
+ "crittoanalisi": {
+  "t": "crittoanalisi",
+  "spiega": "Lo studio dei metodi per violare un sistema di cifratura, cioè per leggere un messaggio cifrato senza avere la chiave o per trovare la chiave.",
+  "esempio": "Trovare un modo più rapido per fattorizzare grandi numeri è crittoanalisi contro RSA, perché la sua sicurezza si basa sulla difficoltà di quella operazione.",
+  "approfondisci": "La crittoanalisi serve anche a chi difende: è studiando gli attacchi che si capisce quali cifrari abbandonare. Per questo è sempre stata un campo della ricerca pubblica. Il problema nasce quando un attacco nuovo funziona contro sistemi ancora in uso: chi lo scopre per primo ha un vantaggio su tutti gli altri.",
+  "vedi": [
+   "pqc",
+   "curva-ellittica"
+  ]
+ },
+ "licenza-apache": {
+  "t": "licenza Apache 2.0",
+  "spiega": "Una licenza aperta molto diffusa: permette di usare, modificare e distribuire un software o un modello, anche a scopo commerciale, citando l'autore e la licenza.",
+  "esempio": "Un'azienda può scaricare un modello con licenza Apache 2.0, adattarlo ai suoi dati e venderlo dentro un proprio prodotto, senza pagare chi l'ha creato.",
+  "approfondisci": "È pubblicata dalla Apache Software Foundation. Rispetto ad altre licenze aperte include una concessione esplicita dei brevetti dell'autore collegati al software. Non obbliga a pubblicare le proprie modifiche, a differenza di licenze come la GPL.",
+  "vedi": [
+   "pesi-aperti"
+  ]
+ },
+ "lstm": {
+  "t": "LSTM",
+  "esteso": "Long Short-Term Memory",
+  "spiega": "Un tipo di rete neurale che legge i dati in sequenza, un passo alla volta, e ha una memoria interna che decide che cosa ricordare e che cosa dimenticare.",
+  "esempio": "Un modello LSTM per le piene legge giorno dopo giorno pioggia e temperatura degli ultimi mesi e ricorda, per esempio, che il terreno è già saturo dopo una settimana piovosa.",
+  "approfondisci": "Le LSTM sono state molto usate per testo e voce prima dell'arrivo dei transformer. Restano forti per le serie temporali fisiche, come la portata dei fiumi, dove contano gli accumuli nel tempo, come la neve che si scioglie o l'acqua nel suolo.",
+  "vedi": [
+   "serie-temporale",
+   "transformer"
+  ]
+ },
+ "kge": {
+  "t": "KGE",
+  "esteso": "Kling-Gupta Efficiency",
+  "spiega": "Un punteggio che misura quanto una previsione idrologica somiglia ai valori osservati, tenendo conto di andamento, media e variabilità. Vale 1 quando la previsione è perfetta.",
+  "esempio": "Se un modello segue bene le salite e le discese della portata di un fiume, il suo KGE si avvicina a 1; se prevede sempre lo stesso valore medio, scende molto.",
+  "approfondisci": "È stato proposto nel 2009 da Gupta, Kling e colleghi per correggere alcuni difetti dell'indice NSE, molto usato in idrologia. Combina tre parti: la correlazione tra previsione e osservazione, il rapporto tra le variabilità e il rapporto tra le medie.",
+  "vedi": [
+   "serie-temporale"
+  ]
  }
 }
