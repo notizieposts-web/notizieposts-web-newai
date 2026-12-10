@@ -1,0 +1,274 @@
+{
+ "pianeta": {
+  "root": "Candidato pianeta nano",
+  "nodes": [
+   {
+    "id": "dott",
+    "t": "Dottorando di Toronto",
+    "d": "Nolan Koblischke chiede a Claude di cercare il Pianeta Nove nei dati pubblici.",
+    "at": 0,
+    "i": "🧑‍🔬",
+    "p": "root",
+    "r": "cercato da un"
+   },
+   {
+    "id": "dim",
+    "t": "700-900 chilometri",
+    "d": "Circa un terzo di Plutone, a seconda dell'albedo.",
+    "at": 1,
+    "i": "📏",
+    "p": "root",
+    "r": "largo"
+   },
+   {
+    "id": "ss",
+    "t": "Shift-and-stack",
+    "d": "Immagini spostate lungo un'orbita ipotetica e sommate.",
+    "at": 2,
+    "i": "🧮",
+    "p": "root",
+    "r": "trovato con lo"
+   },
+   {
+    "id": "perc",
+    "t": "25.000 percorsi",
+    "d": "Provati per ogni pezzo di cielo, in meno di cinque ore.",
+    "at": 3,
+    "i": "🔁",
+    "p": "ss",
+    "r": "provando fino a"
+   },
+   {
+    "id": "tess",
+    "t": "Dati TESS",
+    "d": "Immagini pubbliche del satellite TESS dal 2019, più ZTF, Pan-STARRS e Subaru.",
+    "at": 3,
+    "i": "🛰️",
+    "p": "ss",
+    "r": "applicato ai"
+   },
+   {
+    "id": "mit",
+    "t": "Gruppo del MIT",
+    "d": "Ha trovato lo stesso oggetto da solo: TESS TNO-2.",
+    "at": 4,
+    "i": "🤝",
+    "p": "root",
+    "r": "confermato dal"
+   },
+   {
+    "id": "lim",
+    "t": "Solo un candidato",
+    "d": "Nessuna sigla del Minor Planet Center, orbita non pubblicata.",
+    "at": 5,
+    "i": "⚠️",
+    "p": "root",
+    "r": "resta"
+   }
+  ]
+ },
+ "persuasione": {
+  "root": "AI e persuasione",
+  "nodes": [
+   {
+    "id": "aisi",
+    "t": "AI Security Institute",
+    "d": "Ente pubblico britannico: due anni, oltre 80.000 partecipanti.",
+    "at": 0,
+    "i": "🏛️",
+    "p": "root",
+    "r": "studiata dall'"
+   },
+   {
+    "id": "op",
+    "t": "Opinioni spostate",
+    "d": "9,4 punti su 100 dopo dieci minuti, in parte ancora dopo un mese.",
+    "at": 1,
+    "i": "🧠",
+    "p": "root",
+    "r": "sposta le"
+   },
+   {
+    "id": "vel",
+    "t": "Quantità di informazioni",
+    "d": "Con velocità umana il vantaggio sui dibattitori sparisce.",
+    "at": 1,
+    "i": "⏱️",
+    "p": "op",
+    "r": "grazie alla"
+   },
+   {
+    "id": "fir",
+    "t": "Firme raddoppiate",
+    "d": "Dal 21 al 40 per cento di firme reali a una petizione.",
+    "at": 2,
+    "i": "✍️",
+    "p": "root",
+    "r": "cambia le azioni:"
+   },
+   {
+    "id": "don",
+    "t": "Donazioni triple",
+    "d": "Claude Opus 4.6 raccoglie 21 penny in più contro 7 dei professionisti.",
+    "at": 2,
+    "i": "💷",
+    "p": "fir",
+    "r": "e anche le"
+   },
+   {
+    "id": "ver",
+    "t": "Meno accuratezza",
+    "d": "Le risposte più cariche di fatti inventano più spesso.",
+    "at": 3,
+    "i": "🎭",
+    "p": "root",
+    "r": "ha un prezzo:"
+   },
+   {
+    "id": "lab",
+    "t": "Esperimenti di laboratorio",
+    "d": "Mostrano che cosa l'AI può fare, non che cosa succede davvero.",
+    "at": 4,
+    "i": "🔬",
+    "p": "root",
+    "r": "misurata in"
+   }
+  ]
+ },
+ "microsoft": {
+  "root": "Proposta di Microsoft",
+  "nodes": [
+   {
+    "id": "smith",
+    "t": "Brad Smith",
+    "d": "Il presidente di Microsoft firma l'intervento dell'8 dicembre.",
+    "at": 0,
+    "i": "✒️",
+    "p": "root",
+    "r": "scritta da"
+   },
+   {
+    "id": "term",
+    "t": "Prima metà 2027",
+    "d": "Una legge con il sostegno di entrambi i partiti.",
+    "at": 0,
+    "i": "📅",
+    "p": "root",
+    "r": "chiede una legge entro la"
+   },
+   {
+    "id": "lim",
+    "t": "Limiti alle capacità",
+    "d": "Vietare ai privati usi come un'AI che viola la crittografia.",
+    "at": 1,
+    "i": "⛔",
+    "p": "root",
+    "r": "propone"
+   },
+   {
+    "id": "prove",
+    "t": "Prove del governo",
+    "d": "Potere di fermare o ritardare i modelli di frontiera.",
+    "at": 2,
+    "i": "🧪",
+    "p": "root",
+    "r": "propone"
+   },
+   {
+    "id": "kyc",
+    "t": "KYC del calcolo",
+    "d": "Verificare chi compra calcolo da frontiera.",
+    "at": 3,
+    "i": "🪪",
+    "p": "root",
+    "r": "propone il"
+   },
+   {
+    "id": "ag",
+    "t": "Agenti come colleghi",
+    "d": "Identità separate, permessi espliciti, freni esterni.",
+    "at": 3,
+    "i": "🤖",
+    "p": "kyc",
+    "r": "e regole per gli"
+   },
+   {
+    "id": "dub",
+    "t": "Dubbi",
+    "d": "Regole pesanti costano meno ai grandi che ai piccoli.",
+    "at": 5,
+    "i": "❓",
+    "p": "root",
+    "r": "solleva"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Tipi dei campi",
+  "nodes": [
+   {
+    "id": "sei",
+    "t": "Sei tipi di base",
+    "d": "Testo, data, ora, numero, intero, sì o no.",
+    "at": 0,
+    "i": "🧱",
+    "p": "root",
+    "r": "sono"
+   },
+   {
+    "id": "iso",
+    "t": "ISO 8601",
+    "d": "Date AAAA-MM-GG e ore hh:mm:ss.",
+    "at": 0,
+    "i": "📅",
+    "p": "sei",
+    "r": "con il formato"
+   },
+   {
+    "id": "norm",
+    "t": "Normalizzazione",
+    "d": "Automatica, non configurabile, senza il valore grezzo.",
+    "at": 1,
+    "i": "🔄",
+    "p": "root",
+    "r": "passano dalla"
+   },
+   {
+    "id": "amb",
+    "t": "Date ambigue",
+    "d": "«5/7» letto all'americana diventa 7 maggio.",
+    "at": 2,
+    "i": "⚠️",
+    "p": "norm",
+    "r": "rischia le"
+   },
+   {
+    "id": "desc",
+    "t": "Descrizione del campo",
+    "d": "Indicare il formato giorno/mese/anno.",
+    "at": 2,
+    "i": "✏️",
+    "p": "amb",
+    "r": "si evitano con la"
+   },
+   {
+    "id": "cap",
+    "t": "CAP come testo",
+    "d": "Come intero perderebbe gli zeri iniziali.",
+    "at": 3,
+    "i": "🏷️",
+    "p": "root",
+    "r": "insegna a scegliere:"
+   },
+   {
+    "id": "camp",
+    "t": "Campione di prova",
+    "d": "50 documenti con giorni fino a 12 prima del lotto.",
+    "at": 4,
+    "i": "🧪",
+    "p": "root",
+    "r": "si verifica con un"
+   }
+  ]
+ }
+}

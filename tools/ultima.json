@@ -1,40 +1,40 @@
 {
- "n": 76,
- "data": "2026-12-09",
- "titolo": "Claude e la crittografia, una trascrizione aperta e le piene dei fiumi",
- "descrizione": "Anthropic vieta di usare Claude per inventare nuovi attacchi alla crittografia, Cohere pubblica un modello aperto che trascrive il parlato in 14 lingue con meno errori, Google racconta tre anni di previsioni AI delle piene con l'Organizzazione meteorologica mondiale, e la rubrica Azure spiega come scrivere una volta sola i pezzi che si ripetono in uno schema.",
+ "n": 77,
+ "data": "2026-12-10",
+ "titolo": "Pianeta nano con Claude, l'AI che convince, la legge di Microsoft",
+ "descrizione": "Claude aiuta un dottorando a trovare in vecchie immagini di telescopi un candidato pianeta nano, un istituto pubblico britannico misura quanto l'AI riesce a convincere le persone, Microsoft chiede agli Stati Uniti una legge sulla sicurezza dell'AI entro il 2027, e la rubrica Azure spiega come leggere bene date e numeri dai documenti.",
  "chips": [
-  "Sicurezza",
+  "Ricerca",
+  "Spazio",
+  "Persuasione",
   "Regole",
-  "Modelli aperti",
-  "Clima",
   "Azure"
  ],
  "items": [
   [
-   "🔐",
+   "🔭",
    "Anthropic",
-   "Claude non aiuterà più a inventare attacchi alla crittografia",
-   "Dall'8 dicembre le regole d'uso di Anthropic vietano di usare Claude per trovare modi nuovi di violare i sistemi di cifratura che proteggono i dati, mentre studiarli, insegnarli e usarli resta permesso."
+   "Un candidato pianeta nano trovato con Claude in dati pubblici",
+   "Un dottorando dell'Università di Toronto ha usato Claude per analizzare vecchie immagini di telescopi e in meno di cinque ore è emerso un oggetto oltre Nettuno largo circa un terzo di Plutone, trovato in parallelo anche da un gruppo del MIT."
   ],
   [
-   "🎙",
-   "Cohere",
-   "Un modello aperto che trascrive il parlato in 14 lingue, italiano compreso",
-   "L'azienda canadese Cohere ha pubblicato Transcribe 2, scaricabile e utilizzabile gratis anche dalle aziende, che secondo i suoi test sbaglia circa il 30 per cento di parole in meno del modello precedente e indica il momento esatto di ogni parola."
+   "🗣",
+   "AISI",
+   "Dieci minuti di chat con un'AI raddoppiano le firme a una petizione",
+   "L'istituto britannico per la sicurezza dell'AI ha riassunto due anni di esperimenti con oltre 80.000 persone: i modelli convincono più degli esperti, ma le risposte più convincenti sono anche quelle che inventano più fatti."
   ],
   [
-   "🌊",
-   "Google",
-   "Previsioni delle piene con l'AI: tre anni di prova in quattro Paesi",
-   "Google e l'Organizzazione meteorologica mondiale hanno messo alla prova in Cechia, Nigeria, Uruguay e Vietnam un modello che prevede le piene dei fiumi: migliora molto con i dati nazionali, ma nei primi giorni il sistema locale ceco resta più preciso."
+   "⚖️",
+   "Microsoft",
+   "Microsoft chiede una legge sulla sicurezza dell'AI entro metà 2027",
+   "Il presidente di Microsoft propone al Congresso americano di vietare gli usi più pericolosi, far provare al governo i modelli più potenti prima del rilascio e verificare chi compra grandi quantità di calcolo."
   ],
   [
    "📘",
    "Azure",
-   "Schemi dei campi senza copie: definire una volta, usare ovunque",
-   "Nella rubrica su Azure Content Understanding: come scrivere una sola volta un pezzo che si ripete, per esempio un indirizzo, e perché non conviene annidare i campi oltre due o tre livelli."
+   "Date, ore e numeri: leggerli bene dai documenti",
+   "Nella rubrica su Azure Content Understanding: come il servizio trasforma date e numeri in un formato unico, perché una data come 05/07 può essere letta al contrario e come evitarlo."
   ]
  ],
- "domanda": "Perché la nuova regola di Anthropic vieta di sviluppare attacchi anche contro i sistemi di cifratura vecchi e già considerati deboli?"
+ "domanda": "Perché, secondo l'istituto britannico per la sicurezza dell'AI, i modelli convincono più dei dibattitori esperti?"
 }

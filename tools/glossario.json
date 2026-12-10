@@ -1723,5 +1723,48 @@
   "vedi": [
    "serie-temporale"
   ]
+ },
+ "albedo": {
+  "esempio": "Un oggetto scuro con albedo 0,08 deve essere più grande di uno chiaro con albedo 0,11 per brillare allo stesso modo.",
+  "spiega": "La frazione di luce che una superficie riflette, da 0 (nera) a 1 (riflette tutto). Serve a stimare la grandezza di un oggetto lontano dalla sua luminosità.",
+  "t": "albedo",
+  "vedi": [
+   "pianeta-nano"
+  ]
+ },
+ "c2pa": {
+  "esempio": "Un'immagine creata con Nano Banana 3 porta credenziali C2PA che un programma compatibile può leggere per sapere che è generata dall'AI.",
+  "esteso": "Coalition for Content Provenance and Authenticity",
+  "spiega": "Uno standard aperto per allegare a immagini e video informazioni verificabili su chi li ha creati e come, comprese le modifiche fatte con l'AI.",
+  "t": "C2PA"
+ },
+ "iso-8601": {
+  "esempio": "Il 5 luglio 2026 si scrive 2026-07-05; le nove e quarantacinque di sera 21:45:00.",
+  "spiega": "Lo standard internazionale per scrivere date e ore in modo non ambiguo: prima l'anno, poi il mese, poi il giorno.",
+  "t": "ISO 8601"
+ },
+ "kyc": {
+  "esempio": "Una banca chiede un documento a chi apre un conto; la proposta di Microsoft chiede lo stesso ai fornitori cloud per chi compra calcolo da frontiera.",
+  "esteso": "Know Your Customer",
+  "spiega": "Le regole che obbligano un fornitore a verificare l'identità dei clienti prima di dare loro un servizio. Nascono nelle banche contro il riciclaggio.",
+  "t": "KYC"
+ },
+ "pianeta-nano": {
+  "approfondisci": "La categoria è stata definita dall'Unione astronomica internazionale nel 2006, quando Plutone ha smesso di essere considerato un pianeta. Molti pianeti nani si trovano oltre Nettuno, nella fascia di Kuiper e più in là, dove sono deboli e difficili da vedere. Un oggetto scoperto resta un candidato finché le osservazioni non ne confermano orbita e dimensioni.",
+  "esempio": "Plutone, Eris e Cerere sono pianeti nani; il candidato trovato con Claude sarebbe largo circa un terzo di Plutone.",
+  "spiega": "Un corpo che gira attorno al Sole ed è abbastanza grande da essere quasi sferico, ma non ha ripulito la sua orbita da altri oggetti. Plutone è il più famoso.",
+  "t": "pianeta nano",
+  "vedi": [
+   "albedo",
+   "shift-and-stack"
+  ]
+ },
+ "shift-and-stack": {
+  "esempio": "Sommare trenta foto spostate di quanto si è mosso un oggetto ne moltiplica la luce, mentre le stelle ferme si disperdono.",
+  "spiega": "Una tecnica astronomica: si spostano molte immagini dello stesso pezzo di cielo lungo un'orbita ipotetica e si sommano, così un oggetto troppo debole per una foto sola diventa visibile.",
+  "t": "shift-and-stack",
+  "vedi": [
+   "pianeta-nano"
+  ]
  }
 }

@@ -76,6 +76,7 @@ EDX = {
  '74': (None, 'Previsioni a parole, agenti sorvegliati e Antigravity in Eclipse', 'Amazon rilascia Chronos-3 per le previsioni guidate da una frase, Google sorveglia i token degli agenti e porta Antigravity in Eclipse.'),
  '75': (None, 'Agenti ricercatori, il premio ARC e Prelude aperto in tutto', 'Berkeley mette gli agenti AI su 48 problemi di ricerca, l\'ARC Prize assegna il grande premio e OpenEuroLLM pubblica Prelude 9B.'),
  '76': (None, 'Claude e la crittografia, Transcribe 2 e le piene dei fiumi', 'Anthropic vieta nuovi attacchi alla crittografia con Claude, Cohere apre Transcribe 2 in 14 lingue e Google prova le previsioni delle piene con la WMO.'),
+ '77': (None, 'Pianeta nano con Claude, l\'AI che convince, la legge di Microsoft', 'Claude trova un candidato pianeta nano in dati pubblici, l\'AISI misura quanto l\'AI persuade e Microsoft chiede una legge sulla sicurezza entro il 2027.'),
  '59': (None, 'OpenRouter e le esche, Inkling 2 Mini e i pesi scritti', 'OpenRouter esclude tre fornitori dopo le esche di Dragos, Thinking Machines apre Inkling 2 Mini e due studi scrivono funzioni nei pesi.'),
  '58': (None, 'Gli agenti che tengono veloce ChatGPT, EverydayBench e DaisyRose', 'OpenAI fa indagare gli agenti sui rallentamenti di ChatGPT, EverydayBench misura le richieste quotidiane e RadixArk apre DaisyRose-27B.'),
  '29': (None, "Agenti all'attacco, Flint sul portatile, skill per tutti", "Gli agenti di Storm-0940 contro i clienti di ConnectWise, Flint di Recursive per programmare in locale, le Agent Skills a una fondazione, JOLT."),

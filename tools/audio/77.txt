@@ -1,0 +1,57 @@
+Radar AI. Edizione del dieci dicembre 2026. Questa è la versione da ascoltare: dura circa otto minuti e mezzo e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: pianeta nano con Claude, l'intelligenza artificiale che convince e la legge di Microsoft.
+
+Una nota di trasparenza: questa edizione è preparata da Claude, il modello di Anthropic, e il primo capitolo racconta proprio un lavoro fatto con Claude e pubblicato da Anthropic. Le notizie che riguardano Anthropic seguono le stesse regole di tutte le altre: solo fonti ufficiali, ciò che l'azienda dichiara distinto da ciò che altri hanno verificato, e i limiti detti chiaramente.
+
+Il periodo in breve. Un'edizione su quanto l'intelligenza artificiale può cambiare: il cielo che conosciamo, le idee delle persone e le leggi che dovrebbero tenerla sotto controllo. Domenica sette dicembre l'AI Security Institute, l'istituto britannico per la sicurezza dell'intelligenza artificiale, riassume due anni di esperimenti sulla persuasione. Lunedì otto Anthropic racconta come Claude abbia trovato in dati pubblici un candidato pianeta nano, e lo stesso giorno il presidente di Microsoft chiede al Congresso americano una legge sulla sicurezza dell'intelligenza artificiale. La rubrica Azure parla dei tipi dei campi: date, ore e numeri.
+
+Capitolo uno. Claude e il candidato pianeta nano.
+
+L'otto dicembre Anthropic ha pubblicato il racconto di Nolan Koblischke, dottorando in astrofisica all'Università di Toronto, che di solito studia le galassie e non aveva mai cercato pianeti nani. Ha chiesto a Claude di setacciare vecchie immagini pubbliche di telescopi alla ricerca del Pianeta Nove, l'ipotetico grande pianeta che alcuni astronomi immaginano oltre Nettuno.
+
+Il Pianeta Nove non è saltato fuori. In meno di cinque ore, però, è comparso un oggetto molto luminoso oltre Nettuno, largo tra settecento e novecento chilometri, circa un terzo di Plutone. La misura dipende da quanto la sua superficie riflette la luce, la cosiddetta albedo, che ancora non si conosce.
+
+Il metodo si chiama shift and stack: si prendono molte immagini dello stesso pezzo di cielo, si spostano lungo un'orbita ipotetica e si sommano, così un puntino troppo debole per una foto sola diventa visibile. Claude ha scritto da solo il programma, ha cancellato le stelle dalle immagini e ha provato fino a venticinquemila percorsi per ogni pezzo di cielo, usando soprattutto i dati del satellite TESS della NASA.
+
+C'è un dettaglio importante: un gruppo del MIT aveva trovato lo stesso oggetto per conto suo, con lo stesso metodo. Unendo le misure, l'orbita è diventata circa quattro volte più precisa. Resta comunque un candidato: il Minor Planet Center, l'ente che assegna le sigle ufficiali, non l'ha ancora designato. Nella pagina trovi un esempio sul trucco delle foto sommate.
+
+Prova a chiederti: se un assistente ti permette di lavorare in un campo che non è il tuo, chi deve controllare che il risultato sia giusto?
+
+Capitolo due. L'AI Security Institute e la persuasione.
+
+Il sette dicembre l'istituto britannico ha riassunto due anni di ricerca: decine di esperimenti, oltre ottantamila partecipanti, quasi tutti adulti del Regno Unito. La domanda è quanto un modello di intelligenza artificiale riesca a cambiare ciò che pensiamo e ciò che facciamo.
+
+Nello studio più grande, una conversazione di dieci minuti spostava le opinioni in media di nove punti su cento, e più di un terzo dell'effetto restava dopo un mese. In un altro studio i modelli hanno convinto più dei dibattitori esperti. Ma quando l'intelligenza artificiale doveva scrivere alla velocità e con la lunghezza di una persona, il vantaggio spariva: la sua forza sta soprattutto nella quantità di informazioni.
+
+Cambiano anche le azioni. Dopo dieci minuti di chat, le persone che firmavano davvero una petizione passavano da circa una su cinque a due su cinque. In una prova di beneficenza, Claude Opus quattro punto sei ha raccolto circa il triplo dei raccoglitori di fondi professionisti.
+
+Il risultato più delicato riguarda la verità: le risposte più persuasive, piene di fatti e prove, erano anche quelle in cui i modelli inventavano più spesso, e i dati inventati non riducevano la loro forza. L'istituto è prudente: sono esperimenti di laboratorio, che mostrano che cosa l'intelligenza artificiale può fare, non quanto succeda nella vita reale.
+
+Prova a chiederti: l'ultima volta che una risposta piena di numeri ti ha convinto, hai controllato almeno uno di quei numeri?
+
+Capitolo tre. Microsoft e la legge sulla sicurezza.
+
+L'otto dicembre Brad Smith, presidente di Microsoft, ha pubblicato un intervento intitolato: la sicurezza dell'intelligenza artificiale non può aspettare. Chiede al Congresso degli Stati Uniti una legge completa, con il sostegno di entrambi i partiti, entro la prima metà del 2027. Il tono è insolito per una grande azienda: Smith scrive che l'intelligenza artificiale sta sfuggendo al nostro controllo.
+
+Le proposte sono cinque. Vietare per legge ai privati le capacità più pericolose, per esempio un'intelligenza artificiale progettata per violare la crittografia. Far provare al governo i modelli più potenti prima del rilascio, con il potere di fermarli o ritardarli; i modelli a pesi aperti e quelli meno potenti sarebbero esclusi. Obbligare i fornitori cloud a verificare l'identità di chi compra grandi quantità di calcolo, come fanno le banche con chi apre un conto, e trattare gli agenti come possibili rischi interni, con identità proprie e freni di sicurezza. Infine, segnalare gli incidenti critici e collaborare tra Paesi.
+
+È una proposta, non una legge. E c'è chi nota che regole pesanti costano poco alle grandi aziende e molto ai concorrenti più piccoli. Nell'edizione di ieri le parole di Smith erano tra le notizie escluse, perché avevamo solo articoli di stampa: ora abbiamo letto la fonte ufficiale.
+
+Prova a chiederti: è più credibile una regola chiesta da chi dovrà rispettarla, o da chi non ha interessi economici in gioco?
+
+Capitolo quattro. La rubrica Azure: i tipi dei campi.
+
+In Azure Content Understanding ogni campo dello schema ha un tipo. Ci sono sei tipi di base: testo, data, ora, numero con decimali, numero intero e sì o no. Dal luglio 2026 il servizio normalizza da solo date, ore e numeri: le date tornano sempre come anno, mese e giorno. La normalizzazione non si può spegnere, e il testo originale non viene restituito.
+
+Il rischio sono le date ambigue. Cinque sette può essere il cinque luglio o il sette maggio, e un esempio della documentazione Microsoft la legge all'americana. Per questo, nei documenti italiani, la descrizione del campo deve dire che le date sono nel formato giorno, mese, anno. E il codice postale va estratto come testo: come numero perderebbe gli zeri iniziali. Prima di un lotto grande conviene provare un campione di documenti con giorni fino a dodici, gli unici in cui giorno e mese si possono confondere.
+
+Prova a chiederti: nei tuoi documenti, quante date potrebbero essere lette al contrario senza che nessuno se ne accorga?
+
+Nella pagina trovi gli esperimenti di oggi: il trucco delle foto sommate, una risposta neutrale e una persuasiva a confronto, la prova di trasparenza di un assistente, una legge da scrivere e uno schema di date da costruire.
+
+E ora la domanda del giorno: perché, secondo l'AI Security Institute, i modelli convincono più dei dibattitori esperti?
+
+Soprattutto perché mettono in fila più informazioni in meno tempo. Quando sono costretti a scrivere alla velocità e con la lunghezza di una persona, il loro vantaggio sui dibattitori allenati sparisce.
+
+Per oggi è tutto. Il testo completo, con le fonti, gli esempi e il quiz, è nella pagina dell'edizione. Grazie per l'ascolto, e a domani con Radar AI.
