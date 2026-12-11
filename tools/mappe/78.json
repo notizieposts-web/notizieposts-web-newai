@@ -1,0 +1,274 @@
+{
+ "openai": {
+  "root": "Consumi di una domanda",
+  "nodes": [
+   {
+    "id": "dati",
+    "t": "Dati di luglio 2026",
+    "d": "Richieste reali e registri dei data center, poco più di un quarto della capacità.",
+    "at": 0,
+    "i": "📊",
+    "p": "root",
+    "r": "misurati con"
+   },
+   {
+    "id": "med",
+    "t": "0,33 wattora",
+    "d": "La domanda tipica, quanto un televisore acceso per 15 secondi.",
+    "at": 1,
+    "i": "⚡",
+    "p": "root",
+    "r": "nella mediana valgono"
+   },
+   {
+    "id": "acq",
+    "t": "0,002 millilitri",
+    "d": "Acqua diretta nel data center; 0,91 per produrre l'elettricità negli Stati Uniti.",
+    "at": 1,
+    "i": "💧",
+    "p": "med",
+    "r": "con un'acqua di"
+   },
+   {
+    "id": "media",
+    "t": "Media 2,9 wattora",
+    "d": "Poche richieste enormi, come le sessioni degli agenti, alzano la media.",
+    "at": 2,
+    "i": "📈",
+    "p": "root",
+    "r": "ma in media salgono a"
+   },
+   {
+    "id": "calo",
+    "t": "Meno 27 per cento",
+    "d": "Elettricità media per domanda scesa da marzo a luglio, soprattutto per il software.",
+    "at": 3,
+    "i": "📉",
+    "p": "media",
+    "r": "in calo del"
+   },
+   {
+    "id": "escl",
+    "t": "Addestramento escluso",
+    "d": "Fuori anche API, costruzione dei data center e chip.",
+    "at": 4,
+    "i": "🚫",
+    "p": "root",
+    "r": "non contano l'"
+   },
+   {
+    "id": "ver",
+    "t": "Nessun revisore esterno",
+    "d": "Numeri dichiarati da OpenAI, un solo mese.",
+    "at": 5,
+    "i": "🔍",
+    "p": "root",
+    "r": "restano senza"
+   }
+  ]
+ },
+ "gemini": {
+  "root": "Agente Gemini",
+  "nodes": [
+   {
+    "id": "glob",
+    "t": "Accesso globale",
+    "d": "Per organizzazioni di ogni dimensione, con rilascio graduale dal 9 dicembre.",
+    "at": 0,
+    "i": "🌍",
+    "p": "root",
+    "r": "arriva con"
+   },
+   {
+    "id": "minis",
+    "t": "Minis",
+    "d": "Piccoli agenti per compiti ricorrenti, in anteprima nei prossimi dieci giorni.",
+    "at": 1,
+    "i": "🤖",
+    "p": "root",
+    "r": "porta i"
+   },
+   {
+    "id": "zero",
+    "t": "Zero accessi iniziali",
+    "d": "Il mini di squadra riceve i permessi uno per uno.",
+    "at": 1,
+    "i": "🔒",
+    "p": "minis",
+    "r": "che partono con"
+   },
+   {
+    "id": "plug",
+    "t": "Plugin dei partner",
+    "d": "Collegamento MCP più istruzioni scritte dal produttore: più di venti.",
+    "at": 2,
+    "i": "🧩",
+    "p": "root",
+    "r": "si estende con i"
+   },
+   {
+    "id": "conn",
+    "t": "300 connettori MCP",
+    "d": "Supportati dal primo giorno, più i server MCP dei clienti.",
+    "at": 2,
+    "i": "🔌",
+    "p": "plug",
+    "r": "affiancati da"
+   },
+   {
+    "id": "mod",
+    "t": "Modelli a scelta",
+    "d": "Gemini 4 Neon, Claude Opus e Sonnet 5.5, OpenAI in arrivo.",
+    "at": 3,
+    "i": "🧠",
+    "p": "root",
+    "r": "usa"
+   },
+   {
+    "id": "dif",
+    "t": "Sandbox e approvazioni",
+    "d": "Macchina temporanea per ogni compito e conferma umana per le azioni importanti.",
+    "at": 4,
+    "i": "🛡️",
+    "p": "root",
+    "r": "è protetto da"
+   }
+  ]
+ },
+ "iceberg": {
+  "root": "ICEBERG 2.0",
+  "nodes": [
+   {
+    "id": "spett",
+    "t": "Spettrometria di massa",
+    "d": "Le molecole si spezzano e lo strumento pesa i frammenti.",
+    "at": 0,
+    "i": "⚖️",
+    "p": "root",
+    "r": "lavora sui dati della"
+   },
+   {
+    "id": "ignote",
+    "t": "Impronte senza nome",
+    "d": "La maggior parte degli spettri non è in nessun archivio.",
+    "at": 0,
+    "i": "❓",
+    "p": "spett",
+    "r": "che lascia molte"
+   },
+   {
+    "id": "mit",
+    "t": "MIT e Nature Methods",
+    "d": "Runzhong Wang e Connor Coley, con Broad Institute e altri.",
+    "at": 1,
+    "i": "🏛️",
+    "p": "root",
+    "r": "pubblicato da"
+   },
+   {
+    "id": "prev",
+    "t": "Previsione dei frammenti",
+    "d": "Dalla molecola candidata all'impronta, poi il confronto.",
+    "at": 2,
+    "i": "🔄",
+    "p": "root",
+    "r": "funziona con la"
+   },
+   {
+    "id": "top",
+    "t": "92 per cento",
+    "d": "La molecola giusta tra le prime dieci, nel caso migliore.",
+    "at": 3,
+    "i": "🎯",
+    "p": "root",
+    "r": "raggiunge"
+   },
+   {
+    "id": "casi",
+    "t": "Casi reali",
+    "d": "Depressione, meningite tubercolare, pesticida nell'acqua, ashwagandha.",
+    "at": 3,
+    "i": "🧪",
+    "p": "top",
+    "r": "provato su"
+   },
+   {
+    "id": "atl",
+    "t": "Atlante di 91 milioni",
+    "d": "Spettri previsti per strutture di PubChem, codice pubblico.",
+    "at": 4,
+    "i": "🗺️",
+    "p": "root",
+    "r": "offre un"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Il campo usage",
+  "nodes": [
+   {
+    "id": "pag",
+    "t": "Pagine e minuti",
+    "d": "Tre contatori di pagine e ore di audio e video.",
+    "at": 0,
+    "i": "📄",
+    "p": "root",
+    "r": "conta"
+   },
+   {
+    "id": "ctx",
+    "t": "Contestualizzazione",
+    "d": "Token del lavoro di preparazione del servizio.",
+    "at": 0,
+    "i": "🧰",
+    "p": "root",
+    "r": "conta la"
+   },
+   {
+    "id": "tok",
+    "t": "Token del modello",
+    "d": "Ingresso, uscita ed embedding, con il nome del modello.",
+    "at": 0,
+    "i": "🔢",
+    "p": "root",
+    "r": "conta i"
+   },
+   {
+    "id": "fatt",
+    "t": "Due fatture",
+    "d": "I token del modello vanno sulla fattura del deployment in Foundry.",
+    "at": 1,
+    "i": "🧾",
+    "p": "tok",
+    "r": "finiscono su"
+   },
+   {
+    "id": "es",
+    "t": "8,4 centesimi",
+    "d": "Esempio illustrativo: 10 pagine di fatture con confidenza e fonte.",
+    "at": 2,
+    "i": "💶",
+    "p": "root",
+    "r": "nell'esempio vale"
+   },
+   {
+    "id": "mass",
+    "t": "Registro per documento",
+    "d": "Salvare, campionare, allarmi sui fuori norma, riconciliare.",
+    "at": 3,
+    "i": "📚",
+    "p": "root",
+    "r": "si usa con un"
+   },
+   {
+    "id": "cli",
+    "t": "Riga di comando",
+    "d": "Con l'uscita JSON salva anche lo scontrino.",
+    "at": 4,
+    "i": "⌨️",
+    "p": "mass",
+    "r": "disponibile anche dalla"
+   }
+  ]
+ }
+}

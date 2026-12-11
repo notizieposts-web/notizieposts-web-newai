@@ -1,40 +1,40 @@
 {
- "n": 77,
- "data": "2026-12-10",
- "titolo": "Pianeta nano con Claude, l'AI che convince, la legge di Microsoft",
- "descrizione": "Claude aiuta un dottorando a trovare in vecchie immagini di telescopi un candidato pianeta nano, un istituto pubblico britannico misura quanto l'AI riesce a convincere le persone, Microsoft chiede agli Stati Uniti una legge sulla sicurezza dell'AI entro il 2027, e la rubrica Azure spiega come leggere bene date e numeri dai documenti.",
+ "n": 78,
+ "data": "2026-12-11",
+ "titolo": "L'acqua di ChatGPT, l'agente di Google e le molecole del MIT",
+ "descrizione": "OpenAI misura quanta elettricità e quanta acqua consuma una domanda a ChatGPT, Google apre a tutte le aziende il suo agente Gemini, il MIT presenta un'AI che aiuta a riconoscere molecole sconosciute, e la rubrica Azure spiega come leggere il costo di ogni documento analizzato.",
  "chips": [
-  "Ricerca",
-  "Spazio",
-  "Persuasione",
-  "Regole",
+  "Energia",
+  "Agenti",
+  "Chimica",
+  "Costi",
   "Azure"
  ],
  "items": [
   [
-   "🔭",
-   "Anthropic",
-   "Un candidato pianeta nano trovato con Claude in dati pubblici",
-   "Un dottorando dell'Università di Toronto ha usato Claude per analizzare vecchie immagini di telescopi e in meno di cinque ore è emerso un oggetto oltre Nettuno largo circa un terzo di Plutone, trovato in parallelo anche da un gruppo del MIT."
+   "💧",
+   "OpenAI",
+   "Quanta elettricità e acqua consuma una domanda a ChatGPT",
+   "OpenAI ha pubblicato le sue misure: la domanda tipica consuma quanto un televisore acceso per 15 secondi, ma la media è quasi nove volte più alta, e dal conto restano fuori l'addestramento e la costruzione dei data center."
   ],
   [
-   "🗣",
-   "AISI",
-   "Dieci minuti di chat con un'AI raddoppiano le firme a una petizione",
-   "L'istituto britannico per la sicurezza dell'AI ha riassunto due anni di esperimenti con oltre 80.000 persone: i modelli convincono più degli esperti, ma le risposte più convincenti sono anche quelle che inventano più fatti."
+   "🤖",
+   "Google",
+   "L'agente Gemini di Google arriva a tutte le aziende",
+   "Google ha aperto a organizzazioni di ogni dimensione il suo agente che lavora da solo nel cloud, con più di venti estensioni scritte da aziende come GitHub e Salesforce e controlli come l'approvazione umana per le azioni importanti."
   ],
   [
-   "⚖️",
-   "Microsoft",
-   "Microsoft chiede una legge sulla sicurezza dell'AI entro metà 2027",
-   "Il presidente di Microsoft propone al Congresso americano di vietare gli usi più pericolosi, far provare al governo i modelli più potenti prima del rilascio e verificare chi compra grandi quantità di calcolo."
+   "🧪",
+   "MIT",
+   "Un'AI del MIT aiuta a riconoscere le molecole sconosciute",
+   "Il modello ICEBERG 2.0 prevede come si spezza una molecola negli strumenti di laboratorio e, confrontando le previsioni con le misure, trova quella giusta tra le prime dieci proposte fino al 92 per cento delle volte."
   ],
   [
    "📘",
    "Azure",
-   "Date, ore e numeri: leggerli bene dai documenti",
-   "Nella rubrica su Azure Content Understanding: come il servizio trasforma date e numeri in un formato unico, perché una data come 05/07 può essere letta al contrario e come evitarlo."
+   "Lo scontrino di ogni analisi: quanto costa davvero un documento",
+   "Nella rubrica su Azure Content Understanding: come leggere il riepilogo dei consumi allegato a ogni risposta e usarlo per controllare i costi quando si elaborano migliaia di documenti."
   ]
  ],
- "domanda": "Perché, secondo l'istituto britannico per la sicurezza dell'AI, i modelli convincono più dei dibattitori esperti?"
+ "domanda": "Perché, nei dati di OpenAI, la media dell'elettricità per domanda è quasi nove volte la mediana?"
 }

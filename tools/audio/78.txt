@@ -1,0 +1,61 @@
+Radar AI. Edizione dell'undici dicembre 2026. Questa è la versione da ascoltare: dura circa otto minuti e mezzo e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: l'acqua di ChatGPT, l'agente di Google e le molecole del MIT.
+
+Una nota di trasparenza: questa edizione è preparata da Claude, il modello di Anthropic. Nel capitolo su Google si parla anche dei modelli Claude, e uno dei segnali riguarda Anthropic. Le notizie che riguardano Anthropic seguono le stesse regole di tutte le altre: solo fonti ufficiali, ciò che l'azienda dichiara distinto da ciò che altri hanno verificato, e i limiti detti chiaramente.
+
+Il periodo in breve. Un'edizione sul conto dell'intelligenza artificiale: in energia, in lavoro e in scoperte. Martedì nove dicembre OpenAI pubblica le sue misure di quanta elettricità e quanta acqua consuma una domanda a ChatGPT. Lo stesso giorno Google apre a tutte le organizzazioni il suo agente Gemini, e il MIT, il Massachusetts Institute of Technology, presenta un modello che aiuta a riconoscere molecole sconosciute. La rubrica Azure parla dello scontrino che accompagna ogni analisi.
+
+Capitolo uno. OpenAI e i consumi di una domanda.
+
+Il nove dicembre OpenAI ha pubblicato una pagina dal titolo: quanta acqua e quanta elettricità usa l'intelligenza artificiale. I numeri vengono da richieste reali di luglio, su poco più di un quarto delle macchine che l'azienda usa per rispondere agli utenti di ChatGPT e Codex. Una domanda comprende tutto quello che serve per rispondere: i passaggi intermedi, le ricerche sul web, le immagini, il raffreddamento.
+
+La domanda tipica, quella che sta a metà, consuma zero virgola trentatré wattora, quanto un televisore acceso per quindici secondi. L'acqua usata nel data center è di due millesimi di millilitro. Molta di più è l'acqua che serve alle centrali per produrre l'elettricità: quasi un millilitro, calcolato solo per gli Stati Uniti.
+
+Ma la media è quasi nove volte più alta: due virgola nove wattora. Il motivo è che poche richieste enormi, come le lunghe sessioni di un agente di programmazione, consumano moltissimo. Secondo l'azienda, tra marzo e luglio il consumo medio di elettricità per domanda è sceso del ventisette per cento.
+
+Contano anche le esclusioni. Dal conto restano fuori l'addestramento dei modelli, le chiamate degli sviluppatori, la costruzione dei data center e la fabbricazione dei chip. Sono numeri dichiarati dall'azienda, per un solo mese, e la pagina non cita revisori esterni. Nella pagina trovi un esempio su come leggere la differenza tra media e mediana.
+
+Prova a chiederti: per giudicare l'impatto dell'intelligenza artificiale, ti basta sapere quanto consuma una domanda, o vorresti sapere anche quante domande si fanno e dove si trovano i data center?
+
+Capitolo due. Google e l'agente Gemini per tutte le aziende.
+
+Il nove dicembre Thomas Kurian, a capo di Google Cloud, ha annunciato l'accesso globale all'agente Gemini per organizzazioni di ogni dimensione. È un agente a cui si danno obiettivi e che continua a lavorare da solo nel cloud. Il rilascio è graduale: web e telefono da subito, i clienti di Workspace nelle prossime settimane.
+
+Arrivano anche i minis, piccoli agenti personali o di squadra per compiti che si ripetono. Un mini di squadra parte senza accesso a nulla: i permessi vanno dati uno per uno.
+
+Lo stesso giorno Google ha presentato più di venti plugin di aziende partner, tra cui GitHub, Salesforce e Stripe, e oltre trecento connettori. Un plugin unisce un collegamento MCP, il protocollo aperto con cui un agente parla con un'applicazione, alle istruzioni scritte da chi produce quel software. Gli amministratori possono scegliere anche i modelli Claude di Anthropic, e i modelli di OpenAI arriveranno in anteprima.
+
+Google promette difese robuste: ogni compito gira in un ambiente isolato che si cancella alla fine, l'agente usa i permessi dell'utente e le azioni importanti possono richiedere l'approvazione di una persona. Mancano però i prezzi, e i numeri sulle prestazioni vengono da Google stessa. Nella pagina trovi un esempio di un mini che gestisce le fatture scadute.
+
+Prova a chiederti: se un agente lavorasse per te mentre dormi, quali azioni vorresti sempre approvare di persona?
+
+Capitolo tre. Il MIT e le molecole sconosciute.
+
+Per capire che cosa c'è in un campione di sangue o di acqua, i chimici usano spesso la spettrometria di massa: le molecole vengono spezzate e lo strumento pesa i frammenti. Il risultato è un'impronta digitale. Ma la maggior parte delle impronte non corrisponde a nessuna molecola conosciuta.
+
+Il nove dicembre il MIT ha presentato ICEBERG 2.0, descritto sulla rivista Nature Methods dal gruppo di Connor Coley. Il modello parte da una molecola candidata, prevede come si spezzerebbe e confronta la previsione con l'impronta misurata. Secondo il MIT, la molecola giusta compare tra le prime dieci proposte fino al novantadue per cento delle volte, e il modello supera un metodo commerciale di riferimento.
+
+Il gruppo lo ha provato su casi reali: possibili segnali della depressione, un prodotto che si forma quando un pesticida si degrada nell'acqua, i componenti di una pianta medicinale. Il codice è pubblico, con un atlante di oltre novantuno milioni di molecole. Manca ancora una stima di quanto il modello sia sicuro di ogni risposta. Nella pagina trovi un esempio con i cocci di un vaso rotto.
+
+Prova a chiederti: quando un'intelligenza artificiale propone dieci risposte possibili invece di una, ti aiuta di più o di meno a decidere?
+
+Capitolo quattro. La rubrica Azure: il conto in ogni risposta.
+
+Ogni risposta di Azure Content Understanding contiene un campo chiamato usage, una specie di scontrino. Dice quante pagine o quanti minuti sono stati elaborati, quanti token di contestualizzazione ha usato il servizio e quanti token ha consumato il modello di intelligenza artificiale collegato.
+
+Il punto che sorprende è che le fatture sono due. I token del modello finiscono sulla fattura del modello distribuito in Microsoft Foundry, non su quella di Content Understanding. Lo scontrino è l'unico posto in cui si vedono insieme, documento per documento.
+
+Per le elaborazioni massive i consigli sono quattro: salvare lo scontrino di ogni documento, provare un campione prima di un lotto grande, mettere un allarme sui documenti che costano molto più della media e a fine mese confrontare la somma con le due fatture.
+
+Prova a chiederti: sai quanto ti costa, davvero, ogni documento che fai leggere a un servizio di intelligenza artificiale?
+
+Segnali da tenere d'occhio, tutti ancora senza fonte ufficiale letta. Secondo la stampa, nel Regno Unito Getty Images avrebbe perso l'appello contro Stability AI sul diritto d'autore. NVIDIA terrebbe la proprietà dei sistemi forniti ad alcuni cloud regionali, per evitare che i chip finiscano dove sono vietati. La startup Exa raccoglierebbe cinquecento milioni di dollari. E Anthropic avrebbe aggiornato il suo rapporto sui rischi dei modelli più avanzati.
+
+Nella pagina trovi gli esperimenti di oggi: la differenza tra media e mediana, le voci mancanti in un conto aziendale, i permessi minimi di un agente, la spettrometria spiegata a un ragazzo e un registro degli scontrini.
+
+E ora la domanda del giorno: perché, nei dati di OpenAI, la media dell'elettricità per domanda è quasi nove volte la mediana?
+
+Perché una piccola parte di richieste molto grandi, come le lunghe sessioni degli agenti di programmazione, consuma moltissimo e alza la media, mentre la domanda tipica resta piccola.
+
+Per oggi è tutto. Il testo completo, con le fonti, gli esempi e il quiz, è nella pagina dell'edizione. Grazie per l'ascolto, e a domani con Radar AI.

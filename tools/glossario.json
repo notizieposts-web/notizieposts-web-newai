@@ -1766,5 +1766,30 @@
   "vedi": [
    "pianeta-nano"
   ]
+ },
+ "wattora": {
+  "approfondisci": "Il watt misura la potenza, cioè quanto velocemente si consuma energia; il wattora misura l'energia totale consumata in un certo tempo. Per confrontare i consumi dell'AI conviene sempre guardare i wattora per domanda e poi moltiplicare per il numero di domande. Le bollette di casa usano il chilowattora, che vale mille wattora.",
+  "esempio": "Una lampadina LED da 10 watt accesa per un'ora consuma 10 wattora, circa quanto trenta domande tipiche a ChatGPT secondo OpenAI.",
+  "spiega": "L'unità che misura l'energia elettrica consumata: un apparecchio da un watt acceso per un'ora consuma un wattora. Mille wattora fanno un chilowattora, l'unità delle bollette.",
+  "t": "wattora",
+  "vedi": [
+   "co2e"
+  ]
+ },
+ "co2e": {
+  "approfondisci": "Le emissioni legate all'elettricità dipendono da come viene prodotta nella zona: una rete con molto carbone emette più di una con molto idroelettrico o solare. Le aziende possono calcolarle sulla rete locale oppure contando l'energia rinnovabile che acquistano, e i due metodi danno numeri molto diversi.",
+  "esempio": "OpenAI stima 0,15 grammi di CO2 equivalente per una domanda tipica negli Stati Uniti, calcolati sulla rete elettrica locale.",
+  "esteso": "anidride carbonica equivalente",
+  "spiega": "Un modo per sommare tutti i gas serra in una sola misura: ogni gas viene convertito nella quantità di anidride carbonica che scalderebbe il pianeta allo stesso modo.",
+  "t": "CO2 equivalente",
+  "vedi": [
+   "wattora"
+  ]
+ },
+ "spettrometria-di-massa": {
+  "approfondisci": "Nella spettrometria di massa in tandem le molecole vengono prima selezionate e poi spezzate, e lo strumento misura il peso di ogni frammento. Se lo spettro è già in un archivio la molecola si riconosce subito; altrimenti servono metodi come ICEBERG del MIT, che prevedono lo spettro di molecole candidate per trovare quella più compatibile.",
+  "esempio": "Un laboratorio antidoping trova una sostanza nelle urine confrontando il suo spettro con quelli di un archivio di sostanze vietate.",
+  "spiega": "Una tecnica di laboratorio che pesa le molecole e i loro frammenti con grande precisione. Il risultato, lo spettro, funziona come un'impronta digitale della molecola.",
+  "t": "spettrometria di massa"
  }
 }
