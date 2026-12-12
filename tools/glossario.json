@@ -1791,5 +1791,33 @@
   "esempio": "Un laboratorio antidoping trova una sostanza nelle urine confrontando il suo spettro con quelli di un archivio di sostanze vietate.",
   "spiega": "Una tecnica di laboratorio che pesa le molecole e i loro frammenti con grande precisione. Il risultato, lo spettro, funziona come un'impronta digitale della molecola.",
   "t": "spettrometria di massa"
+ },
+ "chinasi": {
+  "t": "chinasi",
+  "spiega": "Enzimi che attaccano un gruppo fosfato a un'altra proteina, accendendola o spegnendola come un interruttore. Nell'uomo ce ne sono più di cinquecento.",
+  "esempio": "Molti farmaci contro il cancro, come gli inibitori di chinasi, bloccano una chinasi precisa che in un tumore resta sempre accesa.",
+  "approfondisci": "Le chinasi sono uno dei principali sistemi con cui le cellule trasmettono segnali: una chinasi ne attiva un'altra, che ne attiva un'altra ancora, come in una catena. Ognuna riconosce solo certi punti di certe proteine. Sapere quale chinasi agisce su quale proteina serve a capire le malattie e a scegliere i farmaci, ma per la maggior parte dei punti osservati non si conosce ancora la risposta.",
+  "vedi": [
+   "fosforilazione"
+  ]
+ },
+ "fosforilazione": {
+  "t": "fosforilazione",
+  "spiega": "L'aggiunta di un gruppo fosfato a una proteina in un punto preciso, detto sito. È il modo più comune con cui le cellule accendono e spengono le proteine.",
+  "esempio": "Quando una chinasi fosforila una proteina su una serina, la proteina può cambiare forma e cominciare a lavorare, come un interruttore premuto.",
+  "approfondisci": "La fosforilazione è reversibile: altre proteine, le fosfatasi, tolgono il gruppo fosfato. Nelle cellule umane avviene quasi sempre su tre amminoacidi, serina, treonina e tirosina, e i primi due sono la grande maggioranza. Si misura con la spettrometria di massa, che vede dove c'è il fosfato ma non chi lo ha messo.",
+  "vedi": [
+   "chinasi",
+   "spettrometria-di-massa"
+  ]
+ },
+ "data-race": {
+  "t": "corsa ai dati",
+  "spiega": "Un errore dei programmi paralleli (in inglese data race): due flussi di calcolo leggono e scrivono lo stesso dato nello stesso momento senza coordinarsi, e il risultato dipende da chi arriva prima.",
+  "esempio": "Due cassieri aggiornano lo stesso conto: uno legge 100 euro e ne aggiunge 10, l'altro legge 100 e ne toglie 5. Se scrivono insieme, il saldo finale può essere 110 o 95 invece di 105.",
+  "approfondisci": "Sulle GPU migliaia di thread lavorano insieme sulla stessa memoria, quindi le corse ai dati sono frequenti e difficili da vedere: il programma spesso dà il risultato giusto e sbaglia solo ogni tanto. Strumenti come il Compute Sanitizer di NVIDIA le cercano controllando chi accede a ogni area di memoria.",
+  "vedi": [
+   "cuda"
+  ]
  }
 }

@@ -78,6 +78,7 @@ EDX = {
  '76': (None, 'Claude e la crittografia, Transcribe 2 e le piene dei fiumi', 'Anthropic vieta nuovi attacchi alla crittografia con Claude, Cohere apre Transcribe 2 in 14 lingue e Google prova le previsioni delle piene con la WMO.'),
  '77': (None, 'Pianeta nano con Claude, l\'AI che convince, la legge di Microsoft', 'Claude trova un candidato pianeta nano in dati pubblici, l\'AISI misura quanto l\'AI persuade e Microsoft chiede una legge sulla sicurezza entro il 2027.'),
  '78': (None, "L'acqua di ChatGPT, l'agente di Google e le molecole del MIT", "OpenAI misura acqua ed elettricità di ChatGPT, Google apre l'agente Gemini a tutte le aziende e il MIT riconosce molecole con ICEBERG 2.0."),
+ '79': (None, "AlphaFold Kinome, Gemini Transcribe e i kernel insicuri", "DeepMind mappa i segnali delle cellule, Google rinnova la trascrizione di Gemini e NVIDIA trova falle nei kernel per GPU scritti dall'AI."),
  '59': (None, 'OpenRouter e le esche, Inkling 2 Mini e i pesi scritti', 'OpenRouter esclude tre fornitori dopo le esche di Dragos, Thinking Machines apre Inkling 2 Mini e due studi scrivono funzioni nei pesi.'),
  '58': (None, 'Gli agenti che tengono veloce ChatGPT, EverydayBench e DaisyRose', 'OpenAI fa indagare gli agenti sui rallentamenti di ChatGPT, EverydayBench misura le richieste quotidiane e RadixArk apre DaisyRose-27B.'),
  '29': (None, "Agenti all'attacco, Flint sul portatile, skill per tutti", "Gli agenti di Storm-0940 contro i clienti di ConnectWise, Flint di Recursive per programmare in locale, le Agent Skills a una fondazione, JOLT."),

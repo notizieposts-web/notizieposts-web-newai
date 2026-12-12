@@ -76,6 +76,7 @@ EP = [  # (puntata, edizione, sezione, gruppo, titolo breve)
  (72,'76','azure','qualita','Schemi riusabili: definizioni, riferimenti ed esempi'),
  (73,'77','azure','qualita','Tipi dei campi: date, ore, numeri normalizzati'),
     (74,'78','azure','costi','Il conto in ogni risposta: il campo usage'),
+    (75,'79','azure','pipeline','Dentro Azure AI Search: la finestra di otto minuti'),
 ]
 import json as _json
 _MESI = ['gennaio','febbraio','marzo','aprile','maggio','giugno','luglio','agosto','settembre','ottobre','novembre','dicembre']

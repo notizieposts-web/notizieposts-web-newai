@@ -1,0 +1,301 @@
+{
+ "kinome": {
+  "root": "AlphaFold Kinome",
+  "nodes": [
+   {
+    "id": "chi",
+    "t": "Chinasi",
+    "d": "Enzimi che attaccano un fosfato alle proteine per accenderle o spegnerle.",
+    "at": 0,
+    "i": "🔀",
+    "p": "root",
+    "r": "studia le"
+   },
+   {
+    "id": "ign",
+    "t": "95% senza autore",
+    "d": "Per oltre il 95 per cento dei siti non si sa quale chinasi agisca.",
+    "at": 0,
+    "i": "❓",
+    "p": "chi",
+    "r": "che lasciano"
+   },
+   {
+    "id": "af3",
+    "t": "Costruito su AlphaFold 3",
+    "d": "Ricostruisce in 3D chinasi, proteina intera e cofattori.",
+    "at": 2,
+    "i": "🧬",
+    "p": "root",
+    "r": "è"
+   },
+   {
+    "id": "fid",
+    "t": "Cinque livelli di fiducia",
+    "d": "Per i siti a fiducia molto bassa il modello si astiene.",
+    "at": 2,
+    "i": "📶",
+    "p": "af3",
+    "r": "dà"
+   },
+   {
+    "id": "rank",
+    "t": "Prime 12 contro 33",
+    "d": "La chinasi giusta tra le prime 12, contro 33 degli esperimenti.",
+    "at": 3,
+    "i": "🎯",
+    "p": "root",
+    "r": "mette la giusta tra le"
+   },
+   {
+    "id": "lie",
+    "t": "Lievito mai visto",
+    "d": "Mediana 4 su 109 chinasi senza esempi in addestramento.",
+    "at": 3,
+    "i": "🍞",
+    "p": "rank",
+    "r": "funziona anche su un"
+   },
+   {
+    "id": "crick",
+    "t": "Prova al Crick",
+    "d": "Spenta la chinasi Ark1, i bersagli previsti perdono il fosfato.",
+    "at": 4,
+    "i": "🔬",
+    "p": "root",
+    "r": "verificato con una"
+   },
+   {
+    "id": "db",
+    "t": "150 milioni di previsioni",
+    "d": "Sei specie nell'AlphaFold Database, uso non commerciale.",
+    "at": 4,
+    "i": "🗄️",
+    "p": "root",
+    "r": "pubblica"
+   }
+  ]
+ },
+ "transcribe": {
+  "root": "Gemini Transcribe",
+  "nodes": [
+   {
+    "id": "t1",
+    "t": "Transcribe 1",
+    "d": "Registrazioni fino a 8 ore, 93 lingue.",
+    "at": 0,
+    "i": "🎙️",
+    "p": "root",
+    "r": "comprende"
+   },
+   {
+    "id": "l1",
+    "t": "Live 1",
+    "d": "Diretta e telefonate a 8 kHz, 88 lingue.",
+    "at": 0,
+    "i": "📞",
+    "p": "root",
+    "r": "comprende"
+   },
+   {
+    "id": "dia",
+    "t": "Fino a 8 voci",
+    "d": "Separa chi parla nelle registrazioni sotto i 15 minuti.",
+    "at": 1,
+    "i": "👥",
+    "p": "t1",
+    "r": "separa"
+   },
+   {
+    "id": "voc",
+    "t": "1.000 termini",
+    "d": "Vocabolario personalizzato per nomi e sigle.",
+    "at": 1,
+    "i": "📖",
+    "p": "root",
+    "r": "accetta"
+   },
+   {
+    "id": "wer",
+    "t": "WER 2,2 per cento",
+    "d": "Errori in calo dal 2,6 del modello precedente.",
+    "at": 2,
+    "i": "✅",
+    "p": "t1",
+    "r": "sbaglia il"
+   },
+   {
+    "id": "cfr",
+    "t": "Confronti nei grafici",
+    "d": "I numeri dei concorrenti sono solo nelle immagini.",
+    "at": 3,
+    "i": "📊",
+    "p": "wer",
+    "r": "con"
+   },
+   {
+    "id": "dove",
+    "t": "API e YouTube",
+    "d": "Gemini API, AI Studio, Google Cloud, app Gemini, sottotitoli.",
+    "at": 4,
+    "i": "🌐",
+    "p": "root",
+    "r": "arriva su"
+   },
+   {
+    "id": "manca",
+    "t": "Prezzi assenti",
+    "d": "Nessun prezzo e documentazione ancora sui modelli 3.5.",
+    "at": 4,
+    "i": "⚠️",
+    "p": "root",
+    "r": "lascia senza"
+   }
+  ]
+ },
+ "cuda": {
+  "root": "Kernel scritti dall'AI",
+  "nodes": [
+   {
+    "id": "ker",
+    "t": "Kernel CUDA",
+    "d": "Piccoli programmi che girano sulla GPU.",
+    "at": 0,
+    "i": "⚙️",
+    "p": "root",
+    "r": "sono"
+   },
+   {
+    "id": "otto",
+    "t": "Otto modelli",
+    "d": "Da Claude Opus 5.5 a Qwen3.5-397B su SOL-ExecBench.",
+    "at": 1,
+    "i": "🤖",
+    "p": "root",
+    "r": "scritti da"
+   },
+   {
+    "id": "san",
+    "t": "Compute Sanitizer",
+    "d": "Controlla memoria e scontri tra thread.",
+    "at": 1,
+    "i": "🔍",
+    "p": "root",
+    "r": "controllati con"
+   },
+   {
+    "id": "viol",
+    "t": "5,9 per cento",
+    "d": "170 kernel su 2.876 con violazioni confermate.",
+    "at": 2,
+    "i": "🚨",
+    "p": "san",
+    "r": "trova il"
+   },
+   {
+    "id": "meta",
+    "t": "Metà oltre i test",
+    "d": "86 violano solo con input mai provati.",
+    "at": 2,
+    "i": "🕳️",
+    "p": "viol",
+    "r": "di cui"
+   },
+   {
+    "id": "qwen",
+    "t": "Crash oltre 8.192 token",
+    "d": "Un indice a 32 bit ricomincia da capo nei testi lunghi.",
+    "at": 3,
+    "i": "💥",
+    "p": "meta",
+    "r": "come il"
+   },
+   {
+    "id": "prompt",
+    "t": "Prompt inutile",
+    "d": "Chiedere sicurezza non ha effetti misurabili.",
+    "at": 4,
+    "i": "🚫",
+    "p": "root",
+    "r": "non migliora con il"
+   },
+   {
+    "id": "giri",
+    "t": "Controlli a ogni giro",
+    "d": "GPT-6 Sol da 17 a 2 kernel insicuri su 157.",
+    "at": 5,
+    "i": "🔁",
+    "p": "root",
+    "r": "migliora con"
+   }
+  ]
+ },
+ "azure": {
+  "root": "Skill in AI Search",
+  "nodes": [
+   {
+    "id": "cosa",
+    "t": "Blocchi per la ricerca",
+    "d": "Estrae testo, immagini e posizione e fa il chunking.",
+    "at": 0,
+    "i": "🧩",
+    "p": "root",
+    "r": "produce"
+   },
+   {
+    "id": "ver",
+    "t": "API 2026-10-01",
+    "d": "Chunking semantico e descrizioni stabili.",
+    "at": 0,
+    "i": "🗓️",
+    "p": "cosa",
+    "r": "stabile con"
+   },
+   {
+    "id": "otto",
+    "t": "Otto minuti",
+    "d": "Attesa massima per ogni analisi, tentativi compresi.",
+    "at": 1,
+    "i": "⏱️",
+    "p": "root",
+    "r": "aspetta al massimo"
+   },
+   {
+    "id": "to",
+    "t": "Nessun risultato",
+    "d": "Oltre la finestra il documento resta senza blocchi.",
+    "at": 1,
+    "i": "🕳️",
+    "p": "otto",
+    "r": "se scade lascia"
+   },
+   {
+    "id": "rip",
+    "t": "Analisi ripagata",
+    "d": "Rilanciare l'indicizzatore può ripetere e far pagare l'analisi.",
+    "at": 2,
+    "i": "💶",
+    "p": "root",
+    "r": "attenzione all'"
+   },
+   {
+    "id": "img",
+    "t": "Descrizioni delle immagini",
+    "d": "Aggiungono il consumo del modello.",
+    "at": 2,
+    "i": "🖼️",
+    "p": "rip",
+    "r": "costano anche le"
+   },
+   {
+    "id": "camp",
+    "t": "Campione rappresentativo",
+    "d": "Misurare prima, stessa regione, file lunghi divisi.",
+    "at": 3,
+    "i": "🧪",
+    "p": "root",
+    "r": "si prepara con un"
+   }
+  ]
+ }
+}

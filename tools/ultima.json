@@ -1,40 +1,40 @@
 {
- "n": 78,
- "data": "2026-12-11",
- "titolo": "L'acqua di ChatGPT, l'agente di Google e le molecole del MIT",
- "descrizione": "OpenAI misura quanta elettricità e quanta acqua consuma una domanda a ChatGPT, Google apre a tutte le aziende il suo agente Gemini, il MIT presenta un'AI che aiuta a riconoscere molecole sconosciute, e la rubrica Azure spiega come leggere il costo di ogni documento analizzato.",
+ "n": 79,
+ "data": "2026-12-12",
+ "titolo": "AlphaFold Kinome, Gemini Transcribe e i kernel insicuri",
+ "descrizione": "Google DeepMind presenta un'AI che indica quali enzimi accendono e spengono le proteine nelle cellule, Google rinnova la trascrizione della voce con Gemini, uno studio di NVIDIA mostra che il codice per le schede grafiche scritto dall'AI può passare i test ed essere comunque insicuro, e la rubrica Azure spiega la finestra di otto minuti di Azure AI Search.",
  "chips": [
-  "Energia",
-  "Agenti",
-  "Chimica",
-  "Costi",
+  "Biologia",
+  "Voce",
+  "Sicurezza del codice",
+  "Ricerca documenti",
   "Azure"
  ],
  "items": [
   [
-   "💧",
-   "OpenAI",
-   "Quanta elettricità e acqua consuma una domanda a ChatGPT",
-   "OpenAI ha pubblicato le sue misure: la domanda tipica consuma quanto un televisore acceso per 15 secondi, ma la media è quasi nove volte più alta, e dal conto restano fuori l'addestramento e la costruzione dei data center."
+   "🧬",
+   "Google DeepMind",
+   "Un'AI per capire chi accende e spegne le proteine nelle cellule",
+   "AlphaFold Kinome ordina gli enzimi candidati per ogni punto di una proteina e, secondo DeepMind, riduce di quasi due terzi la lista da provare in laboratorio; oltre 150 milioni di previsioni sono gratuite per la ricerca."
   ],
   [
-   "🤖",
+   "🎙️",
    "Google",
-   "L'agente Gemini di Google arriva a tutte le aziende",
-   "Google ha aperto a organizzazioni di ogni dimensione il suo agente che lavora da solo nel cloud, con più di venti estensioni scritte da aziende come GitHub e Salesforce e controlli come l'approvazione umana per le azioni importanti."
+   "Gemini trascrive meglio la voce, dalle riunioni alle telefonate",
+   "Google ha presentato due nuovi modelli che trasformano il parlato in testo, uno per le registrazioni fino a otto ore e uno per la diretta, con meno parole sbagliate dei precedenti ma senza prezzi pubblicati."
   ],
   [
-   "🧪",
-   "MIT",
-   "Un'AI del MIT aiuta a riconoscere le molecole sconosciute",
-   "Il modello ICEBERG 2.0 prevede come si spezza una molecola negli strumenti di laboratorio e, confrontando le previsioni con le misure, trova quella giusta tra le prime dieci proposte fino al 92 per cento delle volte."
+   "🛡️",
+   "NVIDIA",
+   "Il codice per GPU scritto dall'AI passa i test ma a volte è insicuro",
+   "Ricercatori di NVIDIA hanno trovato che circa un programma su diciassette scritto da otto modelli AI usa la memoria in modo sbagliato, spesso solo con dati che i test non provano."
   ],
   [
    "📘",
    "Azure",
-   "Lo scontrino di ogni analisi: quanto costa davvero un documento",
-   "Nella rubrica su Azure Content Understanding: come leggere il riepilogo dei consumi allegato a ogni risposta e usarlo per controllare i costi quando si elaborano migliaia di documenti."
+   "Otto minuti per ogni documento: Content Understanding dentro la ricerca",
+   "Nella rubrica su Azure Content Understanding: perché un documento troppo lento resta fuori dall'indice di ricerca e come evitare di pagare due volte l'analisi di un grande archivio."
   ]
  ],
- "domanda": "Perché, nei dati di OpenAI, la media dell'elettricità per domanda è quasi nove volte la mediana?"
+ "domanda": "Perché un programma scritto dall'AI che supera tutti i test può essere comunque insicuro?"
 }

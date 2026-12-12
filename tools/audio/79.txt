@@ -1,0 +1,55 @@
+Radar AI. Edizione del dodici dicembre 2026. Questa è la versione da ascoltare: dura circa otto minuti e mezzo e segue la pagina capitolo per capitolo. Esempi, fonti ed esperimenti sono nella pagina dell'edizione.
+
+Il titolo di oggi è: AlphaFold Kinome, Gemini Transcribe e i kernel insicuri.
+
+Una nota di trasparenza: questa edizione è preparata da Claude, il modello di Anthropic. Nel capitolo su NVIDIA si parla anche di Claude, che in quello studio scrive meno programmi insicuri di altri modelli. Abbiamo riportato il dato come lo scrivono gli autori, con gli stessi limiti di tutti gli altri, e ricordiamo che riguarda un solo test.
+
+Il periodo in breve. Un'edizione su che cosa succede quando l'intelligenza artificiale entra nei dettagli: dentro le cellule, dentro la voce, dentro il codice delle schede grafiche. Giovedì dieci dicembre Google DeepMind presenta AlphaFold Kinome, e Google rinnova i suoi modelli di trascrizione. Lo stesso giorno arriva sulla stampa uno studio di NVIDIA sui programmi per schede grafiche scritti dall'intelligenza artificiale. La rubrica Azure spiega che cosa succede quando un documento è troppo lento da analizzare.
+
+Capitolo uno. Google DeepMind e gli interruttori delle cellule.
+
+Dentro ogni cellula ci sono enzimi chiamati chinasi, che attaccano un piccolo gruppo chimico, il fosfato, alle proteine. È come premere un interruttore: la proteina si accende o si spegne. Nell'uomo ci sono trecentosettantadue chinasi di questo tipo. Il problema è che per oltre il novantacinque per cento degli interruttori osservati non sappiamo chi li abbia premuti. Ed è importante, perché molti farmaci contro il cancro bloccano proprio una chinasi precisa.
+
+Il dieci dicembre Google DeepMind ha presentato AlphaFold Kinome, un modello costruito su AlphaFold tre. Ricostruisce in tre dimensioni la chinasi, la proteina e le piccole molecole che servono alla reazione, e ordina le chinasi candidate dalla più probabile alla meno probabile. Secondo DeepMind, la chinasi giusta finisce di solito tra le prime dodici, contro le prime trentatré degli esperimenti di laboratorio di riferimento. Quando il modello non è sicuro, lo dice, e si astiene.
+
+Le previsioni, più di centocinquanta milioni su sei specie, dall'uomo al lievito, sono nell'AlphaFold Database, gratuite per la ricerca non commerciale. L'EMBL, l'ente europeo che gestisce l'archivio, conferma i dati principali, ma è un partner del progetto. Il lavoro è descritto in un articolo non ancora revisionato, e le previsioni vanno sempre confermate in laboratorio. Nella pagina trovi un esempio con un palazzo e i suoi elettricisti.
+
+Prova a chiederti: ti fideresti di una lista ordinata da un'intelligenza artificiale per scegliere quali esperimenti fare per primi?
+
+Capitolo due. Google e la nuova trascrizione di Gemini.
+
+Il dieci dicembre Google ha presentato due modelli che trasformano la voce in testo. Gemini Transcribe uno lavora sulle registrazioni, fino a otto ore, in novantatré lingue: dà l'orario di ogni parola, separa fino a otto persone che parlano nelle registrazioni brevi e accetta un vocabolario personalizzato fino a mille termini. Gemini Transcribe Live uno lavora in diretta, anche sulle telefonate, in ottantotto lingue.
+
+Secondo Google, sulle registrazioni gli errori scendono al due virgola due per cento delle parole, dal due virgola sei del modello precedente, e il nuovo modello è circa il trenta per cento più veloce. I modelli sono già disponibili per gli sviluppatori e per le aziende, e arrivano nell'app Gemini e nei sottotitoli di YouTube.
+
+Mancano però tre cose: i prezzi, l'elenco delle lingue, che non ci permette di confermare l'italiano, e una documentazione aggiornata, che descrive ancora i modelli precedenti. Questa notizia era stata esclusa nell'edizione di ieri per mancanza di una fonte ufficiale: ora la fonte c'è. Nella pagina trovi un esempio su un'ora di riunione e uno su un centralino sanitario.
+
+Prova a chiederti: in una trascrizione automatica, ti preoccupano di più le parole sbagliate in generale o i nomi e i numeri sbagliati?
+
+Capitolo tre. NVIDIA e i programmi che passano i test ma non sono sicuri.
+
+Un kernel è un piccolo programma che gira sulla scheda grafica, la GPU, dove avvengono i calcoli dell'intelligenza artificiale. Da mesi si chiede ai modelli di scriverne di sempre più veloci. Sei ricercatori di NVIDIA, in un articolo pubblicato il quattro dicembre e ripreso dalla stampa il dieci, si sono chiesti: un kernel che dà il risultato giusto è anche sicuro?
+
+Hanno preso duemila ottocentosettantasei kernel scritti da otto modelli e accettati da un test perché corretti, e li hanno controllati con uno strumento che sorveglia la memoria. Il cinque virgola nove per cento, circa uno su diciassette, leggeva o scriveva memoria che non doveva, oppure aveva più flussi di calcolo che si scontravano sugli stessi dati. Metà di questi errori compare solo con input che i test non provano. In un caso, un kernel scritto da Gemini andava in crash con tutti i testi più lunghi di circa ottomila parole.
+
+La differenza tra modelli è grande: secondo gli autori, la probabilità di un kernel insicuro di GPT-6 Sol è circa ventuno volte quella di Claude Opus cinque punto cinque. Chiedere nel testo della richiesta di essere sicuri non aiuta. Aiuta invece controllare a ogni tentativo e dire al modello le dimensioni esatte degli input. È un articolo non ancora revisionato, e ne abbiamo letto per intero solo la prima parte. Nella pagina trovi un esempio con un ponte collaudato solo con le automobili.
+
+Prova a chiederti: quando un programma supera tutti i test, che cosa ti dice davvero, e che cosa no?
+
+Capitolo quattro. La rubrica Azure: Content Understanding dentro Azure AI Search.
+
+Content Understanding si può usare come passaggio automatico di Azure AI Search, il servizio che costruisce indici di ricerca dai documenti. Per ogni file, Search invia l'analisi e aspetta il risultato. Ma aspetta al massimo otto minuti, contando anche i tentativi ripetuti. Se l'analisi non finisce in tempo, quel documento resta senza testo e senza blocchi, e la finestra non si può allungare.
+
+Due avvertenze riguardano i costi. Quando Search smette di aspettare, l'analisi non è per forza annullata. E rilanciare o azzerare tutto l'indicizzatore può far ripetere e pagare di nuovo l'analisi di tutti i documenti. Il consiglio è provare prima un campione rappresentativo, tenere i servizi nella stessa regione, attivare le descrizioni delle immagini solo quando servono e ripetere il lavoro solo sui file lenti.
+
+Prova a chiederti: se un sistema automatico salta in silenzio qualche documento, come te ne accorgeresti?
+
+Segnali da tenere d'occhio. Google aggiorna SynthID Detector, che ora legge anche le credenziali dei contenuti C2PA, un'etichetta standard che racconta come è stata creata un'immagine, e rende disponibile a tutti la sua interfaccia di verifica per le immagini. Poi tre notizie ancora senza fonte ufficiale letta: Black Forest Labs avrebbe comprato una startup svizzera di robotica; Latent Labs avrebbe presentato un modello per progettare anticorpi con un accordo con AbbVie; e alla Camera americana si sarebbero fermate tre proposte di legge sull'esportazione dei chip.
+
+Nella pagina trovi gli esperimenti di oggi: le chinasi spiegate a un ragazzo, una lista di candidati da leggere bene, il vocabolario per una trascrizione, un test che non basta e un piano contro i documenti troppo lenti.
+
+E ora la domanda del giorno: perché un kernel che supera tutti i test può essere comunque insicuro?
+
+Perché i test controllano solo gli input che provano. Nello studio di NVIDIA metà dei kernel insicuri sbagliava solo con input mai usati nei test, e molti restituivano comunque il risultato giusto.
+
+Per oggi è tutto. Il testo completo, con le fonti, gli esempi e il quiz, è nella pagina dell'edizione. Grazie per l'ascolto, e a domani con Radar AI.

@@ -76,6 +76,7 @@ MAP = {
  '76':{'anthropic':'Anthropic','transcribe':'Cohere','alluvioni':'Google'},
  '77':{'pianeta':'Anthropic','persuasione':'AISI','microsoft':'Microsoft'},
  '78':{'openai':'OpenAI','gemini':'Google','iceberg':'MIT'},
+ '79':{'kinome':'DeepMind','transcribe':'Gemini','cuda':'NVIDIA'},
  '59':{'openrouter':'OpenRouter','inkling':'Inkling','pesi':'arXiv'},
  '58':{'factory':'OpenAI','everyday':'EverydayBench','daisyrose':'RadixArk','npu':'AMD'},
  '29':{'microsoft':'Microsoft','flint':'Flint','skills':'Anthropic','jolt':'Perplexity'},
